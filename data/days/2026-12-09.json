@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-09",
+  "questions": [
+    { "c": "sva", "q": "There ___ several mistakes in the invoice.", "o": ["is", "are"], "a": 1, "e": "The verb agrees with the noun after “there”: “mistakes” is plural, so use “are”." },
+    { "c": "sva", "q": "Everyone in my family ___ coffee in the morning.", "o": ["likes", "like"], "a": 0, "e": "“Everyone” is singular, even though it means many people, so it takes “likes”." },
+    { "c": "sva", "q": "Mathematics ___ my favorite subject at school.", "o": ["were", "was"], "a": 1, "e": "Subjects that end in -s, such as mathematics or physics, are singular." },
+    { "c": "sva", "q": "A number of employees ___ asked to work from home next week.", "o": ["has been", "have been"], "a": 1, "e": "“A number of” means “several” and takes a plural verb. (“The number of” is singular.)" },
+    { "c": "pos", "q": "She speaks *fluently* in meetings.", "o": ["Adjective", "Adverb", "Noun", "Verb"], "a": 1, "e": "“Fluently” describes how she speaks, so it is an adverb." },
+    { "c": "pos", "q": "I need to *book* a table for six.", "o": ["Noun", "Adjective", "Verb", "Adverb"], "a": 2, "e": "Here “book” is an action (to reserve), so it is a verb. It can also be a noun, as in “a book”." },
+    { "c": "pos", "q": "We left *before* the meeting ended.", "o": ["Preposition", "Conjunction", "Adverb", "Noun"], "a": 1, "e": "Here “before” connects two clauses (“we left” and “the meeting ended”), so it is a conjunction." },
+    { "c": "tense", "q": "If I ___ more time, I would travel more.", "o": ["had", "have", "would have", "will have"], "a": 0, "e": "For an unreal present situation, use the past form in the “if” clause and “would” in the result." },
+    { "c": "tense", "q": "When I got to the office, the meeting ___.", "o": ["has started", "had already started", "was starting", "starts"], "a": 1, "e": "The meeting started before I got there, so use the past perfect for the earlier action." },
+    { "c": "tense", "q": "If she had taken the job in Dubai, she ___ there now.", "o": ["would have lived", "would live", "will live", "lived"], "a": 1, "e": "This is a mixed conditional: a past condition (had taken) with a present result (now), so use “would + base verb”." },
+    { "c": "article", "q": "She gave me ___ useful advice about the interview.", "o": ["a", "an", "some", "many"], "a": 2, "e": "“Advice” is uncountable, so it cannot take “a” or “an”, or “many”. Use “some”." },
+    { "c": "article", "q": "He plays ___ guitar in a band.", "o": ["a", "the", "an"], "a": 1, "e": "Use “the” with musical instruments when you say someone plays them: “the guitar”." },
+    { "c": "prep", "q": "We have lived in this city ___ 2019.", "o": ["since", "for", "from", "at"], "a": 0, "e": "Use “since” with a starting point in time (2019). Use “for” with a length of time (five years)." },
+    { "c": "prep", "q": "I'm interested ___ learning Spanish for my trip.", "o": ["on", "to", "in", "for"], "a": 2, "e": "The adjective “interested” is followed by “in”." },
+    { "c": "pronoun", "q": "My brother and ___ are going to the airport.", "o": ["me", "myself", "I"], "a": 2, "e": "“My brother and ___” is the subject. Test it: “I am going”, not “me am going”." },
+    { "c": "pronoun", "q": "Between you and ___, the plan is risky.", "o": ["me", "I", "myself"], "a": 0, "e": "After a preposition (“between”), use the object form “me”." },
+    { "c": "compare", "q": "Of the three hotels, this one is the ___.", "o": ["more cheap", "cheapest", "cheaper", "most cheap"], "a": 1, "e": "Comparing three or more things needs the superlative. One-syllable adjectives add -est." },
+    { "c": "words", "q": "The new rules ___ all employees.", "o": ["affect", "effect"], "a": 0, "e": "“Affect” is usually the verb (to influence). “Effect” is usually the noun (a result)." },
+    { "c": "words", "q": "Could you ___ me your charger for a few hours?", "o": ["borrow", "lend"], "a": 1, "e": "You “lend” something to someone, and you “borrow” something from someone. Here the speaker asks the other person to give it." },
+    { "c": "correct", "q": "Which sentence is correct?", "o": ["Walking to the station, the rain started.", "Walking to the station, started the rain.", "Walking to the station, I got caught in the rain."], "a": 2, "e": "The opening phrase must describe the person who is walking. Only “I” can walk, so “I” must follow the comma." }
+  ]
+}
