@@ -45,8 +45,9 @@ The number of questions per category must match `perDay` in `CATEGORIES` exactly
 - The learner is a working professional whose first language isn't English. Use everyday adult topics like work, travel, family, food and news.
 - Mix difficulty: about 8 easy, 8 medium and 4 hard questions. Hard means trickier patterns, such as collective nouns, "the number of" vs "a number of", the subjunctive, mixed conditionals or dangling modifiers.
 - Exactly one option may be correct in standard American English. If a native speaker might reasonably say another option is fine too (for example casual "who" vs "whom", or "different than"), rewrite the question or drop that option.
+- Every wrong option must be ungrammatical in that sentence, not just a different meaning. For example, "When I arrived, the meeting ___" can't offer both "had started" and "was starting", because both are correct English.
 - Wrong options should be mistakes learners really make, not nonsense.
-- Don't reuse a sentence from `questions.js` or any earlier day.
+- Don't reuse a sentence from `questions.js` or any earlier day, and don't lightly reword one either. Adding "at school" to "Mathematics is my favorite subject" is still the same question. Write a new sentence, and where you can, test a different pattern than the built-in question does. The checker rejects questions that share most of their words with an existing one in the same category.
 - Use straight ASCII quotes for JSON syntax. Curly quotes “ ” ’ are fine *inside* explanation text.
 
 ## 4. Self-check

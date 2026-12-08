@@ -25,6 +25,21 @@ const fp = q => norm(q.q.startsWith("Which sentence") ? q.o[q.a] : q.q + " => " 
 const seen = new Map();
 for (const q of QUESTIONS) seen.set(fp(q), `questions.js ${q.id}`);
 
+// Near-duplicate check: content words of the sentence + correct answer.
+// Two questions are "too similar" when 75%+ of the smaller word set appears in the other.
+const STOP = new Set("the a an and or but to of in on at for with is are was were be been am i you he she it we they me him us them my your his her our their its this that these those im ive dont doesnt didnt which sentence correct than as more most".split(" "));
+const words = q => {
+  const text = (q.q.startsWith("Which sentence") ? q.o[q.a] : q.q + " " + q.o[q.a]).toLowerCase().replace(/[’']/g, "");
+  return new Set(text.split(/[^a-z]+/).filter(w => w.length > 1 && !STOP.has(w)));
+};
+const similar = (A, B) => {
+  const small = A.size <= B.size ? A : B, big = small === A ? B : A;
+  if (small.size < 3) return false;
+  let n = 0; for (const w of small) if (big.has(w)) n++;
+  return n / small.size >= 0.75;
+};
+const corpus = QUESTIONS.map(q => ({ where: `questions.js ${q.id}`, c: q.c, w: words(q) }));
+
 for (const file of files) {
   const date = file.slice(0, 10);
   const check = !only || only === date;
@@ -69,6 +84,12 @@ for (const file of files) {
       const key = fp(q);
       if (seen.has(key) && check) err(where, `duplicate of ${seen.get(key)}`);
       if (!seen.has(key)) seen.set(key, where);
+      const w = words(q);
+      if (check) {
+        const near = corpus.find(o => o.c === q.c && !o.where.startsWith(file) && similar(w, o.w));
+        if (near) err(where, `too similar to ${near.where}. Write a genuinely new sentence`);
+      }
+      corpus.push({ where, c: q.c, w });
     }
   });
 }
