@@ -1,25 +1,249 @@
 {
   "date": "2026-12-08",
   "questions": [
-    { "c": "sva", "q": "The cost of the repairs ___ higher than we expected.", "o": ["was", "were"], "a": 0, "e": "The subject is “cost” (singular). “Of the repairs” only describes it." },
-    { "c": "sva", "q": "Neither my colleagues nor my boss ___ aware of the change.", "o": ["were", "was"], "a": 1, "e": "With “neither…nor”, the verb agrees with the nearer subject: “boss” (singular)." },
-    { "c": "sva", "q": "Five kilometers ___ a long way to walk in this heat.", "o": ["is", "are"], "a": 0, "e": "A distance is treated as one amount, so it takes a singular verb." },
-    { "c": "sva", "q": "Which sentence is correct?", "o": ["Each of the reports need a signature.", "Each of the reports needs a signature."], "a": 1, "e": "“Each” is the subject and it is singular, so the verb is “needs”." },
-    { "c": "pos", "q": "We need a *quick* decision.", "o": ["Adverb", "Adjective", "Noun", "Verb"], "a": 1, "e": "“Quick” describes the noun “decision”, so it’s an adjective. (“Quickly” would be the adverb.)" },
-    { "c": "pos", "q": "Please *email* me the schedule.", "o": ["Noun", "Adjective", "Verb", "Adverb"], "a": 2, "e": "“Email” can be a noun or a verb. Here it’s the action you’re asking for, so it’s a verb." },
-    { "c": "pos", "q": "I'll call you *once* I land.", "o": ["Adverb", "Preposition", "Noun", "Conjunction"], "a": 3, "e": "Here “once” means “as soon as” and joins two clauses, so it’s a conjunction." },
-    { "c": "tense", "q": "She ___ in Singapore for three years before she joined our company.", "o": ["has worked", "had worked", "works", "is working"], "a": 1, "e": "Past perfect (had + past participle) shows an action that happened before another past action (joining the company)." },
-    { "c": "tense", "q": "We ___ the project by the end of this week.", "o": ["finished", "have finished", "will have finished", "finish"], "a": 2, "e": "Future perfect (will have + past participle) for something completed before a future deadline, often with “by”." },
-    { "c": "tense", "q": "How long ___ you been waiting?", "o": ["are", "did", "were", "have"], "a": 3, "e": "Present perfect continuous: have/has + been + -ing. In a question: How long have you been…?" },
-    { "c": "article", "q": "My cousin is ___ engineer at a car company.", "o": ["a", "an", "the"], "a": 1, "e": "“Engineer” starts with a vowel sound, so use “an”. Use a/an for jobs: She is a nurse, he is an engineer." },
-    { "c": "article", "q": "We don't have ___ furniture in the new apartment yet.", "o": ["many", "a few", "much", "a"], "a": 2, "e": "“Furniture” is uncountable in English, so use “much”, never “many” or “a furniture”." },
-    { "c": "prep", "q": "The report is due ___ Friday morning.", "o": ["in", "on", "at"], "a": 1, "e": "We say “in the morning”, but with a specific day it becomes “on”: on Friday morning." },
-    { "c": "prep", "q": "I'm not familiar ___ this software.", "o": ["with", "about", "to", "of"], "a": 0, "e": "A person is “familiar with” something. (Something can be “familiar to” a person.)" },
-    { "c": "pronoun", "q": "The CEO ___ answered our questions during the meeting.", "o": ["her", "herself", "hers"], "a": 1, "e": "A reflexive pronoun can add emphasis: the CEO herself = the CEO personally, not someone else." },
-    { "c": "pronoun", "q": "This is the colleague ___ I told you about.", "o": ["which", "whose", "who", "where"], "a": 2, "e": "Use “who” (or “that”) for people. “Which” is for things; “whose” shows possession." },
-    { "c": "compare", "q": "Traffic today is ___ than it was yesterday.", "o": ["worst", "worse", "more bad", "badder"], "a": 1, "e": "Irregular comparative: bad → worse → worst. With “than”, use the comparative: worse." },
-    { "c": "words", "q": "Honesty is an important ___.", "o": ["principal", "principle"], "a": 1, "e": "A “principle” is a rule or belief. A “principal” is the head of a school, or means “main”." },
-    { "c": "words", "q": "She ___ me how to use the new system.", "o": ["learned", "taught"], "a": 1, "e": "To “teach” is to give knowledge; to “learn” is to receive it. She taught me; I learned." },
-    { "c": "correct", "q": "Which sentence is correct?", "o": ["Although it was late, but we kept working.", "Although it was late, we kept working.", "It was late, although, we kept working."], "a": 1, "e": "Use either “although” or “but”, not both. “Although it was late, we kept working.” or “It was late, but we kept working.”" }
+    {
+      "c": "sva",
+      "p": "of-phrase",
+      "q": "The cost of the repairs ___ higher than we expected.",
+      "o": [
+        "was",
+        "were"
+      ],
+      "a": 0,
+      "e": "The subject is “cost” (singular). “Of the repairs” only describes it."
+    },
+    {
+      "c": "sva",
+      "p": "nearer-subject",
+      "q": "Neither my colleagues nor my boss ___ aware of the change.",
+      "o": [
+        "were",
+        "was"
+      ],
+      "a": 1,
+      "e": "With “neither…nor”, the verb agrees with the nearer subject: “boss” (singular)."
+    },
+    {
+      "c": "sva",
+      "p": "amount",
+      "q": "Five kilometers ___ a long way to walk in this heat.",
+      "o": [
+        "is",
+        "are"
+      ],
+      "a": 0,
+      "e": "A distance is treated as one amount, so it takes a singular verb."
+    },
+    {
+      "c": "sva",
+      "p": "indefinite-pronoun",
+      "q": "Which sentence is correct?",
+      "o": [
+        "Each of the reports need a signature.",
+        "Each of the reports needs a signature."
+      ],
+      "a": 1,
+      "e": "“Each” is the subject and it is singular, so the verb is “needs”."
+    },
+    {
+      "c": "pos",
+      "p": "adjective-basic",
+      "q": "We need a *quick* decision.",
+      "o": [
+        "Adverb",
+        "Adjective",
+        "Noun",
+        "Verb"
+      ],
+      "a": 1,
+      "e": "“Quick” describes the noun “decision”, so it’s an adjective. (“Quickly” would be the adverb.)"
+    },
+    {
+      "c": "pos",
+      "p": "noun-verb-same",
+      "q": "Please *email* me the schedule.",
+      "o": [
+        "Noun",
+        "Adjective",
+        "Verb",
+        "Adverb"
+      ],
+      "a": 2,
+      "e": "“Email” can be a noun or a verb. Here it’s the action you’re asking for, so it’s a verb."
+    },
+    {
+      "c": "pos",
+      "p": "conjunction-sub",
+      "q": "I'll call you *once* I land.",
+      "o": [
+        "Adverb",
+        "Preposition",
+        "Noun",
+        "Conjunction"
+      ],
+      "a": 3,
+      "e": "Here “once” means “as soon as” and joins two clauses, so it’s a conjunction."
+    },
+    {
+      "c": "tense",
+      "p": "past-perfect",
+      "q": "She ___ in Singapore for three years before she joined our company.",
+      "o": [
+        "has worked",
+        "had worked",
+        "works",
+        "is working"
+      ],
+      "a": 1,
+      "e": "Past perfect (had + past participle) shows an action that happened before another past action (joining the company)."
+    },
+    {
+      "c": "tense",
+      "p": "future-perfect",
+      "q": "We ___ the project by the end of this week.",
+      "o": [
+        "finished",
+        "have finished",
+        "will have finished",
+        "finish"
+      ],
+      "a": 2,
+      "e": "Future perfect (will have + past participle) for something completed before a future deadline, often with “by”."
+    },
+    {
+      "c": "tense",
+      "p": "present-perfect-continuous",
+      "q": "How long ___ you been waiting?",
+      "o": [
+        "are",
+        "did",
+        "were",
+        "have"
+      ],
+      "a": 3,
+      "e": "Present perfect continuous: have/has + been + -ing. In a question: How long have you been…?"
+    },
+    {
+      "c": "article",
+      "p": "a-an-sound",
+      "q": "My cousin is ___ engineer at a car company.",
+      "o": [
+        "a",
+        "an",
+        "the"
+      ],
+      "a": 1,
+      "e": "“Engineer” starts with a vowel sound, so use “an”. Use a/an for jobs: She is a nurse, he is an engineer."
+    },
+    {
+      "c": "article",
+      "p": "much-many",
+      "q": "We don't have ___ furniture in the new apartment yet.",
+      "o": [
+        "many",
+        "a few",
+        "much",
+        "a"
+      ],
+      "a": 2,
+      "e": "“Furniture” is uncountable in English, so use “much”, never “many” or “a furniture”."
+    },
+    {
+      "c": "prep",
+      "p": "time-in-on-at",
+      "q": "The report is due ___ Friday morning.",
+      "o": [
+        "in",
+        "on",
+        "at"
+      ],
+      "a": 1,
+      "e": "We say “in the morning”, but with a specific day it becomes “on”: on Friday morning."
+    },
+    {
+      "c": "prep",
+      "p": "adjective-preposition",
+      "q": "I'm not familiar ___ this software.",
+      "o": [
+        "with",
+        "about",
+        "to",
+        "of"
+      ],
+      "a": 0,
+      "e": "A person is “familiar with” something. (Something can be “familiar to” a person.)"
+    },
+    {
+      "c": "pronoun",
+      "p": "reflexive",
+      "q": "The CEO ___ answered our questions during the meeting.",
+      "o": [
+        "her",
+        "herself",
+        "hers"
+      ],
+      "a": 1,
+      "e": "A reflexive pronoun can add emphasis: the CEO herself = the CEO personally, not someone else."
+    },
+    {
+      "c": "pronoun",
+      "p": "relative-who-which-that",
+      "q": "This is the colleague ___ I told you about.",
+      "o": [
+        "which",
+        "whose",
+        "who",
+        "where"
+      ],
+      "a": 2,
+      "e": "Use “who” (or “that”) for people. “Which” is for things; “whose” shows possession."
+    },
+    {
+      "c": "compare",
+      "p": "irregular",
+      "q": "Traffic today is ___ than it was yesterday.",
+      "o": [
+        "worst",
+        "worse",
+        "more bad",
+        "badder"
+      ],
+      "a": 1,
+      "e": "Irregular comparative: bad → worse → worst. With “than”, use the comparative: worse."
+    },
+    {
+      "c": "words",
+      "p": "principal-principle",
+      "q": "Honesty is an important ___.",
+      "o": [
+        "principal",
+        "principle"
+      ],
+      "a": 1,
+      "e": "A “principle” is a rule or belief. A “principal” is the head of a school, or means “main”."
+    },
+    {
+      "c": "words",
+      "p": "teach-learn",
+      "q": "She ___ me how to use the new system.",
+      "o": [
+        "learned",
+        "taught"
+      ],
+      "a": 1,
+      "e": "To “teach” is to give knowledge; to “learn” is to receive it. She taught me; I learned."
+    },
+    {
+      "c": "correct",
+      "p": "although-but",
+      "q": "Which sentence is correct?",
+      "o": [
+        "Although it was late, but we kept working.",
+        "Although it was late, we kept working.",
+        "It was late, although, we kept working."
+      ],
+      "a": 1,
+      "e": "Use either “although” or “but”, not both. “Although it was late, we kept working.” or “It was late, but we kept working.”"
+    }
   ]
 }

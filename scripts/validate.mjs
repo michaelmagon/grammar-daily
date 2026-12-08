@@ -1,32 +1,23 @@
 #!/usr/bin/env node
 // Validates every daily question file in data/days/ against the rules in GENERATING.md.
 // Usage: node scripts/validate.mjs            (all files)
-//        node scripts/validate.mjs 2026-12-09 (one day, still checks duplicates against everything)
-import fs from "node:fs";
-import path from "node:path";
-import vm from "node:vm";
-import { fileURLToPath } from "node:url";
+//        node scripts/validate.mjs 2026-12-09 (one day, still checks history and duplicates against everything)
+import { loadRepo, rotationWindow, daysBetween, TIERS_FROM } from "./lib.mjs";
 
-const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const ctx = {};
-vm.createContext(ctx);
-vm.runInContext(fs.readFileSync(path.join(root, "questions.js"), "utf8") + ";this.__out = { QUESTIONS, CATEGORIES };", ctx);
-const { QUESTIONS, CATEGORIES } = ctx.__out;
-
-const daysDir = path.join(root, "data", "days");
-const files = fs.readdirSync(daysDir).filter(f => /^\d{4}-\d{2}-\d{2}\.json$/.test(f)).sort();
+const { QUESTIONS, CATEGORIES, PATTERNS, days } = loadRepo();
 const only = process.argv[2];
 const errors = [];
 const err = (where, msg) => errors.push(`${where}: ${msg}`);
 
-// Fingerprint = prompt + correct answer, normalized. Same sentence with the same answer = duplicate.
+for (const c of Object.keys(CATEGORIES)) if (!PATTERNS[c]) err("data/patterns.json", `no patterns for category "${c}"`);
+
+// Exact duplicate = same sentence with the same answer.
 const norm = s => s.toLowerCase().replace(/[“”"'’.,!?]/g, "").replace(/\s+/g, " ").trim();
 const fp = q => norm(q.q.startsWith("Which sentence") ? q.o[q.a] : q.q + " => " + q.o[q.a]);
 const seen = new Map();
 for (const q of QUESTIONS) seen.set(fp(q), `questions.js ${q.id}`);
 
-// Near-duplicate check: content words of the sentence + correct answer.
-// Two questions are "too similar" when 75%+ of the smaller word set appears in the other.
+// Near duplicate = 75%+ of the smaller set of content words appears in the other question.
 const STOP = new Set("the a an and or but to of in on at for with is are was were be been am i you he she it we they me him us them my your his her our their its this that these those im ive dont doesnt didnt which sentence correct than as more most".split(" "));
 const words = q => {
   const text = (q.q.startsWith("Which sentence") ? q.o[q.a] : q.q + " " + q.o[q.a]).toLowerCase().replace(/[’']/g, "");
@@ -40,12 +31,11 @@ const similar = (A, B) => {
 };
 const corpus = QUESTIONS.map(q => ({ where: `questions.js ${q.id}`, c: q.c, w: words(q) }));
 
-for (const file of files) {
-  const date = file.slice(0, 10);
+const TIER_NAMES = { 1: "warm-up", 2: "medium", 3: "hard", 4: "expert" };
+
+for (const { file, date, day, parseError } of days) {
+  if (parseError) { err(file, `invalid JSON (${parseError})`); continue; }
   const check = !only || only === date;
-  let day;
-  try { day = JSON.parse(fs.readFileSync(path.join(daysDir, file), "utf8")); }
-  catch (e) { err(file, `invalid JSON (${e.message})`); continue; }
   const qs = Array.isArray(day.questions) ? day.questions : [];
 
   if (check) {
@@ -56,6 +46,43 @@ for (const file of files) {
     for (const [c, v] of Object.entries(CATEGORIES)) {
       if ((counts[c] || 0) !== v.perDay) err(file, `category "${c}" has ${counts[c] || 0}, expected ${v.perDay}`);
     }
+
+    // Difficulty ramp: 5 questions per tier, listed easiest first, max 2 of one category per tier.
+    if (date >= TIERS_FROM) {
+      const tiers = { 1: 0, 2: 0, 3: 0, 4: 0 };
+      let prev = 0;
+      qs.forEach((q, i) => {
+        if (![1, 2, 3, 4].includes(q.d)) { err(`${file} #${i + 1}`, "d must be 1, 2, 3 or 4"); return; }
+        tiers[q.d]++;
+        if (q.d < prev) err(`${file} #${i + 1}`, "questions must be listed easiest first (d must never go down)");
+        prev = q.d;
+      });
+      for (const t of [1, 2, 3, 4]) if (tiers[t] !== 5) err(file, `has ${tiers[t]} ${TIER_NAMES[t]} (d=${t}) questions, expected 5`);
+      for (const t of [1, 2, 3, 4]) {
+        const per = {};
+        qs.filter(q => q.d === t).forEach(q => per[q.c] = (per[q.c] || 0) + 1);
+        for (const [c, n] of Object.entries(per)) if (n > 2) err(file, `${TIER_NAMES[t]} tier has ${n} "${c}" questions; spread categories, max 2 per tier`);
+      }
+    }
+
+    // Pattern rotation
+    const used = new Set();
+    qs.forEach((q, i) => {
+      const where = `${file} #${i + 1}`;
+      if (!PATTERNS[q.c] || !PATTERNS[q.c][q.p]) { err(where, `p "${q.p}" is not a pattern for "${q.c}" in data/patterns.json`); return; }
+      const key = `${q.c}/${q.p}`;
+      if (used.has(key)) err(where, `pattern ${key} is used twice in one day`);
+      used.add(key);
+      const win = rotationWindow(PATTERNS, CATEGORIES, q.c);
+      for (const other of days) {
+        if (other === undefined || other.date >= date || !other.day) continue;
+        const gap = daysBetween(other.date, date);
+        if (gap > win) continue;
+        if ((other.day.questions || []).some(o => o.c === q.c && o.p === q.p)) {
+          err(where, `pattern ${key} was used ${gap} day(s) earlier (${other.date}); "${q.c}" patterns can't repeat within ${win} days. Run node scripts/patterns.mjs ${date}`);
+        }
+      }
+    });
   }
 
   qs.forEach((q, i) => {
@@ -98,4 +125,4 @@ if (errors.length) {
   console.error(`✗ ${errors.length} problem(s):\n` + errors.map(e => "  - " + e).join("\n"));
   process.exit(1);
 }
-console.log(`✓ ${only || files.length + " day file(s)"} valid`);
+console.log(`✓ ${only || days.length + " day file(s)"} valid`);

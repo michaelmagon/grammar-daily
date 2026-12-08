@@ -2,71 +2,23 @@
   "date": "2026-12-10",
   "questions": [
     {
-      "c": "sva",
-      "q": "Twenty percent of the budget ___ spent on marketing.",
-      "o": [
-        "is",
-        "are"
-      ],
-      "a": 0,
-      "e": "With percentages and fractions, look at the noun after “of”. “Budget” is singular, so the verb is singular."
-    },
-    {
-      "c": "sva",
-      "q": "Politics ___ a topic we avoid at family dinners.",
-      "o": [
-        "are",
-        "is"
-      ],
-      "a": 1,
-      "e": "Names of fields ending in -s (politics, economics, physics) are singular when they name a subject."
-    },
-    {
-      "c": "sva",
-      "q": "Either the printer or the computers ___ causing the problem.",
-      "o": [
-        "is",
-        "are"
-      ],
-      "a": 1,
-      "e": "With “either…or”, the verb agrees with the nearer subject: “computers” (plural)."
-    },
-    {
-      "c": "sva",
-      "q": "The pair of shoes I bought last week ___ too tight.",
-      "o": [
-        "is",
-        "are"
-      ],
-      "a": 0,
-      "e": "The subject is “pair” (singular). “Of shoes” only describes it."
-    },
-    {
       "c": "pos",
-      "q": "*Despite* the delay, we finished on time.",
+      "p": "interjection",
+      "d": 1,
+      "q": "*Oops*, I sent the email to the wrong person.",
       "o": [
-        "Conjunction",
+        "Interjection",
         "Adverb",
         "Noun",
-        "Preposition"
+        "Conjunction"
       ],
-      "a": 3,
-      "e": "“Despite” is followed by a noun phrase (the delay), so it’s a preposition."
+      "a": 0,
+      "e": "“Oops” expresses a sudden feeling (noticing a small mistake), so it’s an interjection."
     },
     {
       "c": "pos",
-      "q": "Please *water* the plants while I'm away.",
-      "o": [
-        "Noun",
-        "Adjective",
-        "Verb",
-        "Adverb"
-      ],
-      "a": 2,
-      "e": "Here “water” is an action you do, so it’s a verb. It’s also a noun in “a glass of water”."
-    },
-    {
-      "c": "pos",
+      "p": "pronoun",
+      "d": 1,
       "q": "*Nobody* knew the answer.",
       "o": [
         "Pronoun",
@@ -79,6 +31,8 @@
     },
     {
       "c": "tense",
+      "p": "past-simple",
+      "d": 1,
       "q": "We ___ to the beach last weekend, but the weather was terrible.",
       "o": [
         "have gone",
@@ -90,41 +44,9 @@
       "e": "“Last weekend” is a finished time in the past, so use the simple past."
     },
     {
-      "c": "tense",
-      "q": "Next month, she ___ at this company for exactly five years.",
-      "o": [
-        "works",
-        "worked",
-        "will have worked",
-        "has worked"
-      ],
-      "a": 2,
-      "e": "Future perfect (will have + past participle) shows what will be complete by a future point."
-    },
-    {
-      "c": "tense",
-      "q": "The manager insisted that every employee ___ the form by Friday.",
-      "o": [
-        "submits",
-        "submit",
-        "submitted",
-        "will submit"
-      ],
-      "a": 1,
-      "e": "After verbs like insist, suggest and require, formal English uses the base form (subjunctive): “that he submit”."
-    },
-    {
       "c": "article",
-      "q": "We watched ___ interesting documentary about the ocean last night.",
-      "o": [
-        "a",
-        "an"
-      ],
-      "a": 1,
-      "e": "“Interesting” starts with a vowel sound, so use “an”."
-    },
-    {
-      "c": "article",
+      "p": "the-unique",
+      "d": 1,
       "q": "She is ___ only person in the office who speaks German.",
       "o": [
         "an",
@@ -137,6 +59,8 @@
     },
     {
       "c": "prep",
+      "p": "verb-preposition",
+      "d": 1,
       "q": "Our driver apologized ___ the long delay.",
       "o": [
         "for",
@@ -147,29 +71,49 @@
       "e": "We apologize “for” something and “to” someone."
     },
     {
-      "c": "prep",
-      "q": "My grandmother is afraid ___ flying.",
+      "c": "sva",
+      "p": "s-ending-singular",
+      "d": 2,
+      "q": "Politics ___ a topic we avoid at family dinners.",
       "o": [
-        "at",
-        "from",
-        "of"
-      ],
-      "a": 2,
-      "e": "The adjective “afraid” is followed by “of”: afraid of flying."
-    },
-    {
-      "c": "pronoun",
-      "q": "The kids made dinner by ___.",
-      "o": [
-        "them",
-        "themselves",
-        "theirselves"
+        "are",
+        "is"
       ],
       "a": 1,
-      "e": "Use a reflexive pronoun (themselves) when the subject and object are the same people. “Theirselves” isn’t standard."
+      "e": "Names of fields ending in -s (politics, economics, physics) are singular when they name a subject."
+    },
+    {
+      "c": "tense",
+      "p": "used-to",
+      "d": 2,
+      "q": "My father ___ smoke, but he quit ten years ago.",
+      "o": [
+        "was used to",
+        "used to",
+        "use to",
+        "is used to"
+      ],
+      "a": 1,
+      "e": "“Used to + verb” describes a past habit that has stopped. “Be used to” means “be accustomed to” and is followed by -ing."
     },
     {
       "c": "pronoun",
+      "p": "one-ones",
+      "d": 2,
+      "q": "I don't like these shoes. Do you have any red ___?",
+      "o": [
+        "one",
+        "it",
+        "ones",
+        "them"
+      ],
+      "a": 2,
+      "e": "Use “one” for a singular noun and “ones” for a plural noun so you don’t repeat it: red ones = red shoes."
+    },
+    {
+      "c": "pronoun",
+      "p": "possessive-pronoun",
+      "d": 2,
       "q": "These tickets aren't ours. Maybe they're ___.",
       "o": [
         "theirs",
@@ -180,7 +124,73 @@
       "e": "“Theirs” is a possessive pronoun that replaces “their tickets”. “Their” must be followed by a noun."
     },
     {
+      "c": "words",
+      "p": "remember-remind",
+      "d": 2,
+      "q": "Can you ___ me to call the dentist tomorrow?",
+      "o": [
+        "remember",
+        "remind"
+      ],
+      "a": 1,
+      "e": "To “remind” someone is to help them remember. You remember something yourself; you remind another person."
+    },
+    {
+      "c": "sva",
+      "p": "collective",
+      "d": 3,
+      "q": "The committee ___ meeting on Thursday to discuss the budget.",
+      "o": [
+        "is",
+        "are"
+      ],
+      "a": 0,
+      "e": "In American English, collective nouns like committee, team and staff usually take a singular verb. (British English often uses plural.)"
+    },
+    {
+      "c": "sva",
+      "p": "plural-only",
+      "d": 3,
+      "q": "My new glasses ___ much lighter than my old pair.",
+      "o": [
+        "are",
+        "is"
+      ],
+      "a": 0,
+      "e": "“Glasses” (for your eyes) is always plural, like jeans and scissors, so it takes a plural verb."
+    },
+    {
+      "c": "pos",
+      "p": "preposition",
+      "d": 3,
+      "q": "*Despite* the delay, we finished on time.",
+      "o": [
+        "Conjunction",
+        "Adverb",
+        "Noun",
+        "Preposition"
+      ],
+      "a": 3,
+      "e": "“Despite” is followed by a noun phrase (the delay), so it’s a preposition."
+    },
+    {
+      "c": "prep",
+      "p": "by-until",
+      "d": 3,
+      "q": "Please send me the files ___ Friday at the latest.",
+      "o": [
+        "until",
+        "by",
+        "since",
+        "during"
+      ],
+      "a": 1,
+      "e": "“By” gives a deadline (no later than). “Until” means an action continues up to that time."
+    },
+    {
       "c": "compare",
+      "p": "multiple-as-as",
+      "d": 3,
       "q": "My new commute is twice as ___ as my old one.",
       "o": [
         "long",
@@ -192,17 +202,49 @@
       "e": "To say how many times bigger something is, use “twice / three times + as + adjective + as”. The adjective stays in its basic form."
     },
     {
-      "c": "words",
-      "q": "The weather has a big ___ on our mood.",
+      "c": "sva",
+      "p": "fraction-percent",
+      "d": 4,
+      "q": "Twenty percent of the budget ___ spent on marketing.",
       "o": [
-        "affect",
-        "effect"
+        "is",
+        "are"
+      ],
+      "a": 0,
+      "e": "With percentages and fractions, look at the noun after “of”. “Budget” is singular, so the verb is singular."
+    },
+    {
+      "c": "tense",
+      "p": "subjunctive",
+      "d": 4,
+      "q": "The manager insisted that every employee ___ the form by Friday.",
+      "o": [
+        "submits",
+        "submit",
+        "submitted",
+        "will submit"
       ],
       "a": 1,
-      "e": "“Effect” is the noun (a result). “Affect” is usually the verb: the weather affects us."
+      "e": "After verbs like insist, suggest and require, formal English uses the base form (subjunctive): “that he submit”."
+    },
+    {
+      "c": "article",
+      "p": "few-little",
+      "d": 4,
+      "q": "There's ___ milk left, so I'll buy more on the way home.",
+      "o": [
+        "few",
+        "a few",
+        "little",
+        "many"
+      ],
+      "a": 2,
+      "e": "“Little” (without “a”) means “not much” and goes with uncountable nouns like milk. “Few / a few” are for countable nouns."
     },
     {
       "c": "words",
+      "p": "rise-raise",
+      "d": 4,
       "q": "Prices usually ___ every December.",
       "o": [
         "rise",
@@ -213,6 +255,8 @@
     },
     {
       "c": "correct",
+      "p": "inversion",
+      "d": 4,
       "q": "Which sentence is correct?",
       "o": [
         "Hardly I had arrived when it started to rain.",

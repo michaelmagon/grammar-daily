@@ -15,6 +15,8 @@ Progress (scores, streaks, mastery) is saved in the browser on each Mac.
 - Every night a scheduled Claude job writes the next day's 20 questions to `data/days/YYYY-MM-DD.json`, following [GENERATING.md](GENERATING.md), and pushes them here.
 - When you press **Play**, the app downloads that day's file from this repo.
 - If you're offline or a day's file is missing, the app builds a set from the built-in bank in `questions.js`.
+- Each day gets harder as you go: Warm-up (1–5), Medium (6–10), Hard (11–15) and Expert (16–20).
+- Every question is tagged with a grammar pattern from `data/patterns.json`. A pattern can't come back until the others in its category have had a turn (`node scripts/patterns.mjs` shows what's available).
 - Questions from past days are added to **Practice** mode.
 
 ## Checking questions
@@ -23,4 +25,4 @@ Progress (scores, streaks, mastery) is saved in the browser on each Mac.
 node scripts/validate.mjs
 ```
 
-This checks the format, the mix of categories (4 agreement, 3 parts of speech, 3 tenses, 2 articles, 2 prepositions, 2 pronouns, 1 comparison, 2 confusing words, 1 correct sentence), and duplicates. It also runs on GitHub after every push.
+This checks the format, the easy-to-hard order, pattern rotation, the mix of categories (4 agreement, 3 parts of speech, 3 tenses, 2 articles, 2 prepositions, 2 pronouns, 1 comparison, 2 confusing words, 1 correct sentence), and duplicates. It also runs on GitHub after every push.

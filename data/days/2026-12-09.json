@@ -3,6 +3,8 @@
   "questions": [
     {
       "c": "sva",
+      "p": "there-here",
+      "d": 1,
       "q": "There ___ several mistakes in the invoice.",
       "o": [
         "is",
@@ -12,37 +14,9 @@
       "e": "The verb agrees with the noun after “there”: “mistakes” is plural, so use “are”."
     },
     {
-      "c": "sva",
-      "q": "Everyone in my family ___ coffee in the morning.",
-      "o": [
-        "likes",
-        "like"
-      ],
-      "a": 0,
-      "e": "“Everyone” is singular, even though it means many people, so it takes “likes”."
-    },
-    {
-      "c": "sva",
-      "q": "Every manager and supervisor ___ required to attend the training.",
-      "o": [
-        "is",
-        "are"
-      ],
-      "a": 0,
-      "e": "When “every” or “each” comes before nouns joined by “and”, the subject is treated as singular: every manager and supervisor is."
-    },
-    {
-      "c": "sva",
-      "q": "A number of employees ___ asked to work from home next week.",
-      "o": [
-        "has been",
-        "have been"
-      ],
-      "a": 1,
-      "e": "“A number of” means “several” and takes a plural verb. (“The number of” is singular.)"
-    },
-    {
       "c": "pos",
+      "p": "adverb-ly",
+      "d": 1,
       "q": "She speaks *fluently* in meetings.",
       "o": [
         "Adjective",
@@ -54,79 +28,9 @@
       "e": "“Fluently” describes how she speaks, so it is an adverb."
     },
     {
-      "c": "pos",
-      "q": "The hotel offers free *parking* for guests.",
-      "o": [
-        "Verb",
-        "Adjective",
-        "Noun",
-        "Adverb"
-      ],
-      "a": 2,
-      "e": "Here “parking” is the thing the hotel offers, so it works as a noun."
-    },
-    {
-      "c": "pos",
-      "q": "We left *before* the meeting ended.",
-      "o": [
-        "Preposition",
-        "Conjunction",
-        "Adverb",
-        "Noun"
-      ],
-      "a": 1,
-      "e": "Here “before” connects two clauses (“we left” and “the meeting ended”), so it is a conjunction."
-    },
-    {
-      "c": "tense",
-      "q": "If I ___ more time, I would travel more.",
-      "o": [
-        "had",
-        "have",
-        "would have",
-        "will have"
-      ],
-      "a": 0,
-      "e": "For an unreal present situation, use the past form in the “if” clause and “would” in the result."
-    },
-    {
-      "c": "tense",
-      "q": "When I got to the office, the meeting ___.",
-      "o": [
-        "has started",
-        "had already started",
-        "already starts",
-        "starts"
-      ],
-      "a": 1,
-      "e": "The meeting started before I got there, so use the past perfect for the earlier action."
-    },
-    {
-      "c": "tense",
-      "q": "If she had taken the job in Dubai, she ___ there now.",
-      "o": [
-        "would have lived",
-        "would live",
-        "will live",
-        "lived"
-      ],
-      "a": 1,
-      "e": "This is a mixed conditional: a past condition (had taken) with a present result (now), so use “would + base verb”."
-    },
-    {
       "c": "article",
-      "q": "She gave me ___ useful advice about the interview.",
-      "o": [
-        "a",
-        "an",
-        "some",
-        "many"
-      ],
-      "a": 2,
-      "e": "“Advice” is uncountable, so it cannot take “a” or “an”, or “many”. Use “some”."
-    },
-    {
-      "c": "article",
+      "p": "the-names",
+      "d": 1,
       "q": "He plays ___ guitar in a band.",
       "o": [
         "a",
@@ -138,6 +42,8 @@
     },
     {
       "c": "prep",
+      "p": "since-for-during",
+      "d": 1,
       "q": "We have lived in this city ___ 2019.",
       "o": [
         "since",
@@ -149,19 +55,9 @@
       "e": "Use “since” with a starting point in time (2019). Use “for” with a length of time (five years)."
     },
     {
-      "c": "prep",
-      "q": "Our flight was cancelled because ___ the storm.",
-      "o": [
-        "of",
-        "from",
-        "by",
-        "for"
-      ],
-      "a": 0,
-      "e": "“Because” + a full clause (because it stormed); “because of” + a noun (because of the storm)."
-    },
-    {
       "c": "pronoun",
+      "p": "subject-object",
+      "d": 1,
       "q": "My brother and ___ are going to the airport.",
       "o": [
         "me",
@@ -172,18 +68,35 @@
       "e": "“My brother and ___” is the subject. Test it: “I am going”, not “me am going”."
     },
     {
-      "c": "pronoun",
-      "q": "Between you and ___, the plan is risky.",
+      "c": "sva",
+      "p": "gerund-subject",
+      "d": 2,
+      "q": "Working from home ___ me more time with my family.",
       "o": [
-        "me",
-        "I",
-        "myself"
+        "gives",
+        "give"
       ],
       "a": 0,
-      "e": "After a preposition (“between”), use the object form “me”."
+      "e": "An -ing phrase used as the subject (working from home) is singular, so the verb takes -s: gives."
+    },
+    {
+      "c": "tense",
+      "p": "second-conditional",
+      "d": 2,
+      "q": "If I ___ more time, I would travel more.",
+      "o": [
+        "had",
+        "have",
+        "would have",
+        "will have"
+      ],
+      "a": 0,
+      "e": "For an unreal present situation, use the past form in the “if” clause and “would” in the result."
     },
     {
       "c": "compare",
+      "p": "superlative-of-in",
+      "d": 2,
       "q": "Of the three hotels, this one is the ___.",
       "o": [
         "more cheap",
@@ -196,16 +109,8 @@
     },
     {
       "c": "words",
-      "q": "The new rules ___ all employees.",
-      "o": [
-        "affect",
-        "effect"
-      ],
-      "a": 0,
-      "e": "“Affect” is usually the verb (to influence). “Effect” is usually the noun (a result)."
-    },
-    {
-      "c": "words",
+      "p": "borrow-lend",
+      "d": 2,
       "q": "Could you ___ me your charger for a few hours?",
       "o": [
         "borrow",
@@ -216,6 +121,8 @@
     },
     {
       "c": "correct",
+      "p": "verb-form-after-auxiliary",
+      "d": 2,
       "q": "Which sentence is correct?",
       "o": [
         "I didn't went to the party.",
@@ -224,6 +131,140 @@
       ],
       "a": 1,
       "e": "After “didn’t”, use the base form of the verb: didn’t go, not didn’t went."
+    },
+    {
+      "c": "pos",
+      "p": "gerund-noun",
+      "d": 3,
+      "q": "The hotel offers free *parking* for guests.",
+      "o": [
+        "Verb",
+        "Adjective",
+        "Noun",
+        "Adverb"
+      ],
+      "a": 2,
+      "e": "Here “parking” is the thing the hotel offers, so it works as a noun."
+    },
+    {
+      "c": "tense",
+      "p": "present-perfect-yet-already",
+      "d": 3,
+      "q": "I ___ three cups of coffee already this morning.",
+      "o": [
+        "have had",
+        "had had",
+        "have",
+        "am having"
+      ],
+      "a": 0,
+      "e": "Use the present perfect with “already” for something that has happened in a time period that isn’t finished yet (this morning)."
+    },
+    {
+      "c": "article",
+      "p": "countable-uncountable",
+      "d": 3,
+      "q": "She gave me ___ useful advice about the interview.",
+      "o": [
+        "a",
+        "an",
+        "some",
+        "many"
+      ],
+      "a": 2,
+      "e": "“Advice” is uncountable, so it cannot take “a” or “an”, or “many”. Use “some”."
+    },
+    {
+      "c": "pronoun",
+      "p": "relative-whose",
+      "d": 3,
+      "q": "I met a designer ___ work appeared in the magazine.",
+      "o": [
+        "who",
+        "whose",
+        "which",
+        "whom"
+      ],
+      "a": 1,
+      "e": "“Whose” shows possession: the designer’s work → whose work."
+    },
+    {
+      "c": "words",
+      "p": "affect-effect",
+      "d": 3,
+      "q": "The new rules ___ all employees.",
+      "o": [
+        "affect",
+        "effect"
+      ],
+      "a": 0,
+      "e": "“Affect” is usually the verb (to influence). “Effect” is usually the noun (a result)."
+    },
+    {
+      "c": "sva",
+      "p": "each-every-compound",
+      "d": 4,
+      "q": "Every manager and supervisor ___ required to attend the training.",
+      "o": [
+        "is",
+        "are"
+      ],
+      "a": 0,
+      "e": "When “every” or “each” comes before nouns joined by “and”, the subject is treated as singular: every manager and supervisor is."
+    },
+    {
+      "c": "sva",
+      "p": "number-of",
+      "d": 4,
+      "q": "A number of employees ___ asked to work from home next week.",
+      "o": [
+        "has been",
+        "have been"
+      ],
+      "a": 1,
+      "e": "“A number of” means “several” and takes a plural verb. (“The number of” is singular.)"
+    },
+    {
+      "c": "pos",
+      "p": "prep-vs-conj",
+      "d": 4,
+      "q": "We left *before* the meeting ended.",
+      "o": [
+        "Preposition",
+        "Conjunction",
+        "Adverb",
+        "Noun"
+      ],
+      "a": 1,
+      "e": "Here “before” connects two clauses (“we left” and “the meeting ended”), so it is a conjunction."
+    },
+    {
+      "c": "tense",
+      "p": "mixed-conditional",
+      "d": 4,
+      "q": "If she had taken the job in Dubai, she ___ there now.",
+      "o": [
+        "would have lived",
+        "would live",
+        "will live",
+        "lived"
+      ],
+      "a": 1,
+      "e": "This is a mixed conditional: a past condition (had taken) with a present result (now), so use “would + base verb”."
+    },
+    {
+      "c": "prep",
+      "p": "complex-preposition",
+      "d": 4,
+      "q": "Our flight was cancelled because ___ the storm.",
+      "o": [
+        "of",
+        "from",
+        "by",
+        "for"
+      ],
+      "a": 0,
+      "e": "“Because” + a full clause (because it stormed); “because of” + a noun (because of the storm)."
     }
   ]
 }

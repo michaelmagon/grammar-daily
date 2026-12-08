@@ -100,6 +100,11 @@
   .qhead { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 12px; }
   .chip { font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.07em; color: var(--accent); }
   .count { font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
+  .tier { font-weight: 700; }
+  .tier.t1 { color: var(--good); }
+  .tier.t2 { color: #c99a2e; }
+  .tier.t3 { color: #d9773a; }
+  .tier.t4 { color: var(--bad); }
   .instruction { font-size: 14px; color: var(--muted); margin: 0 0 8px; }
   .prompt { font-family: var(--serif); font-size: 28px; line-height: 1.35; margin: 0 0 26px; letter-spacing: -0.01em; }
   .prompt .blank { display: inline-block; min-width: 70px; border-bottom: 2px solid var(--ink); margin: 0 2px; transform: translateY(-4px); }
@@ -198,6 +203,7 @@
   // Daily sets are written each night by a scheduled job and published here (see GENERATING.md).
   const REPO_URL = "https://github.com/michaelmagon/grammar-daily";
   const REMOTE_BASE = "https://raw.githubusercontent.com/michaelmagon/grammar-daily/main/data/days/";
+  const TIERS = { 1: "Warm-up", 2: "Medium", 3: "Hard", 4: "Expert" };
   const byId = Object.fromEntries(QUESTIONS.map(q => [q.id, q]));
   const app = document.getElementById("app");
 
@@ -281,9 +287,13 @@
       const rand = rng(hashStr("grammar-" + k));
       let items, source;
       if (remote) {
-        const qs = remote.map((q, i) => ({ id: `${k}-${i + 1}`, c: q.c, q: q.q, o: q.o, a: q.a, e: q.e }));
+        const qs = remote.map((q, i) => ({ id: `${k}-${i + 1}`, c: q.c, q: q.q, o: q.o, a: q.a, e: q.e, ...(TIERS[q.d] ? { d: q.d } : {}) }));
         qs.forEach(q => { state.remote[q.id] = q; byId[q.id] = q; });
-        items = shuffle(qs, rand).map(q => ({ id: q.id, order: optionOrder(q, rand) }));
+        // Sets with difficulty tiers play easy → hard (shuffled within each tier); older sets are shuffled.
+        const ramped = qs.every(q => q.d)
+          ? [1, 2, 3, 4].flatMap(t => shuffle(qs.filter(q => q.d === t), rand))
+          : shuffle(qs, rand);
+        items = ramped.map(q => ({ id: q.id, order: optionOrder(q, rand) }));
         source = "online";
       } else {
         const plan = Object.entries(CATEGORIES).map(([c, v]) => [c, v.perDay]);
@@ -461,7 +471,7 @@
     const keys = "ABCD";
     app.innerHTML = `
       <div class="progress">${prog}</div>
-      <div class="qhead"><span class="chip">${CATEGORIES[q.c].name}</span><span class="count">${s.mode === "practice" ? "Practice · " : ""}${s.idx + 1} / ${total}</span></div>
+      <div class="qhead"><span class="chip">${CATEGORIES[q.c].name}</span><span class="count">${s.mode === "practice" ? "Practice · " : ""}${s.mode === "daily" && TIERS[q.d] ? `<span class="tier t${q.d}">${TIERS[q.d]}</span> · ` : ""}${s.idx + 1} / ${total}</span></div>
       <p class="instruction">${instruction(q)}</p>
       <div class="prompt">${q.q.startsWith("Which sentence") ? "Which sentence is correct?" : fmtPrompt(q.q)}</div>
       <div class="options">${item.order.map((oi, n) => `<button class="opt" data-oi="${oi}"><span class="k">${keys[n]}</span><span>${esc(q.o[oi])}</span></button>`).join("")}</div>
@@ -602,7 +612,7 @@
   }
   document.getElementById("helpBtn").onclick = () => modal(`
     <h3>How To Play</h3>
-    <p>Answer 20 grammar questions. A new set appears every day at midnight.</p>
+    <p>Answer 20 grammar questions. A new set appears every day at midnight. The questions get harder as you go: <b>Warm-up</b> (1–5), <b>Medium</b> (6–10), <b>Hard</b> (11–15) and <b>Expert</b> (16–20).</p>
     <ul>
       <li><b>Fill in the blank</b> — pick the word that makes the sentence correct.</li>
       <li><b>Parts of speech</b> — say what the <mark style="background:var(--mark);padding:0 3px;border-radius:3px">highlighted</mark> word is: noun, verb, adjective, adverb…</li>
