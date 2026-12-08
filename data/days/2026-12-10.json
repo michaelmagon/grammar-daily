@@ -1,25 +1,226 @@
 {
   "date": "2026-12-10",
   "questions": [
-    { "c": "sva", "q": "Twenty percent of the budget ___ spent on marketing.", "o": ["is", "are"], "a": 0, "e": "With percentages and fractions, look at the noun after “of”. “Budget” is singular, so the verb is singular." },
-    { "c": "sva", "q": "Politics ___ a topic we avoid at family dinners.", "o": ["are", "is"], "a": 1, "e": "Names of fields ending in -s (politics, economics, physics) are singular when they name a subject." },
-    { "c": "sva", "q": "Either the printer or the computers ___ causing the problem.", "o": ["is", "are"], "a": 1, "e": "With “either…or”, the verb agrees with the nearer subject: “computers” (plural)." },
-    { "c": "sva", "q": "The pair of shoes I bought last week ___ too tight.", "o": ["is", "are"], "a": 0, "e": "The subject is “pair” (singular). “Of shoes” only describes it." },
-    { "c": "pos", "q": "*Despite* the delay, we finished on time.", "o": ["Conjunction", "Adverb", "Noun", "Preposition"], "a": 3, "e": "“Despite” is followed by a noun phrase (the delay), so it’s a preposition." },
-    { "c": "pos", "q": "Please *water* the plants while I'm away.", "o": ["Noun", "Adjective", "Verb", "Adverb"], "a": 2, "e": "Here “water” is an action you do, so it’s a verb. It’s also a noun in “a glass of water”." },
-    { "c": "pos", "q": "*Nobody* knew the answer.", "o": ["Pronoun", "Noun", "Adjective", "Adverb"], "a": 0, "e": "“Nobody” stands in for people without naming them, so it’s an indefinite pronoun." },
-    { "c": "tense", "q": "We ___ to the beach last weekend, but the weather was terrible.", "o": ["have gone", "go", "are going", "went"], "a": 3, "e": "“Last weekend” is a finished time in the past, so use the simple past." },
-    { "c": "tense", "q": "Next month, she ___ at this company for exactly five years.", "o": ["works", "worked", "will have worked", "has worked"], "a": 2, "e": "Future perfect (will have + past participle) shows what will be complete by a future point." },
-    { "c": "tense", "q": "The manager insisted that every employee ___ the form by Friday.", "o": ["submits", "submit", "submitted", "will submit"], "a": 1, "e": "After verbs like insist, suggest and require, formal English uses the base form (subjunctive): “that he submit”." },
-    { "c": "article", "q": "We watched ___ interesting documentary about the ocean last night.", "o": ["a", "the", "an"], "a": 2, "e": "“Interesting” starts with a vowel sound, so use “an”." },
-    { "c": "article", "q": "She is ___ only person in the office who speaks German.", "o": ["an", "the", "a", "— (no article)"], "a": 1, "e": "“Only” makes the noun unique, so it takes “the”." },
-    { "c": "prep", "q": "Our driver apologized ___ the long delay.", "o": ["for", "of", "to"], "a": 0, "e": "We apologize “for” something and “to” someone." },
-    { "c": "prep", "q": "My grandmother is afraid ___ flying.", "o": ["at", "from", "of"], "a": 2, "e": "The adjective “afraid” is followed by “of”: afraid of flying." },
-    { "c": "pronoun", "q": "The kids made dinner by ___.", "o": ["them", "themselves", "theirselves"], "a": 1, "e": "Use a reflexive pronoun (themselves) when the subject and object are the same people. “Theirselves” isn’t standard." },
-    { "c": "pronoun", "q": "These tickets aren't ours. Maybe they're ___.", "o": ["theirs", "their", "them"], "a": 0, "e": "“Theirs” is a possessive pronoun that replaces “their tickets”. “Their” must be followed by a noun." },
-    { "c": "compare", "q": "The more you practice, the ___ you become.", "o": ["best", "more good", "good", "better"], "a": 3, "e": "The comparative of “good” is “better”. The pattern is “the + comparative, the + comparative”." },
-    { "c": "words", "q": "The weather has a big ___ on our mood.", "o": ["affect", "effect"], "a": 1, "e": "“Effect” is the noun (a result). “Affect” is usually the verb: the weather affects us." },
-    { "c": "words", "q": "Prices usually ___ every December.", "o": ["rise", "raise"], "a": 0, "e": "“Rise” has no object (prices rise). “Raise” needs an object: companies raise prices." },
-    { "c": "correct", "q": "Which sentence is correct?", "o": ["She suggested me to take a break.", "She suggested that I take a break."], "a": 1, "e": "“Suggest” isn’t followed by an object + to-infinitive. Use “suggest that + subject + base verb”." }
+    {
+      "c": "sva",
+      "q": "Twenty percent of the budget ___ spent on marketing.",
+      "o": [
+        "is",
+        "are"
+      ],
+      "a": 0,
+      "e": "With percentages and fractions, look at the noun after “of”. “Budget” is singular, so the verb is singular."
+    },
+    {
+      "c": "sva",
+      "q": "Politics ___ a topic we avoid at family dinners.",
+      "o": [
+        "are",
+        "is"
+      ],
+      "a": 1,
+      "e": "Names of fields ending in -s (politics, economics, physics) are singular when they name a subject."
+    },
+    {
+      "c": "sva",
+      "q": "Either the printer or the computers ___ causing the problem.",
+      "o": [
+        "is",
+        "are"
+      ],
+      "a": 1,
+      "e": "With “either…or”, the verb agrees with the nearer subject: “computers” (plural)."
+    },
+    {
+      "c": "sva",
+      "q": "The pair of shoes I bought last week ___ too tight.",
+      "o": [
+        "is",
+        "are"
+      ],
+      "a": 0,
+      "e": "The subject is “pair” (singular). “Of shoes” only describes it."
+    },
+    {
+      "c": "pos",
+      "q": "*Despite* the delay, we finished on time.",
+      "o": [
+        "Conjunction",
+        "Adverb",
+        "Noun",
+        "Preposition"
+      ],
+      "a": 3,
+      "e": "“Despite” is followed by a noun phrase (the delay), so it’s a preposition."
+    },
+    {
+      "c": "pos",
+      "q": "Please *water* the plants while I'm away.",
+      "o": [
+        "Noun",
+        "Adjective",
+        "Verb",
+        "Adverb"
+      ],
+      "a": 2,
+      "e": "Here “water” is an action you do, so it’s a verb. It’s also a noun in “a glass of water”."
+    },
+    {
+      "c": "pos",
+      "q": "*Nobody* knew the answer.",
+      "o": [
+        "Pronoun",
+        "Noun",
+        "Adjective",
+        "Adverb"
+      ],
+      "a": 0,
+      "e": "“Nobody” stands in for people without naming them, so it’s an indefinite pronoun."
+    },
+    {
+      "c": "tense",
+      "q": "We ___ to the beach last weekend, but the weather was terrible.",
+      "o": [
+        "have gone",
+        "go",
+        "are going",
+        "went"
+      ],
+      "a": 3,
+      "e": "“Last weekend” is a finished time in the past, so use the simple past."
+    },
+    {
+      "c": "tense",
+      "q": "Next month, she ___ at this company for exactly five years.",
+      "o": [
+        "works",
+        "worked",
+        "will have worked",
+        "has worked"
+      ],
+      "a": 2,
+      "e": "Future perfect (will have + past participle) shows what will be complete by a future point."
+    },
+    {
+      "c": "tense",
+      "q": "The manager insisted that every employee ___ the form by Friday.",
+      "o": [
+        "submits",
+        "submit",
+        "submitted",
+        "will submit"
+      ],
+      "a": 1,
+      "e": "After verbs like insist, suggest and require, formal English uses the base form (subjunctive): “that he submit”."
+    },
+    {
+      "c": "article",
+      "q": "We watched ___ interesting documentary about the ocean last night.",
+      "o": [
+        "a",
+        "an"
+      ],
+      "a": 1,
+      "e": "“Interesting” starts with a vowel sound, so use “an”."
+    },
+    {
+      "c": "article",
+      "q": "She is ___ only person in the office who speaks German.",
+      "o": [
+        "an",
+        "the",
+        "a",
+        "— (no article)"
+      ],
+      "a": 1,
+      "e": "“Only” makes the noun unique, so it takes “the”."
+    },
+    {
+      "c": "prep",
+      "q": "Our driver apologized ___ the long delay.",
+      "o": [
+        "for",
+        "of",
+        "to"
+      ],
+      "a": 0,
+      "e": "We apologize “for” something and “to” someone."
+    },
+    {
+      "c": "prep",
+      "q": "My grandmother is afraid ___ flying.",
+      "o": [
+        "at",
+        "from",
+        "of"
+      ],
+      "a": 2,
+      "e": "The adjective “afraid” is followed by “of”: afraid of flying."
+    },
+    {
+      "c": "pronoun",
+      "q": "The kids made dinner by ___.",
+      "o": [
+        "them",
+        "themselves",
+        "theirselves"
+      ],
+      "a": 1,
+      "e": "Use a reflexive pronoun (themselves) when the subject and object are the same people. “Theirselves” isn’t standard."
+    },
+    {
+      "c": "pronoun",
+      "q": "These tickets aren't ours. Maybe they're ___.",
+      "o": [
+        "theirs",
+        "their",
+        "them"
+      ],
+      "a": 0,
+      "e": "“Theirs” is a possessive pronoun that replaces “their tickets”. “Their” must be followed by a noun."
+    },
+    {
+      "c": "compare",
+      "q": "My new commute is twice as ___ as my old one.",
+      "o": [
+        "long",
+        "longer",
+        "longest",
+        "more long"
+      ],
+      "a": 0,
+      "e": "To say how many times bigger something is, use “twice / three times + as + adjective + as”. The adjective stays in its basic form."
+    },
+    {
+      "c": "words",
+      "q": "The weather has a big ___ on our mood.",
+      "o": [
+        "affect",
+        "effect"
+      ],
+      "a": 1,
+      "e": "“Effect” is the noun (a result). “Affect” is usually the verb: the weather affects us."
+    },
+    {
+      "c": "words",
+      "q": "Prices usually ___ every December.",
+      "o": [
+        "rise",
+        "raise"
+      ],
+      "a": 0,
+      "e": "“Rise” has no object (prices rise). “Raise” needs an object: companies raise prices."
+    },
+    {
+      "c": "correct",
+      "q": "Which sentence is correct?",
+      "o": [
+        "Hardly I had arrived when it started to rain.",
+        "Hardly had I arrived when it started to rain.",
+        "Hardly had I arrived than it started to rain."
+      ],
+      "a": 1,
+      "e": "When a sentence starts with “Hardly”, the helping verb comes before the subject (had I). “Hardly” pairs with “when”; “no sooner” pairs with “than”."
+    }
   ]
 }
