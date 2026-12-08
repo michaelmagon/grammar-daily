@@ -1,0 +1,269 @@
+{
+  "date": "2026-12-11",
+  "questions": [
+    {
+      "c": "pos",
+      "p": "adjective-participle",
+      "d": 1,
+      "q": "The lecture felt *tiring* after a long day at work.",
+      "o": [
+        "Adjective",
+        "Verb",
+        "Noun",
+        "Adverb"
+      ],
+      "a": 0,
+      "e": "“Tiring” describes how the lecture felt, so here it works as an adjective."
+    },
+    {
+      "c": "tense",
+      "p": "base-after-did",
+      "d": 1,
+      "q": "She didn't ___ her homework before dinner.",
+      "o": [
+        "finished",
+        "finish",
+        "finishes"
+      ],
+      "a": 1,
+      "e": "After “did/didn’t”, use the base form of the verb. The past tense is already shown by “did”."
+    },
+    {
+      "c": "article",
+      "p": "some-any",
+      "d": 1,
+      "q": "I can't find ___ good restaurants near the hotel.",
+      "o": [
+        "some",
+        "any",
+        "a"
+      ],
+      "a": 1,
+      "e": "In negative sentences we use “any”, not “some”. “A” can’t go before a plural noun."
+    },
+    {
+      "c": "sva",
+      "p": "irregular-plural",
+      "d": 1,
+      "q": "The police ___ still looking for the stolen car.",
+      "o": [
+        "are",
+        "is"
+      ],
+      "a": 0,
+      "e": "“Police” is always plural, so it takes a plural verb even though it has no -s."
+    },
+    {
+      "c": "prep",
+      "p": "arrive-in-at",
+      "d": 1,
+      "q": "Our delegation arrived ___ the conference center just before noon.",
+      "o": [
+        "at",
+        "in",
+        "to"
+      ],
+      "a": 0,
+      "e": "Use “arrive at” for a specific place such as an airport or station, and “arrive in” for a city or country. We never say “arrive to”."
+    },
+    {
+      "c": "pos",
+      "p": "abstract-noun",
+      "d": 2,
+      "q": "The *freedom* to choose their hours makes employees happier.",
+      "o": [
+        "Adjective",
+        "Noun",
+        "Verb",
+        "Adverb"
+      ],
+      "a": 1,
+      "e": "“Freedom” is an abstract noun made from “free” plus -dom. It names an idea, not a physical thing."
+    },
+    {
+      "c": "words",
+      "p": "accept-except",
+      "d": 2,
+      "q": "The store takes every credit card ___ one brand from overseas.",
+      "o": [
+        "accept",
+        "except"
+      ],
+      "a": 1,
+      "e": "“Except” means “not including”. “Accept” is a verb meaning “receive” or “agree to”."
+    },
+    {
+      "c": "pronoun",
+      "p": "demonstrative",
+      "d": 2,
+      "q": "I bought this phone last year, but ___ one in the shop window is newer.",
+      "o": [
+        "those",
+        "these",
+        "that"
+      ],
+      "a": 2,
+      "e": "“One” is singular, so it needs a singular demonstrative. “That one” points to something farther away; “those” and “these” are plural."
+    },
+    {
+      "c": "sva",
+      "p": "and-compound",
+      "d": 2,
+      "q": "My boss and my mentor ___ coming to the event.",
+      "o": [
+        "are",
+        "is"
+      ],
+      "a": 0,
+      "e": "Two subjects joined by “and” are plural. The repeated “my” shows they are two different people."
+    },
+    {
+      "c": "compare",
+      "p": "as-as",
+      "d": 2,
+      "q": "Her new car is almost as ___ as a sports car.",
+      "o": [
+        "expensive",
+        "more expensive",
+        "expensively"
+      ],
+      "a": 0,
+      "e": "Use the basic adjective between “as … as”. Don’t use the comparative form, and an adjective (not an adverb) describes the car."
+    },
+    {
+      "c": "tense",
+      "p": "first-conditional",
+      "d": 3,
+      "q": "If it ___ tomorrow, we will cancel the picnic.",
+      "o": [
+        "will rain",
+        "rained",
+        "rains"
+      ],
+      "a": 2,
+      "e": "In a real future condition, use the present simple in the “if” clause and “will” in the result clause. We don’t use “will” after “if”."
+    },
+    {
+      "c": "article",
+      "p": "fewer-less",
+      "d": 3,
+      "q": "Our new system means ___ paperwork for everyone.",
+      "o": [
+        "fewer",
+        "less",
+        "a few"
+      ],
+      "a": 1,
+      "e": "“Paperwork” is uncountable, so use “less”. “Fewer” is used with countable plural nouns."
+    },
+    {
+      "c": "prep",
+      "p": "between-among",
+      "d": 3,
+      "q": "A long-standing friendship exists ___ the two families.",
+      "o": [
+        "among",
+        "between",
+        "with"
+      ],
+      "a": 1,
+      "e": "Use “between” for two people or groups, and “among” for three or more."
+    },
+    {
+      "c": "words",
+      "p": "advice-advise",
+      "d": 3,
+      "q": "Could you ___ me which train to take?",
+      "o": [
+        "advice",
+        "advise"
+      ],
+      "a": 1,
+      "e": "“Advise” is the verb and “advice” is the noun. After “could you”, we need the verb."
+    },
+    {
+      "c": "pos",
+      "p": "adverb-degree",
+      "d": 3,
+      "q": "The results were *surprisingly* good for such a small team.",
+      "o": [
+        "Adverb",
+        "Adjective",
+        "Noun",
+        "Verb"
+      ],
+      "a": 0,
+      "e": "“Surprisingly” modifies the adjective “good”, so it is an adverb of degree."
+    },
+    {
+      "c": "sva",
+      "p": "along-with",
+      "d": 4,
+      "q": "The manager, along with her two assistants, ___ attending the conference in Chicago.",
+      "o": [
+        "are",
+        "were",
+        "have been",
+        "is"
+      ],
+      "a": 3,
+      "e": "“Along with” does not make the subject plural. The subject is “the manager”, so the verb is singular."
+    },
+    {
+      "c": "sva",
+      "p": "none-of",
+      "d": 4,
+      "q": "None of the furniture in the lobby ___ new.",
+      "o": [
+        "are",
+        "were",
+        "is",
+        "have been"
+      ],
+      "a": 2,
+      "e": "“Furniture” is uncountable, so “none of the furniture” takes a singular verb."
+    },
+    {
+      "c": "tense",
+      "p": "future-continuous",
+      "d": 4,
+      "q": "At this time tomorrow, I ___ on a plane to Tokyo.",
+      "o": [
+        "will be sit",
+        "will be sitting",
+        "will sitting",
+        "am sit"
+      ],
+      "a": 1,
+      "e": "Use the future continuous (will be + -ing) for an action in progress at a specific future time."
+    },
+    {
+      "c": "pronoun",
+      "p": "myself-misuse",
+      "d": 4,
+      "q": "Please invite Mr. Lee or ___ to the client dinner.",
+      "o": [
+        "me",
+        "myself",
+        "I",
+        "mine"
+      ],
+      "a": 0,
+      "e": "As the object of “invite”, use “me”. Reflexive “myself” is not a polite substitute for “me”."
+    },
+    {
+      "c": "correct",
+      "p": "causative",
+      "d": 4,
+      "q": "Which sentence is correct?",
+      "o": [
+        "My boss made me to work late last night.",
+        "My boss made me work late last night.",
+        "My boss made me working late last night.",
+        "My boss made that I work late last night."
+      ],
+      "a": 1,
+      "e": "After “make” + person, use the base form without “to”: “made me work”."
+    }
+  ]
+}
