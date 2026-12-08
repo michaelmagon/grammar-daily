@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grammar Daily</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --surface: #f6f5f1;
+    --ink: #121212;
+    --muted: #6b6b6b;
+    --line: #dcdad3;
+    --accent: #4f6fe0;
+    --good: #5a9e5a;
+    --good-bg: #e6f2e3;
+    --bad: #c9534a;
+    --bad-bg: #fbe7e4;
+    --mark: #f5dd6a;
+    --serif: ui-serif, "New York", Georgia, "Times New Roman", serif;
+    --sans: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121213;
+      --surface: #1d1d1f;
+      --ink: #f2f2f0;
+      --muted: #9a9a9a;
+      --line: #36363a;
+      --accent: #8aa2ff;
+      --good: #79bd79;
+      --good-bg: #1f3320;
+      --bad: #e47a70;
+      --bad-bg: #3a1f1c;
+      --mark: #8a7420;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); }
+  body { min-height: 100vh; }
+  button { font: inherit; color: inherit; cursor: pointer; }
+
+  header.bar {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 10px 20px; border-bottom: 1px solid var(--line);
+  }
+  header.bar .brand { font-family: var(--serif); font-weight: 700; font-size: 20px; letter-spacing: -0.01em; cursor: pointer; }
+  header.bar .icons { display: flex; gap: 4px; }
+  .icon-btn { background: none; border: 0; padding: 8px; border-radius: 8px; font-size: 18px; line-height: 1; color: var(--ink); }
+  .icon-btn:hover { background: var(--surface); }
+
+  main { max-width: 640px; margin: 0 auto; padding: 24px 20px 64px; }
+
+  /* Home */
+  .hero { text-align: center; padding: 48px 0 24px; }
+  .logo-tile {
+    width: 84px; height: 84px; margin: 0 auto 20px; border-radius: 18px;
+    background: var(--ink); color: var(--bg); display: grid; place-items: center;
+    font-family: var(--serif); font-size: 46px; font-weight: 700;
+  }
+  .hero h1 { font-family: var(--serif); font-size: 44px; margin: 0 0 10px; letter-spacing: -0.02em; }
+  .hero p.tag { font-size: 20px; margin: 0 0 28px; color: var(--ink); }
+  .hero .meta { color: var(--muted); font-size: 14px; margin-top: 22px; line-height: 1.6; }
+  .btn {
+    display: inline-block; min-width: 150px; padding: 13px 26px; border-radius: 999px;
+    border: 1px solid var(--ink); background: var(--bg); font-weight: 600; font-size: 15px;
+  }
+  .btn.primary { background: var(--ink); color: var(--bg); }
+  .btn:hover { opacity: 0.88; }
+  .btn-row { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+
+  .stats-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; text-align: center; margin: 8px 0 24px; }
+  .stats-row .n { font-size: 30px; font-weight: 600; font-variant-numeric: tabular-nums; }
+  .stats-row .l { font-size: 12px; color: var(--muted); line-height: 1.3; }
+
+  section.card { border-top: 1px solid var(--line); padding: 22px 0; }
+  section.card h2 { font-size: 13px; text-transform: uppercase; letter-spacing: 0.08em; margin: 0 0 14px; }
+  .mastery { display: grid; gap: 9px; }
+  .mastery .row { display: grid; grid-template-columns: 170px 1fr 48px; gap: 10px; align-items: center; font-size: 14px; }
+  .mastery .track { height: 10px; background: var(--surface); border-radius: 99px; overflow: hidden; border: 1px solid var(--line); }
+  .mastery .fill { height: 100%; background: var(--good); border-radius: 99px; }
+  .mastery .fill.weak { background: var(--bad); }
+  .mastery .fill.mid { background: #d9a83a; }
+  .mastery .pct { text-align: right; color: var(--muted); font-variant-numeric: tabular-nums; }
+  .hint { font-size: 13px; color: var(--muted); margin-top: 10px; }
+
+  .week { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; align-items: end; height: 110px; }
+  .week .col { display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 100%; gap: 4px; }
+  .week .bar { width: 100%; max-width: 38px; background: var(--ink); border-radius: 4px 4px 0 0; min-height: 2px; }
+  .week .bar.none { background: var(--line); }
+  .week .v { font-size: 12px; font-variant-numeric: tabular-nums; }
+  .week .d { font-size: 11px; color: var(--muted); }
+
+  /* Game */
+  .progress { display: flex; gap: 4px; margin-bottom: 26px; }
+  .progress span { flex: 1; height: 6px; border-radius: 3px; background: var(--line); }
+  .progress span.ok { background: var(--good); }
+  .progress span.no { background: var(--bad); }
+  .progress span.cur { background: var(--ink); }
+  .qhead { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 12px; }
+  .chip { font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.07em; color: var(--accent); }
+  .count { font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
+  .instruction { font-size: 14px; color: var(--muted); margin: 0 0 8px; }
+  .prompt { font-family: var(--serif); font-size: 28px; line-height: 1.35; margin: 0 0 26px; letter-spacing: -0.01em; }
+  .prompt .blank { display: inline-block; min-width: 70px; border-bottom: 2px solid var(--ink); margin: 0 2px; transform: translateY(-4px); }
+  .prompt mark { background: var(--mark); color: inherit; padding: 0 4px; border-radius: 4px; }
+  .options { display: grid; gap: 10px; }
+  .opt {
+    display: flex; align-items: center; gap: 14px; text-align: left; width: 100%;
+    padding: 14px 16px; border: 1.5px solid var(--line); border-radius: 12px; background: var(--bg);
+    font-size: 17px; transition: border-color .12s, background .12s;
+  }
+  .opt .k {
+    flex: none; width: 26px; height: 26px; border-radius: 7px; border: 1px solid var(--line);
+    display: grid; place-items: center; font-size: 12px; font-weight: 700; color: var(--muted);
+  }
+  .opt:not([disabled]):hover { border-color: var(--ink); }
+  .opt[disabled] { cursor: default; }
+  .opt.correct { border-color: var(--good); background: var(--good-bg); }
+  .opt.correct .k { background: var(--good); border-color: var(--good); color: #fff; }
+  .opt.wrong { border-color: var(--bad); background: var(--bad-bg); }
+  .opt.wrong .k { background: var(--bad); border-color: var(--bad); color: #fff; }
+  .opt.dim { opacity: 0.5; }
+
+  .feedback { margin-top: 22px; padding: 18px 18px 16px; border-radius: 12px; background: var(--surface); animation: rise .18s ease-out; }
+  .feedback .verdict { font-weight: 700; font-size: 16px; margin-bottom: 6px; }
+  .feedback .verdict.ok { color: var(--good); }
+  .feedback .verdict.no { color: var(--bad); }
+  .feedback .full { font-family: var(--serif); font-size: 18px; margin: 4px 0 10px; }
+  .feedback .full b { text-decoration: underline; text-decoration-color: var(--good); text-underline-offset: 3px; }
+  .feedback .why { font-size: 15px; line-height: 1.5; color: var(--ink); }
+  .next-row { margin-top: 18px; display: flex; justify-content: space-between; align-items: center; }
+  .kbd-hint { font-size: 12px; color: var(--muted); }
+  @keyframes rise { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+
+  /* Results */
+  .result-head { text-align: center; padding: 28px 0 10px; }
+  .result-head .msg { font-family: var(--serif); font-size: 34px; font-weight: 700; margin: 0 0 6px; }
+  .result-head .score { font-size: 64px; font-weight: 700; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; line-height: 1; }
+  .result-head .score small { font-size: 26px; color: var(--muted); font-weight: 500; }
+  .grid { display: grid; grid-template-columns: repeat(10, 22px); gap: 5px; justify-content: center; margin: 20px 0 22px; }
+  .grid span { width: 22px; height: 22px; border-radius: 4px; }
+  .grid .ok { background: var(--good); }
+  .grid .no { background: var(--bad); }
+  .countdown { text-align: center; color: var(--muted); font-size: 14px; margin: 18px 0 4px; }
+  .countdown b { color: var(--ink); font-variant-numeric: tabular-nums; font-size: 22px; display: block; margin-top: 2px; }
+  .toast {
+    position: fixed; left: 50%; top: 70px; transform: translateX(-50%);
+    background: var(--ink); color: var(--bg); padding: 10px 16px; border-radius: 8px; font-size: 14px; font-weight: 600;
+    animation: rise .15s ease-out; z-index: 50;
+  }
+
+  .review-item { border-top: 1px solid var(--line); padding: 16px 0; }
+  .review-item .top { display: flex; gap: 10px; align-items: baseline; }
+  .review-item .dot { flex: none; width: 10px; height: 10px; border-radius: 50%; margin-top: 6px; }
+  .review-item .dot.ok { background: var(--good); }
+  .review-item .dot.no { background: var(--bad); }
+  .review-item .p { font-family: var(--serif); font-size: 18px; line-height: 1.4; }
+  .review-item .p mark { background: var(--mark); color: inherit; padding: 0 3px; border-radius: 3px; }
+  .review-item .ans { font-size: 14px; margin: 6px 0 4px 20px; }
+  .review-item .ans .yours { color: var(--bad); text-decoration: line-through; margin-right: 8px; }
+  .review-item .ans .right { color: var(--good); font-weight: 600; }
+  .review-item .e { font-size: 14px; color: var(--muted); margin-left: 20px; line-height: 1.45; }
+
+  /* Modal */
+  .overlay { position: fixed; inset: 0; background: rgba(0,0,0,0.45); display: grid; place-items: center; padding: 16px; z-index: 40; }
+  .modal { background: var(--bg); border-radius: 14px; max-width: 520px; width: 100%; max-height: 86vh; overflow: auto; padding: 26px 26px 22px; position: relative; box-shadow: 0 10px 40px rgba(0,0,0,0.25); }
+  .modal h3 { font-family: var(--serif); font-size: 26px; margin: 0 0 6px; }
+  .modal .close { position: absolute; top: 10px; right: 10px; }
+  .modal ul { padding-left: 18px; line-height: 1.6; }
+  .modal p { line-height: 1.55; }
+
+  @media (max-width: 520px) {
+    .hero h1 { font-size: 36px; }
+    .prompt { font-size: 23px; }
+    .mastery .row { grid-template-columns: 110px 1fr 42px; font-size: 13px; }
+    .grid { grid-template-columns: repeat(10, 18px); }
+    .grid span { width: 18px; height: 18px; }
+  }
+</style>
+</head>
+<body>
+<header class="bar">
+  <div class="brand" id="brand">Grammar Daily</div>
+  <div class="icons">
+    <button class="icon-btn" id="helpBtn" title="How to play" aria-label="How to play">?</button>
+    <button class="icon-btn" id="statsBtn" title="Statistics" aria-label="Statistics">📊</button>
+  </div>
+</header>
+<main id="app"></main>
+
+<script src="questions.js"></script>
+<script>
+(() => {
+  const QUESTIONS_PER_DAY = 20;
+  const STORE_KEY = "grammarDaily.v1";
+  const EPOCH = "2026-12-08"; // puzzle #1
+  // Daily sets are written each night by a scheduled job and published here (see GENERATING.md).
+  const REPO_URL = "https://github.com/michaelmagon/grammar-daily";
+  const REMOTE_BASE = "https://raw.githubusercontent.com/michaelmagon/grammar-daily/main/data/days/";
+  const byId = Object.fromEntries(QUESTIONS.map(q => [q.id, q]));
+  const app = document.getElementById("app");
+
+  // ---------- storage ----------
+  function load() {
+    try {
+      const s = JSON.parse(localStorage.getItem(STORE_KEY));
+      if (s && s.days) return Object.assign({ seen: {}, cats: {}, missed: {}, remote: {} }, s);
+    } catch (e) {}
+    return { days: {}, seen: {}, cats: {}, missed: {}, remote: {} };
+  }
+  let state = load();
+  Object.assign(byId, state.remote); // questions downloaded on earlier days
+  function save() { try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); } catch (e) {} }
+
+  // ---------- dates ----------
+  const pad = n => String(n).padStart(2, "0");
+  const dateKey = d => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+  const parseKey = k => { const [y, m, d] = k.split("-").map(Number); return new Date(y, m - 1, d); };
+  const addDays = (k, n) => { const d = parseKey(k); d.setDate(d.getDate() + n); return dateKey(d); };
+  const today = () => dateKey(new Date());
+  const puzzleNo = k => Math.round((parseKey(k) - parseKey(EPOCH)) / 864e5) + 1;
+  const prettyDate = k => parseKey(k).toLocaleDateString(undefined, { weekday: "long", month: "long", day: "numeric", year: "numeric" });
+
+  // ---------- seeded random ----------
+  function hashStr(s) { let h = 1779033703 ^ s.length; for (let i = 0; i < s.length; i++) { h = Math.imul(h ^ s.charCodeAt(i), 3432918353); h = (h << 13) | (h >>> 19); } return h >>> 0; }
+  function rng(seed) { let a = seed; return () => { a |= 0; a = (a + 0x6D2B79F5) | 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
+  function shuffle(arr, rand) { const a = arr.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rand() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+
+  // Pick questions: least-seen first, ties broken randomly
+  function pickFrom(pool, n, rand, exclude = new Set()) {
+    const tagged = shuffle(pool.filter(q => !exclude.has(q.id)), rand);
+    tagged.sort((x, y) => (state.seen[x.id] || 0) - (state.seen[y.id] || 0));
+    return tagged.slice(0, n);
+  }
+  function optionOrder(q, rand) {
+    const idx = q.o.map((_, i) => i);
+    // Keep "Which sentence" and part-of-speech lists shuffled too; all are fine to shuffle.
+    return shuffle(idx, rand);
+  }
+
+  function buildSet(rand, plan) {
+    const picked = [];
+    const used = new Set();
+    for (const [cat, n] of plan) {
+      for (const q of pickFrom(QUESTIONS.filter(q => q.c === cat), n, rand, used)) { picked.push(q); used.add(q.id); }
+    }
+    // top up if a category is short
+    if (picked.length < plan.reduce((s, [, n]) => s + n, 0)) {
+      for (const q of pickFrom(QUESTIONS, 99, rand, used)) { if (picked.length >= QUESTIONS_PER_DAY) break; picked.push(q); used.add(q.id); }
+    }
+    return shuffle(picked, rand).map(q => ({ id: q.id, order: optionOrder(q, rand) }));
+  }
+
+  // Download the day's set from the repo. Returns null if offline, missing, or malformed.
+  const validRemote = q => q && CATEGORIES[q.c] && typeof q.q === "string" && Array.isArray(q.o) && q.o.length >= 2 &&
+    q.o.every(o => typeof o === "string") && Number.isInteger(q.a) && q.a >= 0 && q.a < q.o.length && typeof q.e === "string";
+  async function fetchDay(k) {
+    const ctrl = new AbortController();
+    const timeout = setTimeout(() => ctrl.abort(), 6000);
+    try {
+      const res = await fetch(`${REMOTE_BASE}${k}.json?v=${Date.now()}`, { signal: ctrl.signal });
+      if (!res.ok) return null;
+      const data = await res.json();
+      const qs = (data && Array.isArray(data.questions) ? data.questions : []).filter(validRemote);
+      return qs.length >= 10 ? qs.slice(0, QUESTIONS_PER_DAY) : null;
+    } catch (e) {
+      return null;
+    } finally {
+      clearTimeout(timeout);
+    }
+  }
+
+  let pending = null;
+  async function ensureDay(k) {
+    if (state.days[k]) return state.days[k];
+    if (pending) return pending;
+    pending = (async () => {
+      const remote = await fetchDay(k);
+      if (state.days[k]) return state.days[k];
+      const rand = rng(hashStr("grammar-" + k));
+      let items, source;
+      if (remote) {
+        const qs = remote.map((q, i) => ({ id: `${k}-${i + 1}`, c: q.c, q: q.q, o: q.o, a: q.a, e: q.e }));
+        qs.forEach(q => { state.remote[q.id] = q; byId[q.id] = q; });
+        items = shuffle(qs, rand).map(q => ({ id: q.id, order: optionOrder(q, rand) }));
+        source = "online";
+      } else {
+        const plan = Object.entries(CATEGORIES).map(([c, v]) => [c, v.perDay]);
+        items = buildSet(rand, plan).slice(0, QUESTIONS_PER_DAY);
+        items.forEach(it => state.seen[it.id] = (state.seen[it.id] || 0) + 1);
+        source = "offline";
+      }
+      state.days[k] = { items, answers: [], done: false, source };
+      save();
+      return state.days[k];
+    })();
+    try { return await pending; } finally { pending = null; }
+  }
+
+  // Practice pool: built-in bank + every downloaded day, minus today's set until it's finished
+  function practicePool() {
+    const t = state.days[today()];
+    const hide = new Set(t && !t.done ? t.items.map(it => it.id) : []);
+    return QUESTIONS.concat(Object.values(state.remote)).filter(q => !hide.has(q.id));
+  }
+
+  // Practice: half from past mistakes, rest weighted toward weakest categories
+  function buildPractice(n = 10) {
+    const rand = Math.random;
+    const pool = practicePool();
+    const poolIds = new Set(pool.map(q => q.id));
+    const used = new Set();
+    const out = [];
+    const missedIds = shuffle(Object.keys(state.missed).filter(id => byId[id] && poolIds.has(id)), rand).slice(0, Math.ceil(n / 2));
+    for (const id of missedIds) { out.push(byId[id]); used.add(id); }
+    const cats = Object.keys(CATEGORIES);
+    const weight = c => { const s = state.cats[c]; if (!s || s.t === 0) return 0.6; return 1.15 - s.r / s.t; };
+    while (out.length < n) {
+      const total = cats.reduce((s, c) => s + weight(c), 0);
+      let x = rand() * total, cat = cats[0];
+      for (const c of cats) { x -= weight(c); if (x <= 0) { cat = c; break; } }
+      const [q] = pickFrom(pool.filter(q => q.c === cat), 1, rand, used);
+      if (!q) { const [any] = pickFrom(pool, 1, rand, used); if (!any) break; out.push(any); used.add(any.id); continue; }
+      out.push(q); used.add(q.id);
+    }
+    return shuffle(out, rand).map(q => ({ id: q.id, order: optionOrder(q, rand) }));
+  }
+
+  // ---------- stats ----------
+  function stats() {
+    const keys = Object.keys(state.days).filter(k => state.days[k].done).sort();
+    const played = keys.length;
+    const scores = keys.map(k => score(state.days[k]));
+    const avg = played ? Math.round(scores.reduce((a, b) => a + b, 0) / played * 10) / 10 : 0;
+    const doneSet = new Set(keys);
+    let cur = 0, k = today();
+    if (!doneSet.has(k)) k = addDays(k, -1);
+    while (doneSet.has(k)) { cur++; k = addDays(k, -1); }
+    let max = 0, run = 0, prev = null;
+    for (const d of keys) { run = prev && addDays(prev, 1) === d ? run + 1 : 1; max = Math.max(max, run); prev = d; }
+    return { played, avg, cur, max };
+  }
+  const isRight = (item, ans) => ans === byId[item.id].a;
+  const score = day => day.answers.reduce((s, a, i) => s + (isRight(day.items[i], a) ? 1 : 0), 0);
+
+  function record(q, correct) {
+    const s = state.cats[q.c] || (state.cats[q.c] = { r: 0, t: 0 });
+    s.t++; if (correct) s.r++;
+    if (correct) delete state.missed[q.id]; else state.missed[q.id] = 1;
+  }
+
+  // ---------- text helpers ----------
+  const esc = s => s.replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const fmtPrompt = s => esc(s).replace(/\*(.+?)\*/g, "<mark>$1</mark>").replace(/___/g, '<span class="blank"></span>');
+  function instruction(q) {
+    if (q.q.includes("*")) return "What part of speech is the highlighted word?";
+    if (q.q.startsWith("Which sentence")) return "Choose the sentence with correct grammar.";
+    return "Choose the word that correctly completes the sentence.";
+  }
+  function completed(q) {
+    if (!q.q.includes("___")) return null;
+    const ans = q.o[q.a].replace(/^— \(no article\)$/, "");
+    let s = esc(q.q).replace("___", ans ? `<b>${esc(ans)}</b>` : "");
+    s = s.replace(/\s{2,}/g, " ").replace(/^ /, "");
+    if (!ans) s = s.charAt(0).toUpperCase() + s.slice(1);
+    return s;
+  }
+
+  // ---------- views ----------
+  let session = null; // { mode: 'daily'|'practice', items, answers, idx, revealed }
+  let timer = null;
+
+  function go(view) { clearInterval(timer); window.scrollTo(0, 0); view(); }
+
+  function homeView() {
+    session = null;
+    const k = today();
+    const day = state.days[k];
+    const st = stats();
+    const started = day && day.answers.length > 0 && !day.done;
+    const label = day && day.done ? "See Results" : started ? "Continue" : "Play";
+    app.innerHTML = `
+      <div class="hero">
+        <div class="logo-tile">G</div>
+        <h1>Grammar Daily</h1>
+        <p class="tag">20 questions. One puzzle a day.<br>Sharpen your English grammar.</p>
+        <div class="btn-row">
+          <button class="btn primary" id="play">${label}</button>
+          <button class="btn" id="practice">Practice</button>
+        </div>
+        <div class="meta"><b>${prettyDate(k)}</b><br>No. ${puzzleNo(k)}${st.cur ? ` · 🔥 ${st.cur}-day streak` : ""}${started ? ` · ${day.answers.length}/20 answered` : ""}${day && day.source === "offline" ? `<br><span title="Today's online set couldn't be downloaded, so this set comes from the built-in questions.">Offline set</span>` : ""}</div>
+      </div>
+      ${statsBlock(st)}
+    `;
+    document.getElementById("play").onclick = async e => {
+      const b = e.currentTarget; b.disabled = true; b.textContent = "Loading…";
+      await ensureDay(k);
+      go(() => startDaily());
+    };
+    document.getElementById("practice").onclick = () => go(() => startPractice());
+    bindStatsBlock();
+  }
+
+  function statsBlock(st) {
+    const days = [];
+    for (let i = 6; i >= 0; i--) {
+      const k = addDays(today(), -i); const d = state.days[k];
+      days.push({ k, v: d && d.done ? score(d) : null, label: parseKey(k).toLocaleDateString(undefined, { weekday: "short" }).slice(0, 2) });
+    }
+    const catRows = Object.entries(CATEGORIES).map(([c, v]) => {
+      const s = state.cats[c]; const pct = s && s.t ? Math.round(s.r / s.t * 100) : null;
+      const cls = pct === null ? "" : pct < 60 ? "weak" : pct < 80 ? "mid" : "";
+      return `<div class="row"><span>${v.name}</span><div class="track"><div class="fill ${cls}" style="width:${pct ?? 0}%"></div></div><span class="pct">${pct === null ? "—" : pct + "%"}</span></div>`;
+    }).join("");
+    const missedCount = Object.keys(state.missed).length;
+    return `
+      <section class="card">
+        <h2>Statistics</h2>
+        <div class="stats-row">
+          <div><div class="n">${st.played}</div><div class="l">Played</div></div>
+          <div><div class="n">${st.avg}</div><div class="l">Avg Score</div></div>
+          <div><div class="n">${st.cur}</div><div class="l">Current<br>Streak</div></div>
+          <div><div class="n">${st.max}</div><div class="l">Max<br>Streak</div></div>
+        </div>
+      </section>
+      <section class="card">
+        <h2>Last 7 Days</h2>
+        <div class="week">${days.map(d => `<div class="col"><span class="v">${d.v ?? ""}</span><div class="bar ${d.v === null ? "none" : ""}" style="height:${d.v === null ? 2 : Math.max(4, d.v / 20 * 80)}px"></div><span class="d">${d.label}</span></div>`).join("")}</div>
+      </section>
+      <section class="card">
+        <h2>Mastery by Topic</h2>
+        <div class="mastery">${catRows}</div>
+        <div class="hint">${missedCount ? `${missedCount} question${missedCount > 1 ? "s" : ""} to review — <b>Practice</b> mixes them back in until you get them right.` : "Practice mode focuses on your weakest topics."}</div>
+      </section>`;
+  }
+  function bindStatsBlock() {}
+
+  function startDaily() {
+    const k = today();
+    const day = state.days[k];
+    if (!day) return homeView();
+    if (day.done) return resultsView();
+    session = { mode: "daily", key: k, items: day.items, answers: day.answers, idx: day.answers.length, revealed: false };
+    questionView();
+  }
+  function startPractice() {
+    session = { mode: "practice", items: buildPractice(10), answers: [], idx: 0, revealed: false };
+    questionView();
+  }
+
+  function questionView() {
+    const s = session;
+    const item = s.items[s.idx];
+    const q = byId[item.id];
+    const total = s.items.length;
+    const prog = s.items.map((it, i) => {
+      if (i < s.answers.length) return `<span class="${isRight(it, s.answers[i]) ? "ok" : "no"}"></span>`;
+      return `<span class="${i === s.idx ? "cur" : ""}"></span>`;
+    }).join("");
+    const keys = "ABCD";
+    app.innerHTML = `
+      <div class="progress">${prog}</div>
+      <div class="qhead"><span class="chip">${CATEGORIES[q.c].name}</span><span class="count">${s.mode === "practice" ? "Practice · " : ""}${s.idx + 1} / ${total}</span></div>
+      <p class="instruction">${instruction(q)}</p>
+      <div class="prompt">${q.q.startsWith("Which sentence") ? "Which sentence is correct?" : fmtPrompt(q.q)}</div>
+      <div class="options">${item.order.map((oi, n) => `<button class="opt" data-oi="${oi}"><span class="k">${keys[n]}</span><span>${esc(q.o[oi])}</span></button>`).join("")}</div>
+      <div id="fb"></div>
+      ${s.idx === 0 && s.answers.length === 0 ? `<p class="kbd-hint" style="margin-top:18px">Tip: press A–D (or 1–4) to answer, Enter for next.</p>` : ""}
+    `;
+    s.revealed = false;
+    app.querySelectorAll(".opt").forEach(b => b.onclick = () => answer(Number(b.dataset.oi)));
+  }
+
+  function answer(oi) {
+    const s = session; if (!s || s.revealed) return;
+    const item = s.items[s.idx]; const q = byId[item.id];
+    const ok = oi === q.a;
+    s.revealed = true;
+    s.answers.push(oi);
+    record(q, ok);
+    if (s.mode === "daily") {
+      const day = state.days[s.key];
+      if (s.answers.length === day.items.length) { day.done = true; day.completedAt = Date.now(); }
+    }
+    save();
+
+    app.querySelectorAll(".opt").forEach(b => {
+      const v = Number(b.dataset.oi); b.disabled = true;
+      if (v === q.a) b.classList.add("correct");
+      else if (v === oi) b.classList.add("wrong");
+      else b.classList.add("dim");
+    });
+    const prog = app.querySelectorAll(".progress span")[s.idx];
+    prog.className = ok ? "ok" : "no";
+    const full = completed(q);
+    const last = s.idx === s.items.length - 1;
+    document.getElementById("fb").innerHTML = `
+      <div class="feedback">
+        <div class="verdict ${ok ? "ok" : "no"}">${ok ? pick(["Correct!", "Nice!", "Exactly.", "Well done!", "That’s it."]) : "Not quite."}</div>
+        ${full ? `<div class="full">${full}</div>` : ""}
+        <div class="why">${esc(q.e)}</div>
+      </div>
+      <div class="next-row"><span class="kbd-hint">Press Enter ↵</span><button class="btn primary" id="next">${last ? "See Results" : "Next"}</button></div>`;
+    document.getElementById("next").onclick = next;
+    document.getElementById("next").focus({ preventScroll: true });
+    document.getElementById("fb").scrollIntoView({ behavior: "smooth", block: "nearest" });
+  }
+  const pick = arr => arr[Math.floor(Math.random() * arr.length)];
+
+  function next() {
+    const s = session; if (!s || !s.revealed) return;
+    if (s.idx >= s.items.length - 1) return go(() => resultsView());
+    s.idx++; window.scrollTo(0, 0); questionView();
+  }
+
+  function resultsView() {
+    const isPractice = session && session.mode === "practice";
+    const items = isPractice ? session.items : state.days[today()].items;
+    const answers = isPractice ? session.answers : state.days[today()].answers;
+    const total = items.length;
+    const sc = answers.reduce((s, a, i) => s + (isRight(items[i], a) ? 1 : 0), 0);
+    const ratio = sc / total;
+    const msg = ratio === 1 ? "Flawless!" : ratio >= 0.85 ? "Excellent!" : ratio >= 0.7 ? "Great job!" : ratio >= 0.5 ? "Good effort!" : "Keep practicing!";
+    const st = stats();
+
+    // per-category breakdown for this round
+    const byCat = {};
+    items.forEach((it, i) => { const c = byId[it.id].c; const b = byCat[c] || (byCat[c] = { r: 0, t: 0 }); b.t++; if (isRight(it, answers[i])) b.r++; });
+    const weakest = Object.entries(byCat).filter(([, b]) => b.r < b.t).sort((a, b) => a[1].r / a[1].t - b[1].r / b[1].t)[0];
+
+    app.innerHTML = `
+      <div class="result-head">
+        <div class="msg">${msg}</div>
+        <div class="score">${sc}<small> / ${total}</small></div>
+        <div class="grid" style="grid-template-columns: repeat(${Math.min(10, total)}, ${window.innerWidth < 520 ? 18 : 22}px)">${items.map((it, i) => `<span class="${isRight(it, answers[i]) ? "ok" : "no"}"></span>`).join("")}</div>
+        ${weakest ? `<p class="hint" style="margin:0 0 18px">Focus area: <b>${CATEGORIES[weakest[0]].name}</b> (${weakest[1].r}/${weakest[1].t})</p>` : ""}
+        <div class="btn-row">
+          ${isPractice ? `<button class="btn primary" id="again">Practice Again</button>` : `<button class="btn primary" id="share">Copy Result</button><button class="btn" id="practice">Practice More</button>`}
+          <button class="btn" id="home">Home</button>
+        </div>
+        ${isPractice ? "" : `<div class="countdown">Next puzzle in<b id="cd"></b></div>`}
+      </div>
+      ${isPractice ? "" : `<section class="card"><div class="stats-row">
+          <div><div class="n">${st.played}</div><div class="l">Played</div></div>
+          <div><div class="n">${st.avg}</div><div class="l">Avg Score</div></div>
+          <div><div class="n">${st.cur}</div><div class="l">Current<br>Streak</div></div>
+          <div><div class="n">${st.max}</div><div class="l">Max<br>Streak</div></div>
+        </div></section>`}
+      <section class="card">
+        <h2>Review</h2>
+        ${items.map((it, i) => reviewItem(it, answers[i])).join("")}
+      </section>`;
+
+    document.getElementById("home").onclick = () => go(homeView);
+    if (isPractice) document.getElementById("again").onclick = () => go(startPractice);
+    else {
+      document.getElementById("practice").onclick = () => go(startPractice);
+      document.getElementById("share").onclick = () => share(items, answers, sc);
+      const cd = document.getElementById("cd");
+      const tick = () => {
+        const now = new Date(); const mid = new Date(now); mid.setHours(24, 0, 0, 0);
+        const t = Math.max(0, Math.floor((mid - now) / 1000));
+        cd.textContent = `${pad(Math.floor(t / 3600))}:${pad(Math.floor(t / 60) % 60)}:${pad(t % 60)}`;
+        if (t === 0) { clearInterval(timer); homeView(); }
+      };
+      tick(); timer = setInterval(tick, 1000);
+    }
+  }
+
+  function reviewItem(it, ans) {
+    const q = byId[it.id]; const ok = isRight(it, ans);
+    const prompt = q.q.startsWith("Which sentence") ? "Which sentence is correct?" : esc(q.q).replace(/\*(.+?)\*/g, "<mark>$1</mark>");
+    return `<div class="review-item">
+      <div class="top"><span class="dot ${ok ? "ok" : "no"}"></span><span class="p">${prompt}</span></div>
+      <div class="ans">${ok ? "" : `<span class="yours">${esc(q.o[ans] ?? "")}</span>`}<span class="right">${esc(q.o[q.a])}</span></div>
+      <div class="e">${esc(q.e)}</div>
+    </div>`;
+  }
+
+  function share(items, answers, sc) {
+    const sq = items.map((it, i) => isRight(it, answers[i]) ? "🟩" : "🟥");
+    const rows = []; for (let i = 0; i < sq.length; i += 5) rows.push(sq.slice(i, i + 5).join(""));
+    const st = stats();
+    const text = `Grammar Daily #${puzzleNo(today())} — ${sc}/${items.length}${st.cur > 1 ? ` 🔥${st.cur}` : ""}\n${rows.join("\n")}`;
+    const done = () => toast("Copied to clipboard");
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, () => fallbackCopy(text, done));
+    else fallbackCopy(text, done);
+  }
+  function fallbackCopy(text, cb) {
+    const ta = document.createElement("textarea"); ta.value = text; document.body.appendChild(ta); ta.select();
+    try { document.execCommand("copy"); cb(); } catch (e) { alert(text); } ta.remove();
+  }
+  function toast(t) { const el = document.createElement("div"); el.className = "toast"; el.textContent = t; document.body.appendChild(el); setTimeout(() => el.remove(), 1600); }
+
+  // ---------- modals ----------
+  function modal(html) {
+    const o = document.createElement("div"); o.className = "overlay";
+    o.innerHTML = `<div class="modal"><button class="icon-btn close" aria-label="Close">✕</button>${html}</div>`;
+    o.onclick = e => { if (e.target === o || e.target.classList.contains("close")) o.remove(); };
+    document.body.appendChild(o);
+  }
+  document.getElementById("helpBtn").onclick = () => modal(`
+    <h3>How To Play</h3>
+    <p>Answer 20 grammar questions. A new set appears every day at midnight.</p>
+    <ul>
+      <li><b>Fill in the blank</b> — pick the word that makes the sentence correct.</li>
+      <li><b>Parts of speech</b> — say what the <mark style="background:var(--mark);padding:0 3px;border-radius:3px">highlighted</mark> word is: noun, verb, adjective, adverb…</li>
+      <li><b>Spot the correct sentence</b> — only one of the options is grammatical.</li>
+    </ul>
+    <p>Every question includes a short explanation. Topics include subject–verb agreement, tenses, articles, prepositions, pronouns, comparisons and commonly confused words.</p>
+    <p><b>Practice</b> gives you 10 extra questions any time, weighted toward the topics and questions you’ve missed.</p>
+    <p>New questions are written every night and downloaded from <a href="${REPO_URL}" target="_blank" rel="noopener" style="color:var(--accent)">the question repo</a>. If you’re offline, you get a set from the built-in questions instead.</p>
+    <p class="hint">Keyboard: A–D or 1–4 to answer · Enter for next.</p>`);
+  document.getElementById("statsBtn").onclick = () => modal(`<h3>Your Progress</h3>${statsBlock(stats())}`);
+  document.getElementById("brand").onclick = () => go(homeView);
+
+  // ---------- keyboard ----------
+  document.addEventListener("keydown", e => {
+    if (document.querySelector(".overlay")) { if (e.key === "Escape") document.querySelector(".overlay").remove(); return; }
+    if (!session || !app.querySelector(".options")) return;
+    if (e.metaKey || e.ctrlKey || e.altKey) return;
+    if (!session.revealed) {
+      const map = { a: 0, b: 1, c: 2, d: 3, "1": 0, "2": 1, "3": 2, "4": 3 };
+      const n = map[e.key.toLowerCase()];
+      const btns = app.querySelectorAll(".opt");
+      if (n !== undefined && btns[n]) { e.preventDefault(); btns[n].click(); }
+    } else if (e.key === "Enter" || e.key === " " || e.key === "ArrowRight") {
+      e.preventDefault(); next();
+    }
+  });
+
+  homeView();
+})();
+</script>
+</body>
+</html>
