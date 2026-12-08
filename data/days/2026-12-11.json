@@ -225,17 +225,17 @@
     },
     {
       "c": "tense",
-      "p": "future-continuous",
+      "p": "wish",
       "d": 4,
-      "q": "At this time tomorrow, I ___ on a plane to Tokyo.",
+      "q": "I wish I ___ that job offer when I had the chance.",
       "o": [
-        "will be sit",
-        "will be sitting",
-        "will sitting",
-        "am sit"
+        "accepted",
+        "had accepted",
+        "would accept",
+        "have accepted"
       ],
       "a": 1,
-      "e": "Use the future continuous (will be + -ing) for an action in progress at a specific future time."
+      "e": "To regret something in the past, use “wish + past perfect” (had accepted). “Wish + past simple” (accepted) is for wishes about the present."
     },
     {
       "c": "pronoun",

@@ -62,6 +62,8 @@ The number of questions per category must match `perDay` in `CATEGORIES` exactly
 
 Make the difficulty come from the grammar, not from rare vocabulary or confusing wording.
 
+**Expert questions are hard because the wrong options are tempting, not because there are more of them.** Every wrong option in an Expert question should be something a fluent, educated speaker might actually write: "were" after "The manager, along with her assistants…", "accepted" in "I wish I ___ that offer when I had the chance", "are" after "Every manager and supervisor…". If a wrong option is obviously broken (like "will be sit" or "am sit"), the question isn't Expert: make the distractors subtler, or move it down a tier and write a harder one.
+
 **Quality rules**
 - The learner is a working professional whose first language isn't English. Use everyday adult topics like work, travel, family, food and news.
 - Exactly one option may be correct in standard American English. If a native speaker might reasonably say another option is fine too (for example casual "who" vs "whom", or "different than"), rewrite the question or drop that option.
