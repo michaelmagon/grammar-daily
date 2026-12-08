@@ -202,6 +202,7 @@
   const EPOCH = "2026-12-08"; // puzzle #1
   // Daily sets are written each night by a scheduled job and published here (see GENERATING.md).
   const REPO_URL = "https://github.com/michaelmagon/grammar-daily";
+  const PLAY_URL = "https://michaelmagon.github.io/grammar-daily/";
   const REMOTE_BASE = "https://raw.githubusercontent.com/michaelmagon/grammar-daily/main/data/days/";
   const TIERS = { 1: "Warm-up", 2: "Medium", 3: "Hard", 4: "Expert" };
   const byId = Object.fromEntries(QUESTIONS.map(q => [q.id, q]));
@@ -592,7 +593,7 @@
     const sq = items.map((it, i) => isRight(it, answers[i]) ? "🟩" : "🟥");
     const rows = []; for (let i = 0; i < sq.length; i += 5) rows.push(sq.slice(i, i + 5).join(""));
     const st = stats();
-    const text = `Grammar Daily #${puzzleNo(today())} — ${sc}/${items.length}${st.cur > 1 ? ` 🔥${st.cur}` : ""}\n${rows.join("\n")}`;
+    const text = `Grammar Daily #${puzzleNo(today())} — ${sc}/${items.length}${st.cur > 1 ? ` 🔥${st.cur}` : ""}\n${rows.join("\n")}\n${PLAY_URL}`;
     const done = () => toast("Copied to clipboard");
     if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, () => fallbackCopy(text, done));
     else fallbackCopy(text, done);

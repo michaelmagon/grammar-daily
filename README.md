@@ -4,7 +4,9 @@ A daily English grammar game: 20 questions a day on subject–verb agreement, pa
 
 ## Play
 
-Download this repo (green **Code** button → **Download ZIP**, or `git clone`), then double-click **Grammar Daily.app**. You can also open `index.html` in any browser.
+**Online:** https://michaelmagon.github.io/grammar-daily/. Works on any phone, tablet or computer, nothing to install.
+
+**On a Mac, offline:** download this repo (green **Code** button → **Download ZIP**, or `git clone`), then double-click **Grammar Daily.app**. You can also open `index.html` in any browser.
 
 The first time, macOS may say the app is from an unidentified developer. Right-click it → **Open** → **Open**. You only have to do this once.
 
