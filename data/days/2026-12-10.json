@@ -1,0 +1,273 @@
+{
+  "date": "2026-12-10",
+  "questions": [
+    {
+      "c": "sva",
+      "p": "and-compound",
+      "d": 1,
+      "q": "My manager and her assistant ___ on the same flight.",
+      "o": [
+        "is",
+        "are"
+      ],
+      "a": 1,
+      "e": "Two subjects joined by “and” (my manager + her assistant) make a plural subject, so use “are”."
+    },
+    {
+      "c": "tense",
+      "p": "base-after-did",
+      "d": 1,
+      "q": "Did you ___ the email from HR this morning?",
+      "o": [
+        "got",
+        "gets",
+        "get"
+      ],
+      "a": 2,
+      "e": "“Did” already shows the past tense, so the main verb stays in its base form: Did you get…?"
+    },
+    {
+      "c": "pronoun",
+      "p": "demonstrative",
+      "d": 1,
+      "q": "Can you pass me ___ files on your desk?",
+      "o": [
+        "that",
+        "those",
+        "this"
+      ],
+      "a": 1,
+      "e": "“Files” is plural, so use “these” or “those”. The files are near the listener, not the speaker, so “those” fits."
+    },
+    {
+      "c": "prep",
+      "p": "arrive-in-at",
+      "d": 1,
+      "q": "Our guests will arrive ___ the hotel around six.",
+      "o": [
+        "in",
+        "to",
+        "at"
+      ],
+      "a": 2,
+      "e": "Use “arrive at” with specific places like a hotel, an office or an airport, and “arrive in” with cities and countries. Never “arrive to”."
+    },
+    {
+      "c": "adj",
+      "p": "adjective-no-plural",
+      "d": 1,
+      "q": "The store sells ___ kinds of rice.",
+      "o": [
+        "differents",
+        "different",
+        "difference"
+      ],
+      "a": 1,
+      "e": "Adjectives in English never take a plural -s, even when the noun is plural: different kinds."
+    },
+    {
+      "c": "adverb",
+      "p": "adjective-vs-adverb",
+      "d": 2,
+      "q": "She answered the customer's questions ___.",
+      "o": [
+        "polite",
+        "politeness",
+        "politely"
+      ],
+      "a": 2,
+      "e": "Use an adverb (often ending in -ly) to describe how someone does an action: she answered politely."
+    },
+    {
+      "c": "article",
+      "p": "few-little",
+      "d": 2,
+      "q": "There's ___ milk left, so I'll buy some on the way home.",
+      "o": [
+        "a few",
+        "little",
+        "few"
+      ],
+      "a": 1,
+      "e": "“Milk” is uncountable, so use “little”, not “few” or “a few” (those are for countable nouns). “Little” means “almost none”."
+    },
+    {
+      "c": "phrasal",
+      "p": "break",
+      "d": 2,
+      "q": "A fire ___ in the warehouse last night, but no one was hurt.",
+      "o": [
+        "broke down",
+        "broke out",
+        "broke up",
+        "broke into"
+      ],
+      "a": 1,
+      "e": "“Break out” is used when something bad starts suddenly, like a fire, a war or a disease. “Break down” is for machines, “break up” for relationships, and “break into” for entering by force."
+    },
+    {
+      "c": "conj",
+      "p": "although-but",
+      "d": 2,
+      "q": "Which sentence is correct?",
+      "o": [
+        "Although she studied hard, but she failed the driving test.",
+        "Even though she studied hard, but she failed the driving test.",
+        "Although she studied hard, she failed the driving test."
+      ],
+      "a": 2,
+      "e": "“Although” and “even though” already show contrast, so don’t add “but”. Use one or the other: “She studied hard, but she failed.”"
+    },
+    {
+      "c": "pos",
+      "p": "abstract-noun",
+      "d": 2,
+      "q": "Her *kindness* made the new staff feel welcome.",
+      "o": [
+        "Adjective",
+        "Noun",
+        "Adverb",
+        "Verb"
+      ],
+      "a": 1,
+      "e": "The suffix -ness turns the adjective “kind” into a noun. Here “kindness” is the subject of the sentence."
+    },
+    {
+      "c": "noun",
+      "p": "abstract-vs-concrete",
+      "d": 3,
+      "q": "___ is the most important thing in a business partnership.",
+      "o": [
+        "The trust",
+        "Trust",
+        "A trust"
+      ],
+      "a": 1,
+      "e": "Abstract nouns like trust, honesty and freedom take no article when you talk about them in general."
+    },
+    {
+      "c": "structure",
+      "p": "complex-sentence",
+      "d": 3,
+      "q": "Which sentence is a complex sentence?",
+      "o": [
+        "After lunch, the team reviewed the budget and approved it.",
+        "The printer was broken, so we sent the files by email.",
+        "We postponed the trip because the airline changed our flight.",
+        "My sister lives in Cebu; however, she works online for a company in Manila."
+      ],
+      "a": 2,
+      "e": "A complex sentence has one independent clause plus a dependent clause: “because the airline changed our flight”. The first is simple (two verbs, one subject); the other two are compound."
+    },
+    {
+      "c": "tense",
+      "p": "first-conditional",
+      "d": 3,
+      "q": "If the client ___ the proposal tomorrow, we will start work on Monday.",
+      "o": [
+        "will approve",
+        "approves",
+        "approved",
+        "would approve"
+      ],
+      "a": 1,
+      "e": "In a first conditional, the “if” clause uses the present simple, even for the future. “Will” goes only in the result clause."
+    },
+    {
+      "c": "voice",
+      "p": "active-to-passive",
+      "d": 3,
+      "q": "What is the passive version of this sentence?\nThe committee chose three new members.",
+      "o": [
+        "Three new members was chosen by the committee.",
+        "Three new members have been chosen by the committee.",
+        "Three new members were chosen by the committee.",
+        "The committee was chosen by three new members."
+      ],
+      "a": 2,
+      "e": "The object (three new members) becomes the subject, and the verb becomes be + past participle in the same tense: chose → were chosen."
+    },
+    {
+      "c": "punct",
+      "p": "apostrophe-not-plural",
+      "d": 3,
+      "q": "Which sentence is punctuated correctly?",
+      "o": [
+        "Prices have doubled since the 1990's.",
+        "Most of our clients are small business's.",
+        "Two new laptops arrived this morning.",
+        "Ticket's for the concert sold out quickly."
+      ],
+      "a": 2,
+      "e": "Ordinary plurals and decades don’t take an apostrophe: laptops, businesses, tickets, the 1990s. An apostrophe shows possession or a missing letter."
+    },
+    {
+      "c": "sva",
+      "p": "along-with",
+      "d": 4,
+      "q": "The CEO, along with two board members, ___ visiting our Cebu office next week.",
+      "o": [
+        "are",
+        "is"
+      ],
+      "a": 1,
+      "e": "“Along with”, “as well as” and “together with” don’t make the subject plural. The subject is still “the CEO”, so use “is”."
+    },
+    {
+      "c": "modifier",
+      "p": "dangling-after-preposition",
+      "d": 4,
+      "q": "Which sentence has a dangling modifier?",
+      "o": [
+        "After reading the report, the board found the decision obvious.",
+        "After reading the report, the decision seemed obvious to the board.",
+        "After the board read the report, the decision seemed obvious.",
+        "The decision seemed obvious to the board after they read the report."
+      ],
+      "a": 1,
+      "e": "“After reading the report” must describe the subject that follows. In the second sentence the subject is “the decision”, but a decision can’t read a report."
+    },
+    {
+      "c": "parallel",
+      "p": "active-passive-mix",
+      "d": 4,
+      "q": "Which sentence uses parallel structure?",
+      "o": [
+        "The new system tracks orders, sends invoices, and payments are recorded.",
+        "The new system tracks orders, invoices are sent, and records payments.",
+        "The new system is tracking orders, sends invoices, and records payments.",
+        "The new system tracks orders, sends invoices, and records payments."
+      ],
+      "a": 3,
+      "e": "Items in a series should have the same form. Keep all three as active verbs in the same tense: tracks, sends, records."
+    },
+    {
+      "c": "structure",
+      "p": "compound-complex-sentence",
+      "d": 4,
+      "q": "What type of sentence is this?\nThe manager said the deadline could not move, but the client wanted more time.",
+      "o": [
+        "Simple",
+        "Compound",
+        "Complex",
+        "Compound-complex"
+      ],
+      "a": 3,
+      "e": "There are two independent clauses joined by “but”, plus a hidden dependent clause: “(that) the deadline could not move”. That makes it compound-complex."
+    },
+    {
+      "c": "correct",
+      "p": "accept-except",
+      "d": 4,
+      "q": "Which sentence is correct?",
+      "o": [
+        "The hotel will not except payment by check.",
+        "Everyone accept the interns has signed the contract.",
+        "We accept all major credit cards except American Express.",
+        "We except all major credit cards accept American Express."
+      ],
+      "a": 2,
+      "e": "“Accept” is a verb meaning to receive or agree to. “Except” means “not including”."
+    }
+  ]
+}
