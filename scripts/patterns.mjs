@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Shows which grammar patterns can be used on a given date, least recently used first.
 // Usage: node scripts/patterns.mjs [YYYY-MM-DD]   (default: tomorrow in Asia/Manila)
-import { loadRepo, rotationWindow, daysBetween, tomorrowInManila } from "./lib.mjs";
+import { loadRepo, rotationWindow, daysBetween, tomorrowInManila, mixFor } from "./lib.mjs";
 
 const { CATEGORIES, PATTERNS, days } = loadRepo();
 const date = process.argv[2] || tomorrowInManila();
@@ -13,7 +13,9 @@ for (const { date: d, day } of days) {
 }
 
 console.log(`Patterns for ${date}: pick from the top of each list (never used, or longest ago).\n`);
+const mix = mixFor(date, CATEGORIES);
 for (const [c, cat] of Object.entries(CATEGORIES)) {
+  if (!mix[c]) continue;
   const win = rotationWindow(PATTERNS, CATEGORIES, c);
   const rows = Object.entries(PATTERNS[c] || {}).map(([p, desc]) => {
     const last = lastUsed[`${c}/${p}`];

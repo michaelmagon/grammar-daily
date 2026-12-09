@@ -108,6 +108,7 @@
   .instruction { font-size: 14px; color: var(--muted); margin: 0 0 8px; }
   .prompt { font-family: var(--serif); font-size: 28px; line-height: 1.35; margin: 0 0 26px; letter-spacing: -0.01em; }
   .prompt .blank { display: inline-block; min-width: 70px; border-bottom: 2px solid var(--ink); margin: 0 2px; transform: translateY(-4px); }
+  .prompt.compact { font-size: 24px; }
   .prompt mark { background: var(--mark); color: inherit; padding: 0 4px; border-radius: 4px; }
   .options { display: grid; gap: 10px; }
   .opt {
@@ -178,6 +179,7 @@
   @media (max-width: 520px) {
     .hero h1 { font-size: 36px; }
     .prompt { font-size: 23px; }
+    .prompt.compact { font-size: 20px; }
     .mastery .row { grid-template-columns: 110px 1fr 42px; font-size: 13px; }
     .grid { grid-template-columns: repeat(10, 18px); }
     .grid span { width: 18px; height: 18px; }
@@ -217,6 +219,13 @@
     return { days: {}, seen: {}, cats: {}, missed: {}, remote: {} };
   }
   let state = load();
+  // Topics renamed on 2026-12-10: move old downloaded questions and topic stats to their new topic.
+  for (const q of Object.values(state.remote)) if (LEGACY_CATEGORIES[q.c]) q.c = LEGACY_CATEGORIES[q.c];
+  for (const [old, now] of Object.entries(LEGACY_CATEGORIES)) {
+    const s = state.cats[old]; if (!s) continue;
+    const t = state.cats[now] || (state.cats[now] = { r: 0, t: 0 });
+    t.r += s.r; t.t += s.t; delete state.cats[old];
+  }
   Object.assign(byId, state.remote); // questions downloaded on earlier days
   function save() { try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); } catch (e) {} }
 
@@ -260,7 +269,7 @@
   }
 
   // Download the day's set from the repo. Returns null if offline, missing, or malformed.
-  const validRemote = q => q && CATEGORIES[q.c] && typeof q.q === "string" && Array.isArray(q.o) && q.o.length >= 2 &&
+  const validRemote = q => q && CATEGORIES[LEGACY_CATEGORIES[q.c] || q.c] && typeof q.q === "string" && Array.isArray(q.o) && q.o.length >= 2 &&
     q.o.every(o => typeof o === "string") && Number.isInteger(q.a) && q.a >= 0 && q.a < q.o.length && typeof q.e === "string";
   async function fetchDay(k) {
     const ctrl = new AbortController();
@@ -288,7 +297,7 @@
       const rand = rng(hashStr("grammar-" + k));
       let items, source;
       if (remote) {
-        const qs = remote.map((q, i) => ({ id: `${k}-${i + 1}`, c: q.c, q: q.q, o: q.o, a: q.a, e: q.e, ...(TIERS[q.d] ? { d: q.d } : {}) }));
+        const qs = remote.map((q, i) => ({ id: `${k}-${i + 1}`, c: LEGACY_CATEGORIES[q.c] || q.c, q: q.q, o: q.o, a: q.a, e: q.e, ...(TIERS[q.d] ? { d: q.d } : {}) }));
         qs.forEach(q => { state.remote[q.id] = q; byId[q.id] = q; });
         // Sets with difficulty tiers play easy → hard (shuffled within each tier); older sets are shuffled.
         const ramped = qs.every(q => q.d)
@@ -364,15 +373,26 @@
   // ---------- text helpers ----------
   const esc = s => s.replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const fmtPrompt = s => esc(s).replace(/\*(.+?)\*/g, "<mark>$1</mark>").replace(/___/g, '<span class="blank"></span>');
+  // Prompt forms: "…___…" fill-in, "*word*" part of speech, "Which sentence …?" with sentence options,
+  // or two lines: a question, then the sentence it's about ("What type of sentence is this?\n…").
+  const twoLine = q => q.q.includes("\n");
+  const sentenceOf = q => twoLine(q) ? q.q.slice(q.q.indexOf("\n") + 1) : q.q;
   function instruction(q) {
+    if (twoLine(q)) return esc(q.q.slice(0, q.q.indexOf("\n")));
     if (q.q.includes("*")) return "What part of speech is the highlighted word?";
-    if (q.q.startsWith("Which sentence")) return "Choose the sentence with correct grammar.";
+    if (q.q === "Which sentence is correct?") return "Choose the sentence with correct grammar.";
+    if (q.q.startsWith("Which sentence")) return "Choose the best answer.";
     return "Choose the word that correctly completes the sentence.";
+  }
+  function promptHtml(q) {
+    if (twoLine(q)) return fmtPrompt(sentenceOf(q));
+    if (q.q.startsWith("Which sentence")) return esc(q.q);
+    return fmtPrompt(q.q);
   }
   function completed(q) {
     if (!q.q.includes("___")) return null;
     const ans = q.o[q.a].replace(/^— \(no article\)$/, "");
-    let s = esc(q.q).replace("___", ans ? `<b>${esc(ans)}</b>` : "");
+    let s = esc(sentenceOf(q)).replace("___", ans ? `<b>${esc(ans)}</b>` : "");
     s = s.replace(/\s{2,}/g, " ").replace(/^ /, "");
     if (!ans) s = s.charAt(0).toUpperCase() + s.slice(1);
     return s;
@@ -474,7 +494,7 @@
       <div class="progress">${prog}</div>
       <div class="qhead"><span class="chip">${CATEGORIES[q.c].name}</span><span class="count">${s.mode === "practice" ? "Practice · " : ""}${s.mode === "daily" && TIERS[q.d] ? `<span class="tier t${q.d}">${TIERS[q.d]}</span> · ` : ""}${s.idx + 1} / ${total}</span></div>
       <p class="instruction">${instruction(q)}</p>
-      <div class="prompt">${q.q.startsWith("Which sentence") ? "Which sentence is correct?" : fmtPrompt(q.q)}</div>
+      <div class="prompt${twoLine(q) || q.q.startsWith("Which sentence") ? " compact" : ""}">${promptHtml(q)}</div>
       <div class="options">${item.order.map((oi, n) => `<button class="opt" data-oi="${oi}"><span class="k">${keys[n]}</span><span>${esc(q.o[oi])}</span></button>`).join("")}</div>
       <div id="fb"></div>
       ${s.idx === 0 && s.answers.length === 0 ? `<p class="kbd-hint" style="margin-top:18px">Tip: press A–D (or 1–4) to answer, Enter for next.</p>` : ""}
@@ -581,7 +601,8 @@
 
   function reviewItem(it, ans) {
     const q = byId[it.id]; const ok = isRight(it, ans);
-    const prompt = q.q.startsWith("Which sentence") ? "Which sentence is correct?" : esc(q.q).replace(/\*(.+?)\*/g, "<mark>$1</mark>");
+    const prompt = twoLine(q) ? `${instruction(q)} ${esc(sentenceOf(q)).replace(/\*(.+?)\*/g, "<mark>$1</mark>")}`
+      : q.q.startsWith("Which sentence") ? esc(q.q) : esc(q.q).replace(/\*(.+?)\*/g, "<mark>$1</mark>");
     return `<div class="review-item">
       <div class="top"><span class="dot ${ok ? "ok" : "no"}"></span><span class="p">${prompt}</span></div>
       <div class="ans">${ok ? "" : `<span class="yours">${esc(q.o[ans] ?? "")}</span>`}<span class="right">${esc(q.o[q.a])}</span></div>
@@ -617,9 +638,10 @@
     <ul>
       <li><b>Fill in the blank</b> — pick the word that makes the sentence correct.</li>
       <li><b>Parts of speech</b> — say what the <mark style="background:var(--mark);padding:0 3px;border-radius:3px">highlighted</mark> word is: noun, verb, adjective, adverb…</li>
-      <li><b>Spot the correct sentence</b> — only one of the options is grammatical.</li>
+      <li><b>Sentence types</b> — is it simple, compound, complex or compound-complex?</li>
+      <li><b>Spot the sentence</b> — pick the one that’s correct, or the one that fits the question.</li>
     </ul>
-    <p>Every question includes a short explanation. Topics include subject–verb agreement, tenses, articles, prepositions, pronouns, comparisons and commonly confused words.</p>
+    <p>Every question includes a short explanation. The topics follow the Language Rules guides on <a href="https://wordvice.com/blog/topic/category/language-rules/" target="_blank" rel="noopener" style="color:var(--accent)">Wordvice</a>: subject–verb agreement, sentence structure, tenses, parts of speech, nouns, pronouns, adjectives, adverbs, articles, prepositions, phrasal verbs, conjunctions, active and passive voice, modifiers, parallelism, punctuation and proofreading.</p>
     <p><b>Practice</b> gives you 10 extra questions any time, weighted toward the topics and questions you’ve missed.</p>
     <p>New questions are written every night and downloaded from <a href="${REPO_URL}" target="_blank" rel="noopener" style="color:var(--accent)">the question repo</a>. If you’re offline, you get a set from the built-in questions instead.</p>
     <p class="hint">Keyboard: A–D or 1–4 to answer · Enter for next.</p>`);

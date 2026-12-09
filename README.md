@@ -1,6 +1,6 @@
 # Grammar Daily
 
-A daily English grammar game: 20 questions a day on subject–verb agreement, parts of speech, tenses, articles, prepositions, pronouns, comparisons and commonly confused words. Every answer comes with a short explanation.
+A daily English grammar game: 20 questions a day covering the [Wordvice Language Rules](https://wordvice.com/blog/topic/category/language-rules/) topics: subject–verb agreement, sentence structure (simple, compound, complex, compound-complex), verb tenses, parts of speech, nouns, pronouns, adjectives, adverbs, articles, prepositions, phrasal verbs, conjunctions, active and passive voice, modifiers, parallelism, punctuation and proofreading. Every answer comes with a short explanation.
 
 ## Play
 
@@ -27,4 +27,4 @@ Progress (scores, streaks, mastery) is saved in the browser on each Mac.
 node scripts/validate.mjs
 ```
 
-This checks the format, the easy-to-hard order, pattern rotation, the mix of categories (4 agreement, 3 parts of speech, 3 tenses, 2 articles, 2 prepositions, 2 pronouns, 1 comparison, 2 confusing words, 1 correct sentence), and duplicates. It also runs on GitHub after every push.
+This checks the format, the easy-to-hard order, pattern rotation, the mix of categories (2 each of agreement, sentence structure and tenses, and 1 of each other topic), and duplicates. It also runs on GitHub after every push.

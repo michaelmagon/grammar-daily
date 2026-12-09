@@ -2,7 +2,7 @@
 // Validates every daily question file in data/days/ against the rules in GENERATING.md.
 // Usage: node scripts/validate.mjs            (all files)
 //        node scripts/validate.mjs 2026-12-09 (one day, still checks history and duplicates against everything)
-import { loadRepo, rotationWindow, daysBetween, TIERS_FROM } from "./lib.mjs";
+import { loadRepo, rotationWindow, daysBetween, TIERS_FROM, MIX_FROM, mixFor } from "./lib.mjs";
 
 const { QUESTIONS, CATEGORIES, PATTERNS, days } = loadRepo();
 const only = process.argv[2];
@@ -13,14 +13,16 @@ for (const c of Object.keys(CATEGORIES)) if (!PATTERNS[c]) err("data/patterns.js
 
 // Exact duplicate = same sentence with the same answer.
 const norm = s => s.toLowerCase().replace(/[“”"'’.,!?]/g, "").replace(/\s+/g, " ").trim();
-const fp = q => norm(q.q.startsWith("Which sentence") ? q.o[q.a] : q.q + " => " + q.o[q.a]);
+// Two-line prompts ("What type of sentence is this?\n<sentence>") are compared by their sentence only.
+const body = q => q.q.includes("\n") ? q.q.slice(q.q.indexOf("\n") + 1) : q.q;
+const fp = q => norm(q.q.startsWith("Which sentence") ? q.o[q.a] : body(q) + " => " + q.o[q.a]);
 const seen = new Map();
 for (const q of QUESTIONS) seen.set(fp(q), `questions.js ${q.id}`);
 
 // Near duplicate = 75%+ of the smaller set of content words appears in the other question.
-const STOP = new Set("the a an and or but to of in on at for with is are was were be been am i you he she it we they me him us them my your his her our their its this that these those im ive dont doesnt didnt which sentence correct than as more most".split(" "));
+const STOP = new Set("the a an and or but to of in on at for with is are was were be been am i you he she it we they me him us them my your his her our their its this that these those im ive dont doesnt didnt which sentence correct than as more most simple compound complex".split(" "));
 const words = q => {
-  const text = (q.q.startsWith("Which sentence") ? q.o[q.a] : q.q + " " + q.o[q.a]).toLowerCase().replace(/[’']/g, "");
+  const text = (q.q.startsWith("Which sentence") ? q.o[q.a] : body(q) + " " + q.o[q.a]).toLowerCase().replace(/[’']/g, "");
   return new Set(text.split(/[^a-z]+/).filter(w => w.length > 1 && !STOP.has(w)));
 };
 const similar = (A, B) => {
@@ -41,10 +43,11 @@ for (const { file, date, day, parseError } of days) {
   if (check) {
     if (day.date !== date) err(file, `"date" is ${day.date}, expected ${date}`);
     if (qs.length !== 20) err(file, `has ${qs.length} questions, expected 20`);
+    const mix = mixFor(date, CATEGORIES);
     const counts = {};
     qs.forEach(q => counts[q.c] = (counts[q.c] || 0) + 1);
-    for (const [c, v] of Object.entries(CATEGORIES)) {
-      if ((counts[c] || 0) !== v.perDay) err(file, `category "${c}" has ${counts[c] || 0}, expected ${v.perDay}`);
+    for (const [c, n] of Object.entries(mix)) {
+      if ((counts[c] || 0) !== n) err(file, `category "${c}" has ${counts[c] || 0}, expected ${n}`);
     }
 
     // Difficulty ramp: 5 questions per tier, listed easiest first, max 2 of one category per tier.
@@ -65,9 +68,9 @@ for (const { file, date, day, parseError } of days) {
       }
     }
 
-    // Pattern rotation
+    // Pattern rotation (days before MIX_FROM used the old topic list and are frozen)
     const used = new Set();
-    qs.forEach((q, i) => {
+    if (date >= MIX_FROM) qs.forEach((q, i) => {
       const where = `${file} #${i + 1}`;
       if (!PATTERNS[q.c] || !PATTERNS[q.c][q.p]) { err(where, `p "${q.p}" is not a pattern for "${q.c}" in data/patterns.json`); return; }
       const key = `${q.c}/${q.p}`;
@@ -88,7 +91,7 @@ for (const { file, date, day, parseError } of days) {
   qs.forEach((q, i) => {
     const where = `${file} #${i + 1}`;
     if (check) {
-      if (!CATEGORIES[q.c]) err(where, `unknown category "${q.c}"`);
+      if (!(q.c in mixFor(date, CATEGORIES))) err(where, `unknown category "${q.c}"`);
       if (typeof q.q !== "string" || !q.q.trim()) err(where, "missing prompt q");
       if (!Array.isArray(q.o) || q.o.length < 2 || q.o.length > 4) err(where, "o must have 2–4 options");
       else {
@@ -99,12 +102,18 @@ for (const { file, date, day, parseError } of days) {
       if (typeof q.e !== "string" || q.e.trim().length < 15) err(where, "explanation e is missing or too short");
       if (typeof q.q === "string") {
         const isWhich = q.q.startsWith("Which sentence");
+        const lines = q.q.split("\n");
+        const twoLine = lines.length > 1;
         const stars = (q.q.match(/\*[^*]+\*/g) || []).length;
         const blanks = (q.q.match(/___/g) || []).length;
+        if (twoLine && (lines.length !== 2 || !lines[0].trim() || !lines[1].trim())) err(where, "a two-line prompt needs exactly two non-empty lines: the question, then the sentence");
+        if (twoLine && isWhich) err(where, '"Which sentence…" prompts are one line; put the sentences in the options');
         if (q.c === "pos" && stars !== 1) err(where, "parts-of-speech questions need exactly one *highlighted* word");
         if (q.c !== "pos" && stars) err(where, "only pos questions may use *highlight*");
-        if (q.c === "correct" && !isWhich) err(where, 'correct-category prompt must be "Which sentence is correct?"');
-        if (q.c !== "pos" && !isWhich && blanks !== 1) err(where, "fill-in questions need exactly one ___");
+        if (q.c === "correct" && q.q !== "Which sentence is correct?") err(where, 'correct-category prompt must be exactly "Which sentence is correct?"');
+        if (q.c === "structure" && !isWhich && !twoLine) err(where, 'structure questions are "Which sentence is a … sentence?" or a two-line "What type of sentence is this?\n<sentence>"');
+        if (q.c !== "pos" && !isWhich && !twoLine && blanks !== 1) err(where, "fill-in questions need exactly one ___");
+        if (twoLine && blanks > 1) err(where, "at most one ___ in a two-line prompt");
       }
     }
     if (typeof q.q === "string" && Array.isArray(q.o) && q.o[q.a] !== undefined) {

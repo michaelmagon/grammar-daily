@@ -9,6 +9,14 @@ export const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "
 // Day files from this date on must use the easy → hard ramp (field d).
 export const TIERS_FROM = "2026-12-09";
 
+// From this date the topics follow wordvice.com's Language Rules (CATEGORIES in questions.js).
+// Earlier days used the old mix below; they are frozen, so only their shape is re-checked.
+export const MIX_FROM = "2026-12-10";
+const LEGACY_MIX = { sva: 4, pos: 3, tense: 3, article: 2, prep: 2, pronoun: 2, compare: 1, words: 2, correct: 1 };
+export const mixFor = (date, CATEGORIES) => date < MIX_FROM
+  ? LEGACY_MIX
+  : Object.fromEntries(Object.entries(CATEGORIES).map(([c, v]) => [c, v.perDay]));
+
 export function loadRepo() {
   const ctx = {};
   vm.createContext(ctx);
@@ -25,10 +33,10 @@ export function loadRepo() {
 }
 
 // A pattern can't come back until roughly every other pattern in its category has had a turn
-// (capped at 14 days). E.g. 22 sva patterns, 4 per day → no repeat within 4 days.
+// (capped at 14 days). E.g. 22 sva patterns, 2 per day → no repeat within 10 days.
 export function rotationWindow(PATTERNS, CATEGORIES, c) {
   const n = Object.keys(PATTERNS[c] || {}).length;
-  const k = CATEGORIES[c].perDay;
+  const k = CATEGORIES[c].perDay || 1;
   return Math.min(14, Math.max(1, Math.floor(n / k) - 1));
 }
 

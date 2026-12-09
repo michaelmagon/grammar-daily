@@ -1,19 +1,33 @@
 // Grammar Daily — question bank
 // Format: { c: category, q: prompt, o: options, a: index of correct option, e: explanation }
 // In prompts: ___ marks a blank, *word* marks the word being asked about.
+// A prompt with a line break shows its first line as the question and the second line as the sentence
+// (e.g. "What type of sentence is this?\nI like animals because they are cute.").
 // To add your own questions, append to the matching array below. IDs are generated automatically.
 
+// Topics follow the Language Rules section of wordvice.com. perDay must add up to 20.
 const CATEGORIES = {
-  sva:     { name: "Subject–Verb Agreement", short: "Agreement",   perDay: 4 },
-  pos:     { name: "Parts of Speech",        short: "Word Types",  perDay: 3 },
-  tense:   { name: "Verb Tenses",            short: "Tenses",      perDay: 3 },
-  article: { name: "Articles & Quantifiers", short: "Articles",    perDay: 2 },
-  prep:    { name: "Prepositions",           short: "Prepositions",perDay: 2 },
-  pronoun: { name: "Pronouns",               short: "Pronouns",    perDay: 2 },
-  compare: { name: "Comparisons",            short: "Comparisons", perDay: 1 },
-  words:   { name: "Confusing Words",        short: "Confusables", perDay: 2 },
-  correct: { name: "Spot the Correct Sentence", short: "Correct It", perDay: 1 },
+  sva:       { name: "Subject–Verb Agreement", short: "Agreement",    perDay: 2 },
+  structure: { name: "Sentence Structure",     short: "Structure",    perDay: 2 },
+  tense:     { name: "Verb Tenses",            short: "Tenses",       perDay: 2 },
+  pos:       { name: "Parts of Speech",        short: "Word Types",   perDay: 1 },
+  noun:      { name: "Nouns",                  short: "Nouns",        perDay: 1 },
+  pronoun:   { name: "Pronouns",               short: "Pronouns",     perDay: 1 },
+  adj:       { name: "Adjectives",             short: "Adjectives",   perDay: 1 },
+  adverb:    { name: "Adverbs",                short: "Adverbs",      perDay: 1 },
+  article:   { name: "Articles & Quantifiers", short: "Articles",     perDay: 1 },
+  prep:      { name: "Prepositions",           short: "Prepositions", perDay: 1 },
+  phrasal:   { name: "Phrasal Verbs",          short: "Phrasal Verbs",perDay: 1 },
+  conj:      { name: "Conjunctions",           short: "Conjunctions", perDay: 1 },
+  voice:     { name: "Active & Passive Voice", short: "Voice",        perDay: 1 },
+  modifier:  { name: "Modifiers",              short: "Modifiers",    perDay: 1 },
+  parallel:  { name: "Parallelism",            short: "Parallelism",  perDay: 1 },
+  punct:     { name: "Punctuation",            short: "Punctuation",  perDay: 1 },
+  correct:   { name: "Proofreading",           short: "Proofreading", perDay: 1 },
 };
+
+// Topics retired on 2026-12-10, and where their questions and stats went.
+const LEGACY_CATEGORIES = { compare: "adj", words: "correct" };
 
 const BANK = {
   sva: [
@@ -166,7 +180,7 @@ const BANK = {
     { q: "Congratulations ___ your promotion!", o: ["for", "on", "at", "to"], a: 1, e: "The fixed expression is “congratulations on”." },
     { q: "She is responsible ___ the project.", o: ["of", "for", "to", "with"], a: 1, e: "The fixed expression is “responsible for”." },
     { q: "I'm looking forward ___ meeting you.", o: ["for", "to", "at", "on"], a: 1, e: "“Look forward to” + -ing. The “to” here is a preposition, so it’s followed by -ing." },
-    { q: "Please get ___ the bus at the next stop.", o: ["off", "out", "down", "from"], a: 0, e: "Get on / get off a bus, train or plane. Get in / get out of a car or taxi." },
+    { c: "phrasal", q: "Please get ___ the bus at the next stop.", o: ["off", "out", "down", "from"], a: 0, e: "Get on / get off a bus, train or plane. Get in / get out of a car or taxi." },
     { q: "My office is ___ the third floor.", o: ["in", "on", "at"], a: 1, e: "Use “on” for floors of a building." },
   ],
 
@@ -206,6 +220,10 @@ const BANK = {
     { q: "Of all the routes, this one is ___.", o: ["shorter", "the shortest", "the most short", "shortest than"], a: 1, e: "Comparing three or more things (“of all”) needs the superlative with “the”." },
     { q: "My house is far, but hers is even ___.", o: ["farther", "farer", "more far", "farthest"], a: 0, e: "Irregular: far → farther/further → farthest/furthest." },
     { q: "This bag is ___ heavier than that one.", o: ["very", "much", "more", "most"], a: 1, e: "Use “much”, “far” or “a lot” to make a comparative stronger — not “very”." },
+    { q: "We stayed in a ___ house by the beach.", o: ["lovely old wooden", "wooden old lovely", "old lovely wooden"], a: 0, e: "Adjectives usually go in this order: opinion (lovely), age (old), material (wooden)." },
+    { q: "The movie was so long that I felt ___.", o: ["bored", "boring"], a: 0, e: "-ed adjectives describe how a person feels (bored); -ing adjectives describe what causes the feeling (a boring movie)." },
+    { q: "It's a ___ walk from the station.", o: ["ten-minute", "ten-minutes", "ten minutes"], a: 0, e: "A number + noun used before another noun is hyphenated and singular: a ten-minute walk, a five-year-old boy." },
+    { q: "Did you see ___ at the market?", o: ["anything interesting", "interesting anything"], a: 0, e: "Adjectives come after words like something, anything and nothing: something new, anything interesting." },
   ],
 
   words: [
@@ -238,11 +256,11 @@ const BANK = {
   correct: [
     { q: "Which sentence is correct?", o: ["I have went there before.", "I have gone there before.", "I has gone there before."], a: 1, e: "Have + past participle: go → went → gone. “I have gone”." },
     { q: "Which sentence is correct?", o: ["She don't like coffee.", "She doesn't likes coffee.", "She doesn't like coffee."], a: 2, e: "He/she/it → doesn’t, and after doesn’t the verb is the base form (like, not likes)." },
-    { q: "Which sentence is correct?", o: ["I was tired, I went to bed.", "I was tired, so I went to bed.", "I was tired so, I went to bed."], a: 1, e: "You can’t join two full sentences with only a comma (a “comma splice”). Add a conjunction like “so”." },
-    { q: "Which sentence is correct?", o: ["Walking to school, the rain started.", "Walking to school, I got caught in the rain.", "Walking to school, the rain caught me."], a: 1, e: "The opening phrase must describe the subject right after the comma. The rain wasn’t walking to school — I was." },
+    { c: "punct", q: "Which sentence is correct?", o: ["I was tired, I went to bed.", "I was tired, so I went to bed.", "I was tired so, I went to bed."], a: 1, e: "You can’t join two full sentences with only a comma (a “comma splice”). Add a conjunction like “so”." },
+    { c: "modifier", q: "Which sentence is correct?", o: ["Walking to school, the rain started.", "Walking to school, I got caught in the rain.", "Walking to school, the rain caught me."], a: 1, e: "The opening phrase must describe the subject right after the comma. The rain wasn’t walking to school — I was." },
     { q: "Which sentence is correct?", o: ["I don't have no money.", "I don't have any money.", "I don't have none money."], a: 1, e: "Avoid double negatives in standard English: don’t + any, or have + no." },
     { q: "Which sentence is correct?", o: ["Me and him went fishing.", "Him and I went fishing.", "He and I went fishing."], a: 2, e: "Both are subjects, so use subject pronouns: He and I." },
-    { q: "Which sentence is correct?", o: ["She likes swimming, hiking, and to bike.", "She likes swimming, hiking, and biking.", "She likes to swim, hiking, and biking."], a: 1, e: "Items in a list should have the same form (parallel structure): swimming, hiking, biking." },
+    { c: "parallel", q: "Which sentence is correct?", o: ["She likes swimming, hiking, and to bike.", "She likes swimming, hiking, and biking.", "She likes to swim, hiking, and biking."], a: 1, e: "Items in a list should have the same form (parallel structure): swimming, hiking, biking." },
     { q: "Which sentence is correct?", o: ["Can you tell me where is the station?", "Can you tell me where the station is?", "Can you tell me where does the station is?"], a: 1, e: "In an indirect (embedded) question, use normal statement word order: where the station is." },
     { q: "Which sentence is correct?", o: ["He suggested me to see a doctor.", "He suggested that I see a doctor.", "He suggested me seeing a doctor."], a: 1, e: "“Suggest” is not followed by “me to”. Use “suggest that someone do something” or “suggest seeing…”." },
     { q: "Which sentence is correct?", o: ["The informations were helpful.", "The information was helpful.", "The information were helpful."], a: 1, e: "“Information” is uncountable: no plural -s, and it takes a singular verb." },
@@ -258,10 +276,106 @@ const BANK = {
     { q: "Which sentence is correct?", o: ["I enjoy to read novels.", "I enjoy reading novels.", "I enjoy read novels."], a: 1, e: "Some verbs (enjoy, finish, avoid, mind) are followed by -ing, not “to + verb”." },
     { q: "Which sentence is correct?", o: ["He made me to wait.", "He made me wait.", "He made me waiting."], a: 1, e: "“Make / let + person + base verb” — no “to”." },
   ],
+  // ---- Topics added 2026-12-10 ----
+  structure: [
+    { q: "What type of sentence is this?\nI like animals because they are cute.", o: ["Simple", "Compound", "Complex", "Compound-complex"], a: 2, e: "One independent clause (I like animals) plus one dependent clause that starts with “because”. Independent + dependent = complex." },
+    { q: "What type of sentence is this?\nMy brother and I washed and dried the dishes.", o: ["Simple", "Compound", "Complex", "Compound-complex"], a: 0, e: "It has two subjects and two verbs, but they form a single clause, so it’s still a simple sentence." },
+    { q: "What type of sentence is this?\nThe train was late, so we took a taxi.", o: ["Simple", "Compound", "Complex", "Compound-complex"], a: 1, e: "Two independent clauses (“The train was late” and “we took a taxi”) joined by the coordinating conjunction “so”." },
+    { q: "Which sentence is a compound-complex sentence?", o: ["I like animals because they are cute, so I volunteer at a shelter.", "I like animals, and I volunteer at a shelter.", "Because I like animals, I volunteer at a shelter.", "I like animals and volunteer at a shelter."], a: 0, e: "Compound-complex = two or more independent clauses plus at least one dependent clause. Here: “I like animals” + “I volunteer at a shelter”, and the dependent clause “because they are cute”." },
+    { q: "What type of sentence is this?\nWhen the meeting ended, everyone went back to work.", o: ["Simple", "Compound", "Complex", "Compound-complex"], a: 2, e: "“When the meeting ended” is a dependent clause placed first, followed by one independent clause. That makes it complex." },
+    { q: "Which sentence is a compound sentence?", o: ["She studied hard; she passed the exam easily.", "She studied hard and passed the exam.", "Because she studied hard, she passed the exam.", "After studying hard, she passed the exam."], a: 0, e: "A semicolon can join two independent clauses, which makes a compound sentence. “Studied hard and passed” is one clause with two verbs." },
+    { q: "What type of sentence is this?\nThe manager who hired me is retiring next month.", o: ["Simple", "Compound", "Complex", "Compound-complex"], a: 2, e: "“Who hired me” is a relative clause, which is a dependent clause. A clause starting with who, which or that makes the sentence complex." },
+    { q: "Which sentence is a fragment, not a complete sentence?", o: ["Although the store was closed.", "The store was closed.", "The store was closed, but the café was open.", "Although the store was closed, the café was open."], a: 0, e: "“Although the store was closed” is a dependent clause standing alone. It needs an independent clause to finish the thought." },
+    { q: "What type of sentence is this?\nI wanted to call you, but I didn't know that you had changed your number.", o: ["Simple", "Compound", "Complex", "Compound-complex"], a: 3, e: "Two independent clauses joined by “but”, plus the dependent clause “that you had changed your number”." },
+    { q: "What type of sentence is this?\nAfter a long day at the office, my sister usually cooks a simple dinner for the whole family.", o: ["Simple", "Compound", "Complex", "Compound-complex"], a: 0, e: "It’s long, but it has only one subject–verb pair (my sister … cooks). “After a long day at the office” is a phrase, not a clause, because it has no verb." },
+    { q: "What is the subject of this sentence?\nThe list of tasks on the whiteboard was updated this morning.", o: ["list", "tasks", "whiteboard", "morning"], a: 0, e: "The verb is “was updated”. What was updated? The list. “Of tasks” and “on the whiteboard” only describe it." },
+    { q: "What type of sentence is this?\nI forgot my umbrella; however, the rain stopped before I left.", o: ["Simple", "Compound", "Complex", "Compound-complex"], a: 3, e: "Two independent clauses are joined by a semicolon (“however” is just a transition word), and “before I left” is a dependent clause. Two independent + one dependent = compound-complex." },
+  ],
+
+  punct: [
+    { q: "Which sentence is punctuated correctly?", o: ["I called the hotel, and they confirmed my booking.", "I called the hotel and, they confirmed my booking.", "I called the hotel, they confirmed my booking."], a: 0, e: "When “and”, “but” or “so” joins two full sentences, put the comma before the conjunction. A comma alone can’t join them." },
+    { q: "Which sentence is punctuated correctly?", o: ["The report is late; the data arrived only yesterday.", "The report is late; because the data arrived only yesterday.", "The report is late: and the data arrived only yesterday."], a: 0, e: "A semicolon joins two closely related independent clauses. Never use one before a dependent clause like “because…”." },
+    { q: "Which sentence is punctuated correctly?", o: ["We need three things: flour, eggs, and milk.", "We need: flour, eggs, and milk.", "We need three things; flour, eggs, and milk."], a: 0, e: "A colon comes after a complete clause (“We need three things”). Don’t put one between a verb and its object, and don’t use a semicolon to introduce a list." },
+    { q: "My two ___ bedrooms are upstairs.", o: ["brothers'", "brother's", "brothers's"], a: 0, e: "For a plural noun that already ends in -s, add only an apostrophe: two brothers → my brothers’ bedrooms." },
+    { q: "Which sentence is punctuated correctly?", o: ["The people who work in this building park in the basement.", "The people who work in this building, park in the basement.", "The people, who work in this building park in the basement."], a: 0, e: "Never put a single comma between a subject and its verb, even when the subject is long." },
+    { q: "Which sentence is punctuated correctly?", o: ["My mother, who lives in Cebu, is visiting next week.", "My mother who lives in Cebu, is visiting next week.", "My mother, who lives in Cebu is visiting next week."], a: 0, e: "“Who lives in Cebu” is extra information about one specific person, so it needs a comma on both sides." },
+    { q: "Which sentence is punctuated correctly?", o: ["She asked me where I was going.", "She asked me where I was going?", "She asked me, where I was going."], a: 0, e: "This is an indirect question (a statement about a question), so it ends with a period and needs no comma." },
+  ],
+
+  phrasal: [
+    { q: "The music is too loud. Can you turn ___?", o: ["it down", "down it", "down"], a: 0, e: "When the object of a separable phrasal verb is a pronoun (it, them, her), it must go between the verb and the particle: turn it down." },
+    { q: "We had to ___ the meeting because the client was sick.", o: ["call off", "call on", "call out", "call up"], a: 0, e: "“Call off” means cancel." },
+    { q: "I can't ___ his rude comments any longer.", o: ["put up with", "put up", "put with", "put off with"], a: 0, e: "“Put up with” (= tolerate) is a three-word phrasal verb. All three parts are needed." },
+    { q: "She really takes ___ her grandmother; they have the same smile.", o: ["after", "over", "up", "off"], a: 0, e: "“Take after” someone means to look or act like an older family member." },
+    { q: "Please fill ___ this form and return it to the front desk.", o: ["out", "up", "off", "over"], a: 0, e: "In American English you “fill out” a form (“fill in” is also used)." },
+    { q: "We ran ___ coffee, so I bought some more.", o: ["out of", "out", "into", "over"], a: 0, e: "“Run out of” something means to have none left. You need both “out” and “of”." },
+    { q: "Which sentence is correct?", o: ["I'll pick you up at seven.", "I'll pick up you at seven.", "I'll pick you at seven up."], a: 0, e: "With a pronoun object, split the phrasal verb: pick you up, pick it up, pick them up." },
+    { q: "My car broke ___ on the highway.", o: ["down", "up", "out", "off"], a: 0, e: "“Break down” means a machine or vehicle stops working." },
+  ],
+
+  modifier: [
+    { q: "Which sentence has a dangling modifier?", o: ["Having finished the report, the computer was shut down.", "Having finished the report, I shut down the computer.", "After I finished the report, I shut down the computer."], a: 0, e: "The opening phrase must describe the subject that comes right after the comma. The computer didn’t finish the report." },
+    { q: "Which sentence means that nobody else ate salad?", o: ["Only Ana ate salad.", "Ana ate only salad.", "Ana ate salad only."], a: 0, e: "Put “only” right before the word it limits. “Only Ana” = no one except Ana." },
+    { q: "Which sentence is correct?", o: ["The waiter served the customer a steak that was cold.", "The waiter served a steak to the customer that was cold.", "Cold, the waiter served the customer a steak."], a: 0, e: "Keep a modifier next to the word it describes. “That was cold” should follow “steak”, not “customer”." },
+    { q: "Which sentence is correct?", o: ["To get a refund, you must show the receipt.", "To get a refund, the receipt must be shown.", "To get a refund, the receipt is required."], a: 0, e: "“To get a refund” needs a person as the subject. The receipt isn’t trying to get a refund; you are." },
+    { q: "Which sentence is correct?", o: ["While driving to work, I heard the news on the radio.", "While driving to work, the news came on the radio.", "While driving to work, the radio played the news."], a: 0, e: "“While driving to work” must describe the subject after the comma, and only a person can drive." },
+  ],
+
+  adverb: [
+    { q: "She speaks English very ___.", o: ["good", "well"], a: 1, e: "“Well” is the adverb that describes how someone does something. “Good” is an adjective." },
+    { q: "Please drive ___; the road is icy.", o: ["careful", "carefully", "more careful"], a: 1, e: "An adverb (usually -ly) describes a verb: drive carefully." },
+    { q: "He ___ late for meetings.", o: ["is always", "always is"], a: 0, e: "Frequency adverbs (always, usually, never) go after “be” but before other main verbs: He is always late. He always arrives late." },
+    { q: "I've been so busy ___ that I haven't called my parents.", o: ["lately", "late", "latest"], a: 0, e: "“Lately” means recently. “Late” means not on time." },
+    { q: "She worked ___ to finish the project on time.", o: ["hard", "hardly", "hardily"], a: 0, e: "“Hard” is both adjective and adverb. “Hardly” means almost not, which is the opposite meaning." },
+    { q: "The soup smells ___.", o: ["good", "well", "goodly"], a: 0, e: "Linking verbs like smell, taste, look, feel and seem are followed by an adjective, not an adverb." },
+    { q: "Is the room ___ for twenty people?", o: ["big enough", "enough big", "enough bigger"], a: 0, e: "“Enough” comes after an adjective (big enough) but before a noun (enough chairs)." },
+    { q: "I ___ go to the gym on weekends.", o: ["usually", "usual"], a: 0, e: "To describe how often you do something, use the adverb “usually”. “Usual” is an adjective." },
+  ],
+
+  noun: [
+    { q: "Can you give me some ___ about the interview?", o: ["advice", "advices", "an advice"], a: 0, e: "“Advice” is uncountable: no -s and no “an”. Say “some advice” or “a piece of advice”." },
+    { q: "We bought new ___ for the office.", o: ["furniture", "furnitures", "a furniture"], a: 0, e: "“Furniture” is uncountable. For one item, say “a piece of furniture”." },
+    { q: "The project will be judged on several ___.", o: ["criteria", "criterias", "criterion"], a: 0, e: "“Criterion” is singular; “criteria” is the plural. Never add -s to “criteria”." },
+    { q: "Both of my ___ are coming to the wedding.", o: ["sisters-in-law", "sister-in-laws", "sisters-in-laws"], a: 0, e: "In compound nouns like sister-in-law, the main noun (sister) takes the plural: sisters-in-law." },
+    { q: "I'd like a ___ of bread, please.", o: ["loaf", "slices", "breads"], a: 0, e: "Uncountable nouns need a unit word to be counted: a loaf of bread, a cup of coffee, a piece of advice." },
+    { q: "We need to make a ___ by Friday.", o: ["decision", "decide", "decisive"], a: 0, e: "After “a” we need a noun. Decide (verb) → decision (noun) → decisive (adjective)." },
+    { q: "Which sentence uses capital letters correctly?", o: ["We met in Paris last Summer.", "We met in Paris last summer.", "We met in paris last summer."], a: 1, e: "Proper nouns like city names are capitalized. Seasons (summer, winter) are not." },
+    { q: "There's a new ___ store across the street.", o: ["shoe", "shoes", "shoe's"], a: 0, e: "A noun used like an adjective is usually singular: a shoe store, a book club, a ten-dollar bill." },
+  ],
+
+  conj: [
+    { q: "I was tired, ___ I kept working.", o: ["but", "so", "because"], a: 0, e: "“But” shows contrast: you were tired, yet you continued." },
+    { q: "___ it was raining, we went for a walk.", o: ["Although", "Despite", "Because of", "However"], a: 0, e: "“Although” is followed by a clause (subject + verb). “Despite” and “because of” need a noun, and “however” can’t join two clauses." },
+    { q: "You can have ___ tea or coffee.", o: ["either", "neither", "both", "whether"], a: 0, e: "Correlative pairs go together: either…or, neither…nor, both…and." },
+    { q: "Which sentence is correct?", o: ["Although it was late, we continued the meeting.", "Although it was late, but we continued the meeting.", "Although it was late, so we continued the meeting."], a: 0, e: "Use one conjunction to link two clauses. “Although” already does the job, so don’t add “but” or “so”." },
+    { q: "You won't pass the exam ___ you study harder.", o: ["unless", "if", "because"], a: 0, e: "“Unless” means “if not”: you won’t pass if you don’t study harder." },
+    { q: "She is ___ talented but also hardworking.", o: ["not only", "either", "both", "neither"], a: 0, e: "The correlative pair is “not only … but also”." },
+    { q: "I don't know ___ she will accept the offer.", o: ["whether", "either", "unless"], a: 0, e: "“Whether” introduces a yes/no possibility: I don’t know whether (or if) she will accept." },
+  ],
+
+  voice: [
+    { q: "Which sentence is in the passive voice?", o: ["The package was delivered this morning.", "The courier delivered the package this morning.", "The package arrived this morning."], a: 0, e: "In the passive, the subject receives the action: be + past participle (was delivered)." },
+    { q: "The new bridge ___ in 2019.", o: ["was built", "built", "was build", "has built"], a: 0, e: "The bridge didn’t build anything; it received the action. Past passive = was/were + past participle (built)." },
+    { q: "Your order ___ right now.", o: ["is being prepared", "is preparing", "is prepared being", "prepares"], a: 0, e: "Present continuous passive = is/are being + past participle. The order doesn’t prepare itself." },
+    { q: "The accident ___ at around 8 p.m.", o: ["happened", "was happened", "has been happened"], a: 0, e: "“Happen” has no object, so it can’t be made passive. Only verbs with a direct object have a passive form." },
+    { q: "All forms must ___ by Friday.", o: ["be submitted", "submitted", "be submit", "to be submitted"], a: 0, e: "Modal passive = modal + be + past participle: must be submitted." },
+    { q: "The results ___ yet.", o: ["haven't been announced", "haven't announced", "haven't been announce"], a: 0, e: "Present perfect passive = have/has been + past participle." },
+    { q: "What is the passive version of this sentence?\nThe committee rejected the proposal.", o: ["The proposal was rejected by the committee.", "The proposal rejected the committee.", "The committee was rejected by the proposal.", "The proposal was rejecting by the committee."], a: 0, e: "The object (the proposal) becomes the subject, the verb becomes be + past participle, and the doer moves after “by”." },
+    { q: "I ___ in a small town in Batangas.", o: ["was born", "born", "am born", "was borned"], a: 0, e: "“Be born” is always passive in English: I was born, she was born." },
+  ],
+
+  parallel: [
+    { q: "The job requires speaking clearly, writing well, and ___.", o: ["working in a team", "to work in a team", "you work in a team"], a: 0, e: "Items in a list should share the same form. Speaking, writing → working." },
+    { q: "She wants to travel, to learn Spanish, and ___ a business.", o: ["to start", "starting", "started"], a: 0, e: "Keep the pattern: to travel, to learn, to start." },
+    { q: "The new manager is smart, friendly, and ___.", o: ["organized", "has good organization", "organizes well"], a: 0, e: "After “is”, the list is all adjectives: smart, friendly, organized." },
+    { q: "Which sentence is correct?", o: ["He not only fixed the car but also cleaned it.", "He not only fixed the car but also he cleaned it.", "Not only he fixed the car but also cleaned it."], a: 0, e: "What follows “not only” and “but also” should match: fixed the car / cleaned it." },
+    { q: "Her salary is higher than ___.", o: ["her manager's", "her manager", "her manager is having"], a: 0, e: "Compare like with like: her salary vs her manager’s (salary), not her salary vs her manager." },
+  ],
 };
 
 // Flatten into a list with stable IDs (category + position)
 const QUESTIONS = [];
 for (const [cat, list] of Object.entries(BANK)) {
-  list.forEach((item, i) => QUESTIONS.push({ id: `${cat}-${i + 1}`, c: cat, ...item }));
+  // IDs keep the array name so saved progress still matches; c can be overridden per question.
+  list.forEach((item, i) => QUESTIONS.push({ id: `${cat}-${i + 1}`, ...item, c: item.c || LEGACY_CATEGORIES[cat] || cat }));
 }
