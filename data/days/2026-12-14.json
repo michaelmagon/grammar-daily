@@ -1,0 +1,278 @@
+{
+  "date": "2026-12-14",
+  "questions": [
+    {
+      "c": "pos",
+      "p": "interjection",
+      "d": 1,
+      "q": "*Oops*, I just sent the invoice to the wrong client.",
+      "o": [
+        "Adverb",
+        "Interjection",
+        "Noun",
+        "Verb"
+      ],
+      "a": 1,
+      "e": "“Oops” is an interjection: a short word that shows a sudden feeling, like surprise or embarrassment. Interjections are often followed by a comma or an exclamation mark."
+    },
+    {
+      "c": "noun",
+      "p": "irregular-plural",
+      "d": 1,
+      "q": "The dentist said both of my front ___ need a cleaning.",
+      "o": [
+        "tooths",
+        "teeths",
+        "teeth",
+        "tooth"
+      ],
+      "a": 2,
+      "e": "“Tooth” has an irregular plural: teeth. Don't add -s to it (not tooths or teeths)."
+    },
+    {
+      "c": "article",
+      "p": "the-superlative",
+      "d": 1,
+      "q": "This is ___ best coffee I've had all week.",
+      "o": [
+        "the",
+        "a"
+      ],
+      "a": 0,
+      "e": "Use “the” before a superlative (the best, the biggest, the most expensive), because there is only one thing that is the best."
+    },
+    {
+      "c": "tense",
+      "p": "past-simple",
+      "d": 1,
+      "q": "We ___ the new Thai restaurant downtown last Saturday.",
+      "o": [
+        "have tried",
+        "try",
+        "have try",
+        "tried"
+      ],
+      "a": 3,
+      "e": "Use the past simple with a finished time like “last Saturday”. The present perfect (have tried) can't go with a specific past time."
+    },
+    {
+      "c": "pronoun",
+      "p": "relative-where-when",
+      "d": 1,
+      "q": "That's the little café ___ I first met my husband.",
+      "o": [
+        "which",
+        "where",
+        "when",
+        "who"
+      ],
+      "a": 1,
+      "e": "Use “where” in a relative clause about a place: the café where I met him. “Which” would need a preposition (the café in which I met him)."
+    },
+    {
+      "c": "adj",
+      "p": "comparative-repetition",
+      "d": 2,
+      "q": "As the deadline got closer, the office got ___.",
+      "o": [
+        "busier and busier",
+        "more busy and busy",
+        "busy and busier",
+        "busiest and busiest"
+      ],
+      "a": 0,
+      "e": "Repeat a comparative to show something keeps increasing: busier and busier, more and more expensive. Don't mix forms or use the superlative."
+    },
+    {
+      "c": "prep",
+      "p": "movement",
+      "d": 2,
+      "q": "The ferry takes about two hours to sail ___ the bay to the island.",
+      "o": [
+        "onto",
+        "at",
+        "across",
+        "in"
+      ],
+      "a": 2,
+      "e": "“Across” means from one side of something to the other side: sail across the bay, walk across the street."
+    },
+    {
+      "c": "correct",
+      "p": "borrow-lend",
+      "d": 2,
+      "q": "Which sentence is correct?",
+      "o": [
+        "Can you borrow me your charger for a minute?",
+        "Could you lend me your charger for a minute?",
+        "Could I lend your charger for a minute?",
+        "My brother borrowed me his car for the weekend."
+      ],
+      "a": 1,
+      "e": "You lend something to someone (give it for a while), and you borrow something from someone (take it for a while). So: Could you lend me your charger? / Could I borrow your charger?"
+    },
+    {
+      "c": "phrasal",
+      "p": "get",
+      "d": 2,
+      "q": "It took me almost a month to ___ the flu last winter. (= recover from)",
+      "o": [
+        "get by",
+        "get along with",
+        "get away",
+        "get over"
+      ],
+      "a": 3,
+      "e": "“Get over” means recover from an illness or a bad experience. “Get by” means manage with little, and “get along with” means have a good relationship with someone."
+    },
+    {
+      "c": "tense",
+      "p": "present-perfect-since-for",
+      "d": 2,
+      "q": "Rosa ___ as a nurse at City Hospital for twelve years, and she still loves the job.",
+      "o": [
+        "has worked",
+        "works",
+        "worked",
+        "is working"
+      ],
+      "a": 0,
+      "e": "Use the present perfect (has worked) with “for” or “since” for a situation that started in the past and continues now. The present simple, past simple and present continuous don't work with “for twelve years” here."
+    },
+    {
+      "c": "adverb",
+      "p": "flat-adverbs",
+      "d": 3,
+      "q": "Since the new highway opened, there is ___ any traffic on our street.",
+      "o": [
+        "hard",
+        "hardly",
+        "harder"
+      ],
+      "a": 1,
+      "e": "“Hardly” means “almost not”: hardly any traffic = very little traffic. “Hard” as an adverb means “with effort” (work hard), which is a different word."
+    },
+    {
+      "c": "conj",
+      "p": "coordinating-meaning",
+      "d": 3,
+      "q": "Ana didn't answer her phone, ___ did she reply to my email.",
+      "o": [
+        "and",
+        "or",
+        "nor",
+        "but"
+      ],
+      "a": 2,
+      "e": "Use “nor” to add a second negative idea. After “nor”, the verb comes before the subject: nor did she reply."
+    },
+    {
+      "c": "voice",
+      "p": "continuous-passive",
+      "d": 3,
+      "q": "We can't use the main road this week because it ___.",
+      "o": [
+        "is repairing",
+        "is been repaired",
+        "is being repair",
+        "is being repaired"
+      ],
+      "a": 3,
+      "e": "The present continuous passive is is/are being + past participle: it is being repaired. The road doesn't repair anything, so the active “is repairing” is wrong."
+    },
+    {
+      "c": "sva",
+      "p": "s-ending-singular",
+      "d": 3,
+      "q": "Economics ___ one of the most popular majors at the university this year.",
+      "o": [
+        "are",
+        "is"
+      ],
+      "a": 1,
+      "e": "Names of fields and subjects that end in -s, like economics, physics and mathematics, are singular, so they take a singular verb."
+    },
+    {
+      "c": "parallel",
+      "p": "list-adjectives",
+      "d": 3,
+      "q": "The new intern is friendly, hardworking, and ___.",
+      "o": [
+        "has a lot of creativity",
+        "creative",
+        "she is creative",
+        "creatively"
+      ],
+      "a": 1,
+      "e": "Items in a list should have the same form. “Friendly” and “hardworking” are adjectives, so the last item should also be an adjective: creative."
+    },
+    {
+      "c": "sva",
+      "p": "relative-clause",
+      "d": 4,
+      "q": "The manager who approves all of our travel requests ___ on vacation this week.",
+      "o": [
+        "are",
+        "is"
+      ],
+      "a": 1,
+      "e": "The subject is “manager” (singular). “Who approves all of our travel requests” only describes the manager, so the plural “requests” doesn't change the verb."
+    },
+    {
+      "c": "structure",
+      "p": "long-simple-sentence",
+      "d": 4,
+      "q": "What type of sentence is this?\nAfter a long flight from Dubai and a two-hour wait at customs, my parents finally arrived at our apartment with three heavy suitcases and a box of mangoes.",
+      "o": [
+        "Simple",
+        "Compound",
+        "Complex",
+        "Compound-complex"
+      ],
+      "a": 0,
+      "e": "There is only one clause: “my parents finally arrived”. Everything else is phrases, and each “and” joins nouns, not clauses. A long sentence with one independent clause is still simple."
+    },
+    {
+      "c": "structure",
+      "p": "fragment",
+      "d": 4,
+      "q": "Which sentence is a fragment?",
+      "o": [
+        "We waited.",
+        "Delayed by almost an hour, the train finally arrived.",
+        "Although the train was delayed by almost an hour.",
+        "The train was delayed, so we took a taxi."
+      ],
+      "a": 2,
+      "e": "“Although the train was delayed by almost an hour” is a dependent clause; it can't stand alone without a main clause. “We waited” is short, but it has a subject and a verb, so it is a complete sentence."
+    },
+    {
+      "c": "modifier",
+      "p": "fix-dangling",
+      "d": 4,
+      "q": "What is the best revision of this sentence?\nWhile cooking dinner, the smoke alarm went off.",
+      "o": [
+        "While cooking dinner, the smoke alarm suddenly went off.",
+        "While cooking dinner, the smoke alarm was set off.",
+        "While I was cooking dinner, the smoke alarm went off.",
+        "The smoke alarm, while cooking dinner, went off."
+      ],
+      "a": 2,
+      "e": "The smoke alarm wasn't cooking dinner. Fix a dangling modifier by adding the real subject: While I was cooking dinner. Making the sentence passive doesn't add a person who cooked."
+    },
+    {
+      "c": "punct",
+      "p": "colon-after-clause",
+      "d": 4,
+      "q": "Which sentence is punctuated correctly?",
+      "o": [
+        "The package includes: a charger, a cable, and a case.",
+        "Our favorite dishes are: adobo, sinigang, and kare-kare.",
+        "You'll need things such as: sunscreen, a hat, and water.",
+        "Please bring the following: your passport, a pen, and a copy of the invitation."
+      ],
+      "a": 3,
+      "e": "Use a colon only after a complete clause, like “Please bring the following”. Don't put a colon after verbs like “includes” or “are”, or after “such as”."
+    }
+  ]
+}
