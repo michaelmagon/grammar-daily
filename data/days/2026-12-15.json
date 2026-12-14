@@ -1,0 +1,277 @@
+{
+  "date": "2026-12-15",
+  "questions": [
+    {
+      "c": "sva",
+      "p": "third-person-s",
+      "d": 1,
+      "q": "My husband ___ the kids to school every morning.",
+      "o": [
+        "take",
+        "takes",
+        "taking",
+        "is take"
+      ],
+      "a": 1,
+      "e": "In the present simple, he/she/it takes -s on the verb: he takes, she works. “My husband” is one person (he), so use “takes”."
+    },
+    {
+      "c": "tense",
+      "p": "present-continuous",
+      "d": 1,
+      "q": "Can I call you back? I ___ a client right now.",
+      "o": [
+        "meet",
+        "meeting",
+        "am meeting",
+        "met"
+      ],
+      "a": 2,
+      "e": "Use the present continuous (am/is/are + -ing) for something happening at this moment, especially with “right now”."
+    },
+    {
+      "c": "pos",
+      "p": "auxiliary-linking",
+      "d": 1,
+      "q": "Her proposal *seems* reasonable to me.",
+      "o": [
+        "Adjective",
+        "Adverb",
+        "Noun",
+        "Verb"
+      ],
+      "a": 3,
+      "e": "“Seems” is a linking verb: it connects the subject (her proposal) to an adjective that describes it (reasonable). Other linking verbs are be, become, look and feel."
+    },
+    {
+      "c": "pronoun",
+      "p": "possessive-vs-contraction",
+      "d": 1,
+      "q": "___ laptop is this? I found it in the meeting room.",
+      "o": [
+        "Who's",
+        "Whose"
+      ],
+      "a": 1,
+      "e": "“Whose” is the possessive pronoun that asks who owns something. “Who's” always means “who is” or “who has”."
+    },
+    {
+      "c": "adj",
+      "p": "ed-vs-ing",
+      "d": 1,
+      "q": "The three-hour safety training was really ___.",
+      "o": [
+        "bored",
+        "boring"
+      ],
+      "a": 1,
+      "e": "Use -ing adjectives for the thing that causes the feeling (the training was boring) and -ed adjectives for how a person feels (I was bored)."
+    },
+    {
+      "c": "noun",
+      "p": "noun-as-modifier",
+      "d": 2,
+      "q": "My brother just opened a ___ store near the mall.",
+      "o": [
+        "shoes",
+        "shoe"
+      ],
+      "a": 1,
+      "e": "When a noun describes another noun, it works like an adjective and stays singular: a shoe store, a book shop, a car park. No plural -s and no apostrophe."
+    },
+    {
+      "c": "adverb",
+      "p": "frequency-position",
+      "d": 2,
+      "q": "Which sentence is correct?",
+      "o": [
+        "She checks always her email before breakfast.",
+        "Always she checks her email before breakfast.",
+        "She checks her email always before breakfast.",
+        "She always checks her email before breakfast."
+      ],
+      "a": 3,
+      "e": "Frequency adverbs (always, usually, never) go before the main verb: she always checks. They go after “be”: she is always late."
+    },
+    {
+      "c": "voice",
+      "p": "future-passive",
+      "d": 2,
+      "q": "The results of the staff survey ___ at next Monday's meeting.",
+      "o": [
+        "will be announced",
+        "will announce",
+        "will announced",
+        "will be announce"
+      ],
+      "a": 0,
+      "e": "The results don't announce anything; someone announces them, so use the passive. The future passive is will + be + past participle: will be announced."
+    },
+    {
+      "c": "phrasal",
+      "p": "look",
+      "d": 2,
+      "q": "Could you ___ my cover letter before I send it? (= read it quickly to check it)",
+      "o": [
+        "look after",
+        "look up",
+        "look forward",
+        "look over"
+      ],
+      "a": 3,
+      "e": "“Look over” means to read or examine something quickly to check it. “Look after” means take care of, “look up” means search for information, and “look forward to” means feel happy about something coming."
+    },
+    {
+      "c": "article",
+      "p": "the-unique",
+      "d": 2,
+      "q": "Ramon is ___ only person on our team who speaks Korean.",
+      "o": [
+        "an",
+        "the",
+        "a"
+      ],
+      "a": 1,
+      "e": "Use “the” with “only”, because it points to one specific person or thing: the only person, the only way."
+    },
+    {
+      "c": "tense",
+      "p": "present-perfect-experience",
+      "d": 3,
+      "q": "This is the first time I ___ durian, and I actually like it.",
+      "o": [
+        "ate",
+        "had eaten",
+        "have eaten",
+        "eat"
+      ],
+      "a": 2,
+      "e": "After “This is the first time…”, use the present perfect, because you are talking about your experience up to now: This is the first time I have eaten durian."
+    },
+    {
+      "c": "prep",
+      "p": "noun-preposition",
+      "d": 3,
+      "q": "There has been a sharp increase ___ demand for electric cars this year.",
+      "o": [
+        "of",
+        "in",
+        "for",
+        "on"
+      ],
+      "a": 1,
+      "e": "The noun “increase” takes “in” before the thing that grows: an increase in demand, a rise in prices. (“Demand for” is a separate phrase.)"
+    },
+    {
+      "c": "parallel",
+      "p": "list-gerunds",
+      "d": 3,
+      "q": "My weekend plans include cleaning the garage, visiting my parents, and ___ a movie with my kids.",
+      "o": [
+        "to watch",
+        "watch",
+        "watching",
+        "I will watch"
+      ],
+      "a": 2,
+      "e": "Items in a list should have the same form. The first two items are -ing forms (cleaning, visiting), so the third must be too: watching."
+    },
+    {
+      "c": "conj",
+      "p": "correlative-pairs",
+      "d": 3,
+      "q": "The hotel breakfast was neither fresh ___ cheap.",
+      "o": [
+        "or",
+        "nor",
+        "and",
+        "but"
+      ],
+      "a": 1,
+      "e": "“Neither” always pairs with “nor”: neither fresh nor cheap. “Either” pairs with “or”."
+    },
+    {
+      "c": "structure",
+      "p": "direct-indirect-object",
+      "d": 3,
+      "q": "What is the indirect object of this sentence?\nOur manager sent the whole team a short email about the holiday schedule.",
+      "o": [
+        "Our manager",
+        "a short email",
+        "the whole team",
+        "the holiday schedule"
+      ],
+      "a": 2,
+      "e": "The direct object is the thing sent (a short email). The indirect object is the person who receives it (the whole team). You can test it: sent a short email to the whole team."
+    },
+    {
+      "c": "sva",
+      "p": "question-inversion",
+      "d": 4,
+      "q": "Where ___ the list of approved suppliers that Finance sent us last week?",
+      "o": [
+        "are",
+        "is",
+        "were",
+        "have"
+      ],
+      "a": 1,
+      "e": "In a question the subject comes after the verb. Here the subject is “the list” (singular), not “suppliers”, so use “is”: Where is the list…?"
+    },
+    {
+      "c": "modifier",
+      "p": "limiting-modifier",
+      "d": 4,
+      "q": "Which sentence means that the trip cost a little less than $2,000?",
+      "o": [
+        "We almost spent $2,000 on the trip.",
+        "We spent almost $2,000 on the trip.",
+        "We spent $2,000 on almost the whole trip."
+      ],
+      "a": 1,
+      "e": "“Almost” limits the word right after it. “Spent almost $2,000” means the amount was nearly $2,000. “Almost spent” means you nearly spent money but didn't, and “almost the whole trip” describes the trip, not the cost."
+    },
+    {
+      "c": "punct",
+      "p": "comma-appositive",
+      "d": 4,
+      "q": "Which sentence is punctuated correctly?",
+      "o": [
+        "Ana Reyes, our new finance director approved the budget yesterday.",
+        "My dentist Dr. Lim, moved his clinic to Quezon City last year.",
+        "Our new office, a converted warehouse in Pasig, opens next month.",
+        "The guest speaker, a nurse from Davao spoke about her work in rural clinics."
+      ],
+      "a": 2,
+      "e": "An appositive (a phrase that renames the noun before it, like “a converted warehouse in Pasig”) needs a comma on both sides. The other sentences open the appositive with a comma but forget to close it, or close it without opening it."
+    },
+    {
+      "c": "structure",
+      "p": "relative-clause",
+      "d": 4,
+      "q": "What type of sentence is this?\nThe hotel that we booked for the conference is right on the beach, and every room has a view of the sea.",
+      "o": [
+        "Simple",
+        "Compound",
+        "Complex",
+        "Compound-complex"
+      ],
+      "a": 3,
+      "e": "There are two independent clauses (the hotel is right on the beach / every room has a view) joined by “and”, plus a dependent relative clause (that we booked). Two independent clauses + one dependent clause make a compound-complex sentence."
+    },
+    {
+      "c": "correct",
+      "p": "conditional-will-in-if",
+      "d": 4,
+      "q": "Which sentence is correct?",
+      "o": [
+        "If the client approves the design, we will start printing on Monday.",
+        "If the client will approve the design, we will start printing on Monday.",
+        "If the client would approve the design, we will start printing on Monday.",
+        "If the client approved the design, we will start printing on Monday."
+      ],
+      "a": 0,
+      "e": "In a first conditional, use the present simple in the if-clause and “will” in the result: If the client approves…, we will start. Don't use “will” or “would” after “if” here."
+    }
+  ]
+}
