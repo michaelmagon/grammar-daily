@@ -1,0 +1,276 @@
+{
+  "date": "2026-12-16",
+  "questions": [
+    {
+      "c": "tense",
+      "p": "present-simple",
+      "d": 1,
+      "q": "Lina usually ___ green tea with her breakfast.",
+      "o": [
+        "drink",
+        "drinks",
+        "drinking",
+        "is drink"
+      ],
+      "a": 1,
+      "e": "Use the present simple for habits, often with words like “usually” or “always”. With he/she/it, add -s: she drinks."
+    },
+    {
+      "c": "pos",
+      "p": "conjunction-coord",
+      "d": 1,
+      "q": "I was tired, *but* I finished the report anyway.",
+      "o": [
+        "Preposition",
+        "Adverb",
+        "Conjunction",
+        "Pronoun"
+      ],
+      "a": 2,
+      "e": "“But” is a coordinating conjunction: it joins two equal parts, here two complete clauses. Others are and, or, so, yet, for and nor."
+    },
+    {
+      "c": "article",
+      "p": "zero-fixed-expressions",
+      "d": 1,
+      "q": "Most of my coworkers go to work ___ bus.",
+      "o": [
+        "by the",
+        "by",
+        "by a",
+        "on"
+      ],
+      "a": 1,
+      "e": "With “by” + a type of transport, use no article: by bus, by car, by train. (Compare: on the bus, in a taxi.)"
+    },
+    {
+      "c": "adj",
+      "p": "compound-adjective",
+      "d": 1,
+      "q": "Our hotel is only a ___ walk from the beach.",
+      "o": [
+        "five-minutes",
+        "five minutes",
+        "five-minute"
+      ],
+      "a": 2,
+      "e": "A number + noun used as an adjective before a noun is hyphenated and stays singular: a five-minute walk, a ten-dollar bill."
+    },
+    {
+      "c": "pronoun",
+      "p": "we-us-noun",
+      "d": 1,
+      "q": "___ parents want the school to start classes a little later.",
+      "o": [
+        "Us",
+        "We"
+      ],
+      "a": 1,
+      "e": "Before a noun, choose the pronoun you would use alone. The phrase is the subject, and you would say “We want…”, so it is “We parents”."
+    },
+    {
+      "c": "tense",
+      "p": "schedule-present",
+      "d": 2,
+      "q": "Hurry up! The last train to the city ___ at 11:15 tonight.",
+      "o": [
+        "leave",
+        "left",
+        "leaves",
+        "is leave"
+      ],
+      "a": 2,
+      "e": "Use the present simple for timetables and fixed schedules, even when they are in the future: the train leaves at 11:15."
+    },
+    {
+      "c": "sva",
+      "p": "uncountable",
+      "d": 2,
+      "q": "The information in these brochures ___ out of date.",
+      "o": [
+        "is",
+        "are"
+      ],
+      "a": 0,
+      "e": "“Information” is uncountable, so it takes a singular verb. The plural “brochures” is inside a phrase and doesn't change the subject."
+    },
+    {
+      "c": "prep",
+      "p": "preposition-plus-ing",
+      "d": 2,
+      "q": "I'm looking forward to ___ you at the conference in March.",
+      "o": [
+        "see",
+        "seeing",
+        "be seeing",
+        "saw"
+      ],
+      "a": 1,
+      "e": "In “look forward to”, “to” is a preposition, not part of an infinitive. After a preposition, use the -ing form: looking forward to seeing you."
+    },
+    {
+      "c": "phrasal",
+      "p": "give",
+      "d": 2,
+      "q": "We decided to ___ our old printer to a local school. (= donate it for free)",
+      "o": [
+        "give up",
+        "give in",
+        "give away",
+        "give back"
+      ],
+      "a": 2,
+      "e": "“Give away” means to give something to someone for free. “Give up” means stop trying, “give in” means stop resisting, and “give back” means return something to its owner."
+    },
+    {
+      "c": "adverb",
+      "p": "focus-adverb-position",
+      "d": 2,
+      "q": "Our new manager ___ Japanese and Korean.",
+      "o": [
+        "speaks also",
+        "also speaks"
+      ],
+      "a": 1,
+      "e": "“Also” goes before the main verb (also speaks), but after “be” (she is also fluent). Don't put it between a verb and its object."
+    },
+    {
+      "c": "noun",
+      "p": "latin-greek-plural",
+      "d": 3,
+      "q": "The committee will judge each proposal against three ___.",
+      "o": [
+        "criterion",
+        "criterias",
+        "criteria",
+        "criterions"
+      ],
+      "a": 2,
+      "e": "“Criterion” comes from Greek; its plural is “criteria”. Don't add -s to “criteria”. Similar words: phenomenon → phenomena."
+    },
+    {
+      "c": "structure",
+      "p": "independent-vs-dependent",
+      "d": 3,
+      "q": "Which part of this sentence can stand alone as a sentence?\nAlthough the client approved the budget, the project started two months late.",
+      "o": [
+        "Although the client approved the budget",
+        "the project started two months late",
+        "Although the client",
+        "approved the budget"
+      ],
+      "a": 1,
+      "e": "An independent clause has a subject and a verb and can stand alone. “Although” makes its clause dependent, so “Although the client approved the budget” cannot stand alone."
+    },
+    {
+      "c": "conj",
+      "p": "even-though-vs-even-if",
+      "d": 3,
+      "q": "___ it rains tomorrow, the company picnic will go ahead as planned.",
+      "o": [
+        "Even though",
+        "Even if",
+        "Although",
+        "Despite"
+      ],
+      "a": 1,
+      "e": "Use “even if” for something that may or may not happen. “Even though” and “although” are for facts, and “despite” needs a noun or -ing form, not a clause."
+    },
+    {
+      "c": "voice",
+      "p": "identify-passive",
+      "d": 3,
+      "q": "Which sentence is in the passive voice?",
+      "o": [
+        "Our new accountant has been working here since May.",
+        "The invoices were sent to the client on Friday.",
+        "The client was angry about the late invoices.",
+        "The team had finished the report before noon."
+      ],
+      "a": 1,
+      "e": "The passive is be + past participle, and the subject receives the action: the invoices were sent. “Has been working” is active, and “was angry” is be + an adjective."
+    },
+    {
+      "c": "sva",
+      "p": "unit-as-one",
+      "d": 3,
+      "q": "Macaroni and cheese ___ my son's favorite dish.",
+      "o": [
+        "are",
+        "is"
+      ],
+      "a": 1,
+      "e": "Two nouns joined by “and” usually take a plural verb, but when they name one thing (one dish), the subject is singular: macaroni and cheese is."
+    },
+    {
+      "c": "structure",
+      "p": "noun-clause",
+      "d": 4,
+      "q": "What type of sentence is this?\nOur manager told us that the office would close early, and most of the staff went home at three.",
+      "o": [
+        "Simple",
+        "Compound",
+        "Complex",
+        "Compound-complex"
+      ],
+      "a": 3,
+      "e": "There are two independent clauses joined by “, and”, plus a dependent noun clause (“that the office would close early”) used as the object of “told”. Two independent clauses + a dependent clause = compound-complex."
+    },
+    {
+      "c": "modifier",
+      "p": "misplaced-clause",
+      "d": 4,
+      "q": "Which sentence has a misplaced modifier?",
+      "o": [
+        "At the mall, we found a sofa that turns into a bed.",
+        "The mall near our house sells a sofa that turns into a bed.",
+        "We found a sofa at the mall near our house that turns into a bed.",
+        "The sofa that we found at the mall turns into a bed."
+      ],
+      "a": 2,
+      "e": "A “that” clause should sit right after the noun it describes. In the third sentence, “that turns into a bed” follows “our house”, so it seems the house turns into a bed."
+    },
+    {
+      "c": "parallel",
+      "p": "list-after-colon",
+      "d": 4,
+      "q": "Which sentence uses parallel structure?",
+      "o": [
+        "Our trip to Davao has three goals: meeting the new suppliers, visiting the factory, and to sign the contract.",
+        "Our trip to Davao has three goals: to meet the new suppliers, visiting the factory, and signing the contract.",
+        "Our trip to Davao has three goals: meeting the new suppliers, a visit to the factory, and signing the contract.",
+        "Our trip to Davao has three goals: meeting the new suppliers, visiting the factory, and signing the contract."
+      ],
+      "a": 3,
+      "e": "Items in a list after a colon should have the same form. Here all three are -ing phrases: meeting, visiting, signing. Don't mix in “to sign” or a noun phrase like “a visit”."
+    },
+    {
+      "c": "punct",
+      "p": "comma-before-conjunction",
+      "d": 4,
+      "q": "Which sentence is punctuated correctly?",
+      "o": [
+        "The client signed the contract, and sent the deposit the same day.",
+        "The client signed the contract, and her assistant sent the deposit the same day.",
+        "The client signed the contract; and her assistant sent the deposit the same day.",
+        "The client signed the contract, her assistant sent the deposit the same day."
+      ],
+      "a": 1,
+      "e": "Put a comma before “and” when it joins two independent clauses, each with its own subject. Don't use a comma when “and” joins two verbs with the same subject (signed and sent), don't use a semicolon together with “and”, and a comma alone can't join two clauses."
+    },
+    {
+      "c": "correct",
+      "p": "breath-breathe",
+      "d": 4,
+      "q": "Which sentence is correct?",
+      "o": [
+        "I was so nervous before the interview that I could barely breath.",
+        "Hold your breathe for a few seconds and then relax.",
+        "Our yoga teacher reminds us to breathe slowly through the nose.",
+        "After running for the bus, she was completely out of breathe."
+      ],
+      "a": 2,
+      "e": "“Breath” (no e) is the noun: hold your breath, out of breath. “Breathe” (with e) is the verb: to breathe, could barely breathe."
+    }
+  ]
+}
