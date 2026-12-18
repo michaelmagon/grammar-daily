@@ -1,0 +1,273 @@
+{
+  "date": "2026-12-19",
+  "questions": [
+    {
+      "c": "sva",
+      "p": "indefinite-pronoun",
+      "d": 1,
+      "q": "Everybody on the sales team ___ the new schedule.",
+      "o": [
+        "like",
+        "likes"
+      ],
+      "a": 1,
+      "e": "Indefinite pronouns like “everybody”, “everyone” and “nobody” are singular, so they take a singular verb: everybody likes."
+    },
+    {
+      "c": "pos",
+      "p": "preposition",
+      "d": 1,
+      "q": "My phone rang *during* the meeting.",
+      "o": [
+        "Conjunction",
+        "Preposition",
+        "Adverb",
+        "Verb"
+      ],
+      "a": 1,
+      "e": "“During” comes before a noun (“the meeting”) and shows time, so it’s a preposition."
+    },
+    {
+      "c": "noun",
+      "p": "plural-only-noun",
+      "d": 1,
+      "q": "Could you pass me the ___? I need to open this box.",
+      "o": [
+        "scissor",
+        "scissors"
+      ],
+      "a": 1,
+      "e": "Some nouns are always plural because they have two parts: scissors, pants, glasses. Say “the scissors” (and “the scissors are…”)."
+    },
+    {
+      "c": "adj",
+      "p": "double-comparative",
+      "d": 1,
+      "q": "The second exam was ___ than the first one.",
+      "o": [
+        "more easier",
+        "easier",
+        "more easy",
+        "most easy"
+      ],
+      "a": 1,
+      "e": "Short adjectives like “easy” take -er (easier). Don't add “more” as well: “more easier” is a double comparative."
+    },
+    {
+      "c": "article",
+      "p": "zero-general",
+      "d": 1,
+      "q": "My daughter wants to study ___ medicine at university.",
+      "o": [
+        "a",
+        "the",
+        "— (no article)"
+      ],
+      "a": 2,
+      "e": "Subjects of study (medicine, law, history) used in a general sense take no article: study medicine."
+    },
+    {
+      "c": "tense",
+      "p": "used-to",
+      "d": 2,
+      "q": "When I was a child, I ___ in a small village near the sea.",
+      "o": [
+        "use to live",
+        "used to live",
+        "used to living",
+        "was used to live"
+      ],
+      "a": 1,
+      "e": "Use “used to” + base verb for past habits or states that are no longer true: I used to live. “Be used to + -ing” means “be accustomed to”."
+    },
+    {
+      "c": "structure",
+      "p": "semicolon-join",
+      "d": 2,
+      "q": "What type of sentence is this?\nThe printer is broken again; we'll have to send the files by email.",
+      "o": [
+        "Simple",
+        "Compound",
+        "Complex",
+        "Compound-complex"
+      ],
+      "a": 1,
+      "e": "Each side of the semicolon is an independent clause with its own subject and verb. Two independent clauses joined by a semicolon make a compound sentence."
+    },
+    {
+      "c": "adverb",
+      "p": "good-vs-well",
+      "d": 2,
+      "q": "Our team worked really ___ together on the product launch.",
+      "o": [
+        "good",
+        "well"
+      ],
+      "a": 1,
+      "e": "“Well” is the adverb that describes how someone does an action (worked well). “Good” is an adjective and describes nouns."
+    },
+    {
+      "c": "prep",
+      "p": "verb-preposition",
+      "d": 2,
+      "q": "Many people in our office depend ___ the morning shuttle bus.",
+      "o": [
+        "of",
+        "from",
+        "on",
+        "to"
+      ],
+      "a": 2,
+      "e": "The verb “depend” always takes “on”: depend on someone or something."
+    },
+    {
+      "c": "punct",
+      "p": "comma-direct-address",
+      "d": 2,
+      "q": "Which sentence is punctuated correctly?",
+      "o": [
+        "Thank you Carlos for helping us move last weekend.",
+        "Are you coming to the meeting, Ms. Diaz?",
+        "Diana could you send me the report today?"
+      ],
+      "a": 1,
+      "e": "When you speak directly to someone, set their name off with commas: “Are you coming, Ms. Diaz?”, “Diana, could you…?”, “Thank you, Carlos, for…”."
+    },
+    {
+      "c": "structure",
+      "p": "simple-sentence",
+      "d": 3,
+      "q": "Which sentence is a simple sentence?",
+      "o": [
+        "Rosa was exhausted, so she went straight to bed.",
+        "Rosa went straight to bed because she was exhausted.",
+        "After a long flight and a delayed connection, Rosa and her husband checked into the hotel and went straight to bed.",
+        "When the plane landed, Rosa called her husband, and he picked her up."
+      ],
+      "a": 2,
+      "e": "A simple sentence has one independent clause. It can be long and have two subjects (Rosa and her husband) and two verbs (checked, went). “After a long flight” is a phrase, not a clause."
+    },
+    {
+      "c": "pronoun",
+      "p": "who-whom",
+      "d": 3,
+      "q": "To ___ should I address my cover letter?",
+      "o": [
+        "who",
+        "whom",
+        "whose",
+        "whoever"
+      ],
+      "a": 1,
+      "e": "Right after a preposition (to, for, with), use the object form “whom”: to whom, for whom."
+    },
+    {
+      "c": "phrasal",
+      "p": "inseparable",
+      "d": 3,
+      "q": "My neighbor's kids are lovely, and I often ___ when she works late.",
+      "o": [
+        "look them after",
+        "look after them",
+        "look after",
+        "look them"
+      ],
+      "a": 1,
+      "e": "“Look after” (= take care of) is inseparable: the object always comes after the particle, even a pronoun. Say “look after them”, not “look them after”."
+    },
+    {
+      "c": "voice",
+      "p": "modal-passive",
+      "d": 3,
+      "q": "All expense reports ___ by the last day of the month.",
+      "o": [
+        "must submit",
+        "must be submitted",
+        "must submitted",
+        "must be submit"
+      ],
+      "a": 1,
+      "e": "The reports don't submit anything; someone submits them. A passive with a modal is modal + be + past participle: must be submitted."
+    },
+    {
+      "c": "parallel",
+      "p": "than-as-parallel",
+      "d": 3,
+      "q": "Taking the train is often cheaper than ___ a car for the week.",
+      "o": [
+        "rent",
+        "renting",
+        "to rent",
+        "rented"
+      ],
+      "a": 1,
+      "e": "Things being compared with “than” should have the same form. “Taking” is an -ing form, so the other side is “renting”."
+    },
+    {
+      "c": "sva",
+      "p": "nearer-subject",
+      "d": 4,
+      "q": "Neither my coworkers nor my manager ___ aware of the schedule change.",
+      "o": [
+        "were",
+        "was",
+        "are"
+      ],
+      "a": 1,
+      "e": "With “neither … nor”, the verb agrees with the subject closer to it. “My manager” is singular, so use “was”."
+    },
+    {
+      "c": "tense",
+      "p": "subjunctive",
+      "d": 4,
+      "q": "The doctor recommended that my father ___ less salt.",
+      "o": [
+        "eats",
+        "eat",
+        "will eat"
+      ],
+      "a": 1,
+      "e": "After verbs like recommend, suggest and insist + “that”, use the base form of the verb for every subject: that my father eat. This is the subjunctive."
+    },
+    {
+      "c": "modifier",
+      "p": "misplaced-phrase",
+      "d": 4,
+      "q": "Which sentence is correct?",
+      "o": [
+        "Ana bought a dress from a small shop with long sleeves.",
+        "Ana bought a dress with long sleeves from a small shop.",
+        "With long sleeves, Ana bought a dress from a small shop."
+      ],
+      "a": 1,
+      "e": "Put a modifier next to the word it describes. The dress has long sleeves, so “with long sleeves” should follow “dress”, not “shop” or “Ana”."
+    },
+    {
+      "c": "conj",
+      "p": "however-not-conjunction",
+      "d": 4,
+      "q": "Which sentence is correct?",
+      "o": [
+        "The flight was delayed, however, we still arrived in time for the meeting.",
+        "The train was crowded, however we found two seats together.",
+        "The hotel was full however the manager found us a room.",
+        "The taxi came late; however, we still reached the airport on time."
+      ],
+      "a": 3,
+      "e": "“However” is a transition word, not a conjunction, so it can't join two clauses with just a comma. Use a semicolon (or a period) before it and a comma after it."
+    },
+    {
+      "c": "correct",
+      "p": "bring-take",
+      "d": 4,
+      "q": "Which sentence is correct?",
+      "o": [
+        "Could you bring these packages to the post office on your way home?",
+        "Please take your laptop when you come to my office tomorrow.",
+        "Could you take these packages to the post office on your way home?"
+      ],
+      "a": 2,
+      "e": "Use “take” for movement away from the speaker and “bring” for movement toward the speaker. The post office is somewhere else, so “take”; coming to my office would need “bring”."
+    }
+  ]
+}
