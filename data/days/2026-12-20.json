@@ -1,0 +1,273 @@
+{
+  "date": "2026-12-20",
+  "questions": [
+    {
+      "c": "sva",
+      "p": "amount",
+      "d": 1,
+      "q": "Three weeks ___ not enough time to plan a wedding.",
+      "o": [
+        "are",
+        "is"
+      ],
+      "a": 1,
+      "e": "A period of time is treated as one single amount, so it takes a singular verb: three weeks is."
+    },
+    {
+      "c": "pos",
+      "p": "same-word-adj-adv",
+      "d": 1,
+      "q": "The bus came *late* again this morning.",
+      "o": [
+        "Adjective",
+        "Noun",
+        "Adverb",
+        "Verb"
+      ],
+      "a": 2,
+      "e": "“Late” can be an adjective or an adverb. Here it describes how the bus came (the verb), so it’s an adverb. Don’t add -ly: “lately” means “recently”."
+    },
+    {
+      "c": "adj",
+      "p": "demonstrative-agreement",
+      "d": 1,
+      "q": "I really like ___ new shoes you bought last week.",
+      "o": [
+        "those",
+        "that",
+        "this"
+      ],
+      "a": 0,
+      "e": "“Shoes” is plural, so use the plural demonstrative “those” (or “these”). “This” and “that” go with singular nouns."
+    },
+    {
+      "c": "prep",
+      "p": "transport",
+      "d": 1,
+      "q": "Hurry! We need to get ___ the bus before the doors close.",
+      "o": [
+        "in",
+        "on",
+        "at"
+      ],
+      "a": 1,
+      "e": "Use “get on” and “get off” for buses, trains, planes and ships. Use “get in” and “get out of” for cars and taxis."
+    },
+    {
+      "c": "noun",
+      "p": "noun-form",
+      "d": 1,
+      "q": "The hotel staff showed real ___ when our flight was cancelled.",
+      "o": [
+        "kind",
+        "kindly",
+        "kindness",
+        "kinder"
+      ],
+      "a": 2,
+      "e": "After the adjective “real” you need a noun. The noun form of “kind” is “kindness”."
+    },
+    {
+      "c": "pronoun",
+      "p": "reflexive",
+      "d": 2,
+      "q": "The twins made breakfast by ___ this morning.",
+      "o": [
+        "theirselves",
+        "themselves",
+        "themself",
+        "them"
+      ],
+      "a": 1,
+      "e": "“By + reflexive pronoun” means “alone, without help”. The plural reflexive for “they” is “themselves”; “theirselves” is not standard English."
+    },
+    {
+      "c": "article",
+      "p": "zero-proper-names",
+      "d": 2,
+      "q": "Last summer we went hiking on ___ Mount Apo with some friends.",
+      "o": [
+        "the",
+        "— (no article)",
+        "a"
+      ],
+      "a": 1,
+      "e": "Names of single mountains take no article: Mount Apo, Mount Fuji. (Mountain ranges do take “the”: the Andes.)"
+    },
+    {
+      "c": "phrasal",
+      "p": "put",
+      "d": 2,
+      "q": "The client is sick, so she asked us to ___ the meeting until next week.",
+      "o": [
+        "put out",
+        "put away",
+        "put off",
+        "put up"
+      ],
+      "a": 2,
+      "e": "“Put off” means “postpone”: put off the meeting until next week. “Put out” means extinguish, “put away” means store, and “put up” means build or hang."
+    },
+    {
+      "c": "adverb",
+      "p": "linking-verb-adjective",
+      "d": 2,
+      "q": "This soup smells ___. What did you put in it?",
+      "o": [
+        "wonderfully",
+        "wonderful"
+      ],
+      "a": 1,
+      "e": "“Smell” here is a linking verb: it describes the soup, not an action. After linking verbs like smell, taste, look, feel and seem, use an adjective."
+    },
+    {
+      "c": "structure",
+      "p": "subject-complement",
+      "d": 2,
+      "q": "What is the subject complement in this sentence?\nAfter the long meeting, my manager seemed very tired.",
+      "o": [
+        "my manager",
+        "seemed",
+        "the long meeting",
+        "very tired"
+      ],
+      "a": 3,
+      "e": "A subject complement comes after a linking verb (be, seem, become, feel) and describes the subject. “Very tired” describes “my manager” after the linking verb “seemed”."
+    },
+    {
+      "c": "sva",
+      "p": "of-phrase",
+      "d": 3,
+      "q": "The list of items that guests leave behind in the hotel rooms ___ getting longer every month.",
+      "o": [
+        "are",
+        "is"
+      ],
+      "a": 1,
+      "e": "The subject is “the list”, not “items” or “rooms”. Phrases and clauses between the subject and the verb don’t change it, so use the singular “is”."
+    },
+    {
+      "c": "conj",
+      "p": "so-that-purpose",
+      "d": 3,
+      "q": "I left the office early ___ I could pick up my daughter from school.",
+      "o": [
+        "in order to",
+        "so that",
+        "because of",
+        "so as to"
+      ],
+      "a": 1,
+      "e": "Use “so that” + a clause (subject + verb, often with can/could) to show purpose. “In order to” and “so as to” need a base verb, and “because of” needs a noun."
+    },
+    {
+      "c": "parallel",
+      "p": "list-infinitives",
+      "d": 3,
+      "q": "Before the trip, I need to renew my passport, to book a hotel, and ___ some local currency.",
+      "o": [
+        "exchanging",
+        "for exchanging",
+        "to exchange"
+      ],
+      "a": 2,
+      "e": "The list already uses “to + verb” (to renew, to book), so the last item must match: to exchange."
+    },
+    {
+      "c": "voice",
+      "p": "intransitive-no-passive",
+      "d": 3,
+      "q": "Which sentence is correct?",
+      "o": [
+        "The accident was happened near the toll gate.",
+        "Our flight was arrived thirty minutes early.",
+        "My grandfather was died in 2015.",
+        "Something strange happened at the office party."
+      ],
+      "a": 3,
+      "e": "Verbs like happen, arrive and die have no object, so they can’t be made passive. Say “it happened”, “the flight arrived”, “he died”."
+    },
+    {
+      "c": "modifier",
+      "p": "split-infinitive-clarity",
+      "d": 3,
+      "q": "Which sentence is correct?",
+      "o": [
+        "Our manager asked us to carefully and without rushing check every invoice.",
+        "Our manager asked us to check every invoice carefully and without rushing.",
+        "Our manager asked us to check carefully and without rushing every invoice."
+      ],
+      "a": 1,
+      "e": "A long modifier placed inside “to ___ check” splits the infinitive and makes the sentence hard to follow. Put it after the verb and its object: to check every invoice carefully and without rushing."
+    },
+    {
+      "c": "tense",
+      "p": "third-conditional",
+      "d": 4,
+      "q": "If our team ___ the warning signs earlier, we would have avoided the delay.",
+      "o": [
+        "noticed",
+        "had noticed",
+        "would have noticed",
+        "has noticed"
+      ],
+      "a": 1,
+      "e": "For an imagined past situation, use the third conditional: if + had + past participle, would have + past participle. Don’t use “would have” in the if-clause."
+    },
+    {
+      "c": "structure",
+      "p": "run-on",
+      "d": 4,
+      "q": "Which sentence is a run-on sentence?",
+      "o": [
+        "The client called twice this morning; however, I was in meetings all day.",
+        "Because I was in meetings all day, the client left two messages.",
+        "The client called twice this morning I was in meetings, so she left a message.",
+        "The client called twice this morning, but I was in meetings, so she left a message."
+      ],
+      "a": 2,
+      "e": "A run-on joins two independent clauses with no punctuation or conjunction. “The client called twice this morning” and “I was in meetings” are fused with nothing between them."
+    },
+    {
+      "c": "tense",
+      "p": "wish",
+      "d": 4,
+      "q": "My sister works two jobs. She wishes she ___ more time to spend with her kids.",
+      "o": [
+        "has",
+        "had had",
+        "had",
+        "will have"
+      ],
+      "a": 2,
+      "e": "To wish for something different in the present, use wish + past simple: she wishes she had more time. “Had had” is for regrets about the past."
+    },
+    {
+      "c": "correct",
+      "p": "causative",
+      "d": 4,
+      "q": "Which sentence is correct?",
+      "o": [
+        "The manager made everyone to stay late on Friday.",
+        "My parents let me to borrow their car for the trip.",
+        "She got her brother help her move the sofa.",
+        "We had the landlord fix the leaking pipe last week."
+      ],
+      "a": 3,
+      "e": "“Make”, “let” and “have” + person + base verb (no “to”): had the landlord fix. “Get” is different: it needs “to” (got her brother to help)."
+    },
+    {
+      "c": "punct",
+      "p": "comma-introductory",
+      "d": 4,
+      "q": "Which sentence is punctuated correctly?",
+      "o": [
+        "Although the hotel was fully booked for the holidays; the manager found us a room.",
+        "Although the hotel was fully booked for the holidays, the manager found us a room.",
+        "Although the hotel was fully booked for the holidays: the manager found us a room."
+      ],
+      "a": 1,
+      "e": "Put a comma after an introductory dependent clause. A semicolon or colon can’t go there, because the “although” clause can’t stand alone as a sentence."
+    }
+  ]
+}
