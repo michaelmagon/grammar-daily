@@ -1,0 +1,270 @@
+{
+  "date": "2026-12-21",
+  "questions": [
+    {
+      "c": "article",
+      "p": "a-an-sound",
+      "d": 1,
+      "q": "Ramon wants to buy ___ used car for his new job.",
+      "o": [
+        "an",
+        "a"
+      ],
+      "a": 1,
+      "e": "Choose a/an by the first sound, not the first letter. “Used” starts with a “y” sound (/juː/), so it takes “a”: a used car, a university."
+    },
+    {
+      "c": "pos",
+      "p": "pronoun",
+      "d": 1,
+      "q": "*Someone* left a jacket in the meeting room.",
+      "o": [
+        "Noun",
+        "Pronoun",
+        "Adjective",
+        "Adverb"
+      ],
+      "a": 1,
+      "e": "“Someone” stands in for a person we don’t name, so it’s a pronoun (an indefinite pronoun, like anyone, everybody, nothing)."
+    },
+    {
+      "c": "adj",
+      "p": "er-est-short",
+      "d": 1,
+      "q": "July is usually ___ than June in Manila.",
+      "o": [
+        "hoter",
+        "more hot",
+        "hotter"
+      ],
+      "a": 2,
+      "e": "Short adjectives take -er in comparisons. When a one-syllable adjective ends in one vowel + one consonant, double the consonant: hot → hotter, big → bigger."
+    },
+    {
+      "c": "prep",
+      "p": "adjective-preposition",
+      "d": 1,
+      "q": "My mother is afraid ___ flying, so she always takes the ferry.",
+      "o": [
+        "from",
+        "of",
+        "about"
+      ],
+      "a": 1,
+      "e": "The adjective “afraid” is always followed by “of”: afraid of flying, afraid of dogs."
+    },
+    {
+      "c": "pronoun",
+      "p": "relative-who-which-that",
+      "d": 1,
+      "q": "The nurse ___ took my blood pressure was very gentle.",
+      "o": [
+        "which",
+        "who",
+        "whom"
+      ],
+      "a": 1,
+      "e": "Use “who” for people when it is the subject of the clause (the nurse took my blood pressure). “Which” is for things, and “whom” is an object form."
+    },
+    {
+      "c": "sva",
+      "p": "gerund-subject",
+      "d": 2,
+      "q": "Taking short breaks during the day ___ me stay focused.",
+      "o": [
+        "help",
+        "helps"
+      ],
+      "a": 1,
+      "e": "An -ing phrase used as the subject (“Taking short breaks…”) counts as one activity, so it takes a singular verb: helps. Don’t let the plural “breaks” fool you."
+    },
+    {
+      "c": "phrasal",
+      "p": "separable-pronoun",
+      "d": 2,
+      "q": "These boxes are heavy. Can you help me ___?",
+      "o": [
+        "pick up them",
+        "pick them up",
+        "pick up"
+      ],
+      "a": 1,
+      "e": "With a separable phrasal verb, a pronoun object must go between the verb and the particle: pick them up, turn it off. “Pick up them” is wrong, and “pick up” here needs an object."
+    },
+    {
+      "c": "noun",
+      "p": "possessive-compound",
+      "d": 2,
+      "q": "We had dinner at ___ new apartment on Saturday.",
+      "o": [
+        "Ana's and Ben's",
+        "Ana and Ben's",
+        "Ana and Ben"
+      ],
+      "a": 1,
+      "e": "When two people own one thing together, add ’s only to the last name: Ana and Ben’s apartment. “Ana’s and Ben’s” means two separate apartments."
+    },
+    {
+      "c": "adverb",
+      "p": "manner-position",
+      "d": 2,
+      "q": "Which sentence is correct?",
+      "o": [
+        "The tour guide explained clearly the rules.",
+        "The tour guide explained the rules clearly.",
+        "The tour guide explained the clearly rules."
+      ],
+      "a": 1,
+      "e": "Don’t put a manner adverb between a verb and its object. Put it after the object: explained the rules clearly (or before the verb: clearly explained the rules)."
+    },
+    {
+      "c": "conj",
+      "p": "subordinating-meaning",
+      "d": 2,
+      "q": "___ the restaurant was almost empty, the food took forty minutes to arrive.",
+      "o": [
+        "Because",
+        "Although",
+        "If",
+        "Unless"
+      ],
+      "a": 1,
+      "e": "The two ideas contrast: an empty restaurant should mean fast service, but the food was slow. “Although” introduces a contrast; “because”, “if” and “unless” don’t make sense here."
+    },
+    {
+      "c": "tense",
+      "p": "past-perfect",
+      "d": 3,
+      "q": "By the time I reached the gate, the plane ___ off, so I had to book a new flight.",
+      "o": [
+        "has taken",
+        "had taken",
+        "takes"
+      ],
+      "a": 1,
+      "e": "The plane left before I reached the gate, two past actions. Use the past perfect (had + past participle) for the earlier one: had taken off."
+    },
+    {
+      "c": "tense",
+      "p": "future-perfect",
+      "d": 3,
+      "q": "By the time you land in Tokyo tomorrow, I ___ the hotel booking.",
+      "o": [
+        "have confirmed",
+        "had confirmed",
+        "will have confirmed"
+      ],
+      "a": 2,
+      "e": "For an action that will be finished before a point in the future, use the future perfect: will have + past participle. “By the time” + a future moment is a common signal."
+    },
+    {
+      "c": "structure",
+      "p": "transitive-intransitive",
+      "d": 3,
+      "q": "Which sentence is correct?",
+      "o": [
+        "The supermarket rose its prices after the typhoon.",
+        "Prices rose sharply after the typhoon.",
+        "The supermarket raised after the typhoon."
+      ],
+      "a": 1,
+      "e": "“Rise” is intransitive (no object): prices rose. “Raise” is transitive and needs an object: the supermarket raised its prices."
+    },
+    {
+      "c": "voice",
+      "p": "passive-infinitive",
+      "d": 3,
+      "q": "These contracts need ___ by the manager before Friday.",
+      "o": [
+        "to sign",
+        "to be signed",
+        "be signed"
+      ],
+      "a": 1,
+      "e": "The contracts don’t sign anything; someone signs them. After “need”, use the passive infinitive: to be + past participle (need to be signed)."
+    },
+    {
+      "c": "parallel",
+      "p": "list-verbs-tense",
+      "d": 3,
+      "q": "Last night I finished the slides, emailed them to the client, and ___ the budget one more time.",
+      "o": [
+        "check",
+        "checking",
+        "checked",
+        "have checked"
+      ],
+      "a": 2,
+      "e": "Verbs in a series should be in the same tense. The list uses the past simple (finished, emailed), so the last verb must be “checked”."
+    },
+    {
+      "c": "sva",
+      "p": "each-every-compound",
+      "d": 4,
+      "q": "Each laptop and phone issued to new staff ___ a security sticker on the back.",
+      "o": [
+        "have",
+        "has",
+        "are having"
+      ],
+      "a": 1,
+      "e": "When “each” or “every” comes before nouns joined by “and”, the verb is singular, because you think of the items one at a time: each laptop and phone has."
+    },
+    {
+      "c": "modifier",
+      "p": "squinting-modifier",
+      "d": 4,
+      "q": "Which sentence has a squinting modifier?",
+      "o": [
+        "Employees who often arrive late miss the safety briefing.",
+        "Often, employees who arrive late miss the safety briefing.",
+        "Employees who arrive late often miss the safety briefing.",
+        "Employees who arrive late miss the safety briefing more often."
+      ],
+      "a": 2,
+      "e": "In “arrive late often miss”, “often” sits between two verbs, so it could describe either one: do they often arrive late, or do they often miss the briefing? Move it so it clearly belongs to one verb."
+    },
+    {
+      "c": "structure",
+      "p": "complex-sentence",
+      "d": 4,
+      "q": "Which sentence is a complex sentence?",
+      "o": [
+        "The printer on the third floor jammed again, so I printed the contract downstairs.",
+        "The printer on the third floor jammed again; however, the one downstairs still works.",
+        "I printed the contract downstairs because the printer on the third floor jammed again.",
+        "Because the printer jammed again, I printed the contract downstairs, but the copies were blurry."
+      ],
+      "a": 2,
+      "e": "A complex sentence has one independent clause plus a dependent clause. “Because the printer… jammed again” is dependent. The first two are compound (so, ; however), and the last has two independent clauses, so it’s compound-complex."
+    },
+    {
+      "c": "punct",
+      "p": "comma-nonrestrictive",
+      "d": 4,
+      "q": "Which sentence is punctuated correctly?",
+      "o": [
+        "My sister who lives in Dubai, is visiting us next week.",
+        "The laptop, that I bought last month, already needs repairs.",
+        "My father, who retired last year, now volunteers at the library.",
+        "Our hotel, which we booked online was cheaper than we expected."
+      ],
+      "a": 2,
+      "e": "A “who/which” clause that adds extra information needs a comma on both sides, not just one. You have only one father, so the clause is extra. Clauses with “that” are essential and never take these commas."
+    },
+    {
+      "c": "correct",
+      "p": "complement-compliment",
+      "d": 4,
+      "q": "Which sentence is correct?",
+      "o": [
+        "The client complemented our team on the fast delivery.",
+        "That tie really compliments your gray suit.",
+        "My boss paid me a complement on my presentation.",
+        "The red wine complements the grilled fish perfectly."
+      ],
+      "a": 3,
+      "e": "“Complement” (with e) means to go well with or complete something: the wine complements the fish. “Compliment” (with i) means praise: the client complimented our team, paid me a compliment."
+    }
+  ]
+}
