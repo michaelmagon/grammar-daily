@@ -1,0 +1,273 @@
+{
+  "date": "2026-12-23",
+  "questions": [
+    {
+      "c": "article",
+      "p": "much-many",
+      "d": 1,
+      "q": "We don't have ___ time before the train leaves.",
+      "o": [
+        "many",
+        "much"
+      ],
+      "a": 1,
+      "e": "“Time” here is uncountable, so use “much” (much time, much money). Use “many” with plural countable nouns: many trains, many minutes."
+    },
+    {
+      "c": "prep",
+      "p": "time-in-on-at",
+      "d": 1,
+      "q": "Our team meeting starts ___ 9:30 every Monday.",
+      "o": [
+        "in",
+        "on",
+        "at"
+      ],
+      "a": 2,
+      "e": "Use “at” for a clock time (at 9:30, at noon), “on” for days and dates (on Monday), and “in” for months, years and parts of the day (in May, in the morning)."
+    },
+    {
+      "c": "pos",
+      "p": "adjective-basic",
+      "d": 1,
+      "q": "The hotel has a *quiet* garden behind the lobby.",
+      "o": [
+        "Noun",
+        "Verb",
+        "Adjective",
+        "Adverb"
+      ],
+      "a": 2,
+      "e": "“Quiet” describes the noun “garden” (what kind of garden?), so it is an adjective."
+    },
+    {
+      "c": "sva",
+      "p": "there-here",
+      "d": 1,
+      "q": "There ___ two new messages on your phone.",
+      "o": [
+        "is",
+        "are"
+      ],
+      "a": 1,
+      "e": "After “there”, the verb agrees with the noun that follows it. “Two new messages” is plural, so use “there are”."
+    },
+    {
+      "c": "pronoun",
+      "p": "relative-whose",
+      "d": 1,
+      "q": "I called the neighbor ___ dog keeps barking at night.",
+      "o": [
+        "who",
+        "whose",
+        "which"
+      ],
+      "a": 1,
+      "e": "Use “whose” to show possession: it is the neighbor’s dog. “Who” and “which” can’t show that something belongs to someone."
+    },
+    {
+      "c": "adverb",
+      "p": "real-vs-really",
+      "d": 2,
+      "q": "The new manager is ___ friendly to everyone on the team.",
+      "o": [
+        "real",
+        "really"
+      ],
+      "a": 1,
+      "e": "“Real” is an adjective (a real diamond). To make another adjective stronger, use the adverb “really”: really friendly, really tired."
+    },
+    {
+      "c": "noun",
+      "p": "proper-noun-capitals",
+      "d": 2,
+      "q": "Which sentence is correct?",
+      "o": [
+        "Our company opened a new office in Japan last Spring.",
+        "My parents are visiting Canada in the summer.",
+        "The conference will be held in singapore this year.",
+        "My Mother works at a hospital in Cebu."
+      ],
+      "a": 1,
+      "e": "Names of countries and cities are proper nouns and take a capital letter: Canada, Singapore. Seasons (spring, summer) and family words used with “my” (my mother) are common nouns and stay lowercase."
+    },
+    {
+      "c": "phrasal",
+      "p": "turn",
+      "d": 2,
+      "q": "The bank ___ our loan application because our income was too low.",
+      "o": [
+        "turned down",
+        "turned up",
+        "turned out",
+        "turned into"
+      ],
+      "a": 0,
+      "e": "“Turn down” means to refuse or reject: the bank turned down our application. “Turn up” means appear, “turn out” means end up, and “turn into” means become."
+    },
+    {
+      "c": "conj",
+      "p": "unless",
+      "d": 2,
+      "q": "___ you show your ID, the guard won't let you into the building.",
+      "o": [
+        "If",
+        "Unless",
+        "Because",
+        "Although"
+      ],
+      "a": 1,
+      "e": "“Unless” means “if not”: if you don’t show your ID, the guard won’t let you in. The other words don’t make sense with the negative result."
+    },
+    {
+      "c": "tense",
+      "p": "present-perfect-continuous",
+      "d": 2,
+      "q": "Mark looks exhausted. He ___ on that report since seven this morning.",
+      "o": [
+        "works",
+        "is working",
+        "has been working",
+        "worked"
+      ],
+      "a": 2,
+      "e": "For an activity that started in the past and is still going on, especially with “since” or “for”, use the present perfect continuous: has been working."
+    },
+    {
+      "c": "sva",
+      "p": "number-of",
+      "d": 3,
+      "q": "The number of passengers using the new airport ___ grown every month.",
+      "o": [
+        "have",
+        "has"
+      ],
+      "a": 1,
+      "e": "“The number of” refers to one number, so it takes a singular verb: the number … has grown. (“A number of passengers” means “many passengers” and takes a plural verb.)"
+    },
+    {
+      "c": "adj",
+      "p": "intensifier",
+      "d": 3,
+      "q": "The new laptop is ___ faster than my old one.",
+      "o": [
+        "very",
+        "much",
+        "more"
+      ],
+      "a": 1,
+      "e": "Use “much”, “far” or “a lot” to make a comparative stronger: much faster. “Very” can’t go before a comparative, and “more faster” doubles the comparison."
+    },
+    {
+      "c": "voice",
+      "p": "perfect-passive",
+      "d": 3,
+      "q": "The broken elevator ___ yet, so we're still taking the stairs.",
+      "o": [
+        "hasn't repaired",
+        "hasn't been repaired",
+        "hasn't been repairing"
+      ],
+      "a": 1,
+      "e": "The elevator doesn’t repair anything; someone repairs it. With “yet”, use the present perfect passive: has/have + been + past participle (hasn’t been repaired)."
+    },
+    {
+      "c": "structure",
+      "p": "compound-sentence",
+      "d": 3,
+      "q": "Which sentence is a compound sentence?",
+      "o": [
+        "My cousin moved to Davao last year and opened a small bakery near the port.",
+        "My cousin moved to Davao last year, and her bakery near the port is already busy.",
+        "When my cousin moved to Davao last year, she opened a small bakery near the port.",
+        "After moving to Davao last year, my cousin opened a small bakery near the port."
+      ],
+      "a": 1,
+      "e": "A compound sentence joins two independent clauses with a word like “and”: “My cousin moved…” and “her bakery… is already busy”. The first and last are simple (one subject doing two things, or a phrase), and the third is complex because of “When…”."
+    },
+    {
+      "c": "parallel",
+      "p": "rather-than",
+      "d": 3,
+      "q": "Which sentence uses parallel structure?",
+      "o": [
+        "We decided to cook at home rather than eating at a restaurant.",
+        "We decided to cook at home rather than eat at a restaurant.",
+        "We decided cooking at home rather than to eat at a restaurant.",
+        "We decided to cook at home rather than we eat at a restaurant."
+      ],
+      "a": 1,
+      "e": "The two choices on each side of “rather than” should have the same form. “To cook” is an infinitive, so the second choice is the base form “eat”: to cook… rather than eat."
+    },
+    {
+      "c": "tense",
+      "p": "mixed-conditional",
+      "d": 4,
+      "q": "If I ___ Spanish in school, I could help our new clients from Madrid now.",
+      "o": [
+        "learned",
+        "had learned",
+        "have learned",
+        "would learn"
+      ],
+      "a": 1,
+      "e": "This mixes an unreal past condition with a present result. The past condition uses the past perfect (if I had learned), and the present result uses could/would + verb (I could help now)."
+    },
+    {
+      "c": "modifier",
+      "p": "dangling-after-preposition",
+      "d": 4,
+      "q": "Which sentence has a dangling modifier?",
+      "o": [
+        "After reviewing the contract, the lawyer found two errors in the payment terms.",
+        "After reviewing the contract, two errors were found in the payment terms.",
+        "Before signing the lease, we asked the landlord about the parking fees.",
+        "By checking the receipts carefully, Ana noticed that the hotel had overcharged us."
+      ],
+      "a": 1,
+      "e": "An opening “After/Before/By + -ing” phrase describes the subject that comes right after it. In the second sentence, “two errors” didn’t review the contract, and the person who did is never named."
+    },
+    {
+      "c": "structure",
+      "p": "compound-complex-sentence",
+      "d": 4,
+      "q": "What type of sentence is this?\nThe client wants the samples that we promised last week, but the warehouse is closed until Monday.",
+      "o": [
+        "Simple",
+        "Compound",
+        "Complex",
+        "Compound-complex"
+      ],
+      "a": 3,
+      "e": "There are two independent clauses joined by “but” (“The client wants the samples” and “the warehouse is closed”) plus a dependent clause, “that we promised last week”. Two independent clauses + a dependent clause = compound-complex."
+    },
+    {
+      "c": "punct",
+      "p": "comma-splice",
+      "d": 4,
+      "q": "Which sentence is punctuated correctly?",
+      "o": [
+        "The flight was delayed, we missed our connection in Seoul.",
+        "The flight was delayed, however, the airline gave us free meals.",
+        "The flight was delayed; as a result, we missed our connection in Seoul.",
+        "The flight was delayed, as a result we missed our connection in Seoul."
+      ],
+      "a": 2,
+      "e": "A comma alone can’t join two complete sentences (a comma splice). Use a semicolon before a transition like “however” or “as a result”, and a comma after it."
+    },
+    {
+      "c": "correct",
+      "p": "desert-dessert",
+      "d": 4,
+      "q": "Which sentence is correct?",
+      "o": [
+        "We ordered mango cake for desert after the business dinner.",
+        "The hikers got lost in the dessert near the border.",
+        "Please don't dessert me at the party; I don't know anyone there.",
+        "After dinner, the waiter brought us a dessert menu."
+      ],
+      "a": 3,
+      "e": "“Dessert” (double s) is the sweet course after a meal. “Desert” (one s) is a dry, sandy place, or a verb meaning to leave someone alone: don’t desert me."
+    }
+  ]
+}
