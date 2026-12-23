@@ -1,0 +1,268 @@
+{
+  "date": "2026-12-24",
+  "questions": [
+    {
+      "c": "adj",
+      "p": "irregular",
+      "d": 1,
+      "q": "This coffee tastes ___ than the one we had yesterday.",
+      "o": [
+        "gooder",
+        "more good",
+        "better"
+      ],
+      "a": 2,
+      "e": "“Good” has an irregular comparative: good → better → best. Never say “gooder” or “more good”."
+    },
+    {
+      "c": "noun",
+      "p": "uncountable-no-plural",
+      "d": 1,
+      "q": "How much ___ are you bringing on the trip?",
+      "o": [
+        "luggage",
+        "luggages"
+      ],
+      "a": 0,
+      "e": "“Luggage” is uncountable, so it has no plural -s. For one item, say “a piece of luggage” or “a bag”."
+    },
+    {
+      "c": "prep",
+      "p": "complex-preposition",
+      "d": 1,
+      "q": "Let's take the stairs ___ the elevator today.",
+      "o": [
+        "instead",
+        "instead of"
+      ],
+      "a": 1,
+      "e": "“Instead” alone is an adverb (Let’s take the stairs instead). Before a noun like “the elevator”, use the preposition “instead of”."
+    },
+    {
+      "c": "tense",
+      "p": "present-perfect-yet-already",
+      "d": 1,
+      "q": "My sister has just ___ a new job in Manila.",
+      "o": [
+        "find",
+        "found",
+        "finding"
+      ],
+      "a": 1,
+      "e": "The present perfect is has/have + past participle. “Just” goes between them: has just found."
+    },
+    {
+      "c": "voice",
+      "p": "present-passive",
+      "d": 1,
+      "q": "English ___ in many countries around the world.",
+      "o": [
+        "speaks",
+        "is spoken",
+        "is speaking"
+      ],
+      "a": 1,
+      "e": "The language doesn’t do the speaking; people speak it. The present passive is am/is/are + past participle: is spoken."
+    },
+    {
+      "c": "pronoun",
+      "p": "subject-object",
+      "d": 2,
+      "q": "The manager asked Lisa and ___ to stay late on Friday.",
+      "o": [
+        "I",
+        "me"
+      ],
+      "a": 1,
+      "e": "“Lisa and me” is the object of “asked”, so use the object pronoun. Test it alone: “The manager asked me”, not “asked I”."
+    },
+    {
+      "c": "article",
+      "p": "the-names",
+      "d": 2,
+      "q": "We took a boat tour on ___ Mekong River during our vacation.",
+      "o": [
+        "the",
+        "a",
+        "— (no article)"
+      ],
+      "a": 0,
+      "e": "Names of rivers, oceans and seas take “the”: the Mekong River, the Nile, the Atlantic."
+    },
+    {
+      "c": "adverb",
+      "p": "sentence-adverb",
+      "d": 2,
+      "q": "___, the train left on time, so we didn't miss the meeting.",
+      "o": [
+        "Luckily",
+        "Lucky",
+        "Luck"
+      ],
+      "a": 0,
+      "e": "To comment on the whole sentence, use an adverb at the start: Luckily, Fortunately, Sadly. “Lucky” is an adjective and “luck” is a noun."
+    },
+    {
+      "c": "phrasal",
+      "p": "take",
+      "d": 2,
+      "q": "When our manager retires next year, Carla will take ___ her role.",
+      "o": [
+        "after",
+        "over",
+        "off",
+        "in"
+      ],
+      "a": 1,
+      "e": "“Take over” means to take control of something or start doing a job someone else did. “Take after” = look like a relative, “take off” = leave the ground or remove."
+    },
+    {
+      "c": "conj",
+      "p": "whether-if",
+      "d": 2,
+      "q": "I can't decide ___ to accept the job offer or stay at my current company.",
+      "o": [
+        "if",
+        "whether",
+        "that"
+      ],
+      "a": 1,
+      "e": "Before “to” + verb, only “whether” works: whether to accept… or stay. “If to accept” is not correct English."
+    },
+    {
+      "c": "sva",
+      "p": "collective",
+      "d": 3,
+      "q": "Our company's basketball team ___ won five games in a row.",
+      "o": [
+        "has",
+        "have"
+      ],
+      "a": 0,
+      "e": "In American English, a collective noun like “team” is treated as one group and takes a singular verb: the team has won."
+    },
+    {
+      "c": "structure",
+      "p": "compound-subject-or-verb",
+      "d": 3,
+      "q": "What type of sentence is this?\nMy brother and his wife sold their old car and bought a small apartment near the city.",
+      "o": [
+        "Simple",
+        "Compound",
+        "Complex",
+        "Compound-complex"
+      ],
+      "a": 0,
+      "e": "There is only one clause: one subject (“my brother and his wife”) with two verbs (“sold” and “bought”). Two subjects or two verbs don’t make a compound sentence."
+    },
+    {
+      "c": "tense",
+      "p": "second-conditional",
+      "d": 3,
+      "q": "If I ___ closer to the office, I would walk to work every day.",
+      "o": [
+        "would live",
+        "lived",
+        "live",
+        "have lived"
+      ],
+      "a": 1,
+      "e": "For an imaginary present situation, use if + past simple, then would + verb: If I lived closer, I would walk. Don’t put “would” in the if-clause."
+    },
+    {
+      "c": "pos",
+      "p": "conjunction-sub",
+      "d": 3,
+      "q": "We can start the presentation *once* everyone has arrived.",
+      "o": [
+        "Adverb",
+        "Preposition",
+        "Conjunction",
+        "Adjective"
+      ],
+      "a": 2,
+      "e": "Here “once” means “as soon as” and introduces the clause “everyone has arrived”, so it is a subordinating conjunction. In “I met him once”, it would be an adverb."
+    },
+    {
+      "c": "punct",
+      "p": "hyphen-compound",
+      "d": 3,
+      "q": "Which sentence is punctuated correctly?",
+      "o": [
+        "We stayed at a family run hotel near the beach.",
+        "We stayed at a family-run-hotel near the beach.",
+        "We stayed at a family-run hotel near the beach."
+      ],
+      "a": 2,
+      "e": "When two words work together as one adjective before a noun, join them with a hyphen: a family-run hotel. Don’t hyphenate the noun itself."
+    },
+    {
+      "c": "sva",
+      "p": "along-with",
+      "d": 4,
+      "q": "The CEO, along with two of her directors, ___ the Singapore office every spring.",
+      "o": [
+        "visits",
+        "visit",
+        "have visited"
+      ],
+      "a": 0,
+      "e": "Phrases like “along with”, “as well as” and “together with” don’t change the subject. The subject is still “the CEO” (singular), so use “visits”."
+    },
+    {
+      "c": "structure",
+      "p": "conjunctive-adverb",
+      "d": 4,
+      "q": "What type of sentence is this?\nThe client approved the design; however, she asked us to change the colors before we print the brochures.",
+      "o": [
+        "Simple",
+        "Compound",
+        "Complex",
+        "Compound-complex"
+      ],
+      "a": 3,
+      "e": "“The client approved the design” and “she asked us to change the colors” are two independent clauses joined by a semicolon (“however” is only a transition). “Before we print the brochures” is a dependent clause, so the sentence is compound-complex."
+    },
+    {
+      "c": "modifier",
+      "p": "dangling-elliptical",
+      "d": 4,
+      "q": "Which sentence has a dangling modifier?",
+      "o": [
+        "While I was waiting for the bus, my phone battery died.",
+        "While waiting for the bus, my phone battery died.",
+        "While waiting for the bus, I read the news on my phone.",
+        "My phone battery died while I was waiting for the bus."
+      ],
+      "a": 1,
+      "e": "“While waiting for the bus” must describe the subject that follows. In the second sentence that subject is “my phone battery”, which can’t wait for a bus. Name the person: “While I was waiting…”."
+    },
+    {
+      "c": "parallel",
+      "p": "active-passive-mix",
+      "d": 4,
+      "q": "During the training, the instructor explained the safety rules, answered our questions, and ___.",
+      "o": [
+        "the handouts were given out",
+        "handed out the materials",
+        "was handing out the materials"
+      ],
+      "a": 1,
+      "e": "All three items in the series should share the same subject and form: the instructor explained…, answered…, and handed out…. Switching to the passive (“the handouts were given out”) breaks the parallel structure."
+    },
+    {
+      "c": "correct",
+      "p": "despite-of",
+      "d": 4,
+      "q": "Which sentence is correct?",
+      "o": [
+        "Despite of the heavy traffic, we arrived on time.",
+        "In spite the heavy traffic, we arrived on time.",
+        "We discussed about the traffic problem at lunch.",
+        "Despite the heavy traffic, we arrived on time."
+      ],
+      "a": 3,
+      "e": "“Despite” takes a noun directly, with no “of”; the longer form is “in spite of”. “Discuss” also takes a direct object: discuss the problem, not discuss about it."
+    }
+  ]
+}
