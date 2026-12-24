@@ -1,0 +1,270 @@
+{
+  "date": "2026-12-25",
+  "questions": [
+    {
+      "c": "tense",
+      "p": "base-after-did",
+      "d": 1,
+      "q": "Did you ___ your parents on Christmas Eve?",
+      "o": [
+        "call",
+        "called",
+        "calls"
+      ],
+      "a": 0,
+      "e": "After “did” (and “didn’t”), use the base form of the verb. “Did” already shows the past, so the main verb doesn’t change: Did you call…?"
+    },
+    {
+      "c": "article",
+      "p": "countable-uncountable",
+      "d": 1,
+      "q": "We need to buy ___ for our new apartment.",
+      "o": [
+        "a furniture",
+        "furnitures",
+        "some furniture"
+      ],
+      "a": 2,
+      "e": "“Furniture” is uncountable, so it can’t take “a” or a plural -s. Use “some furniture” or “a piece of furniture”."
+    },
+    {
+      "c": "pronoun",
+      "p": "demonstrative",
+      "d": 1,
+      "q": "___ shoes I'm wearing right now are new.",
+      "o": [
+        "This",
+        "These",
+        "That"
+      ],
+      "a": 1,
+      "e": "Use “these” for plural things that are near you, like the shoes you’re wearing. “This” and “that” are only for one thing."
+    },
+    {
+      "c": "noun",
+      "p": "unit-of-uncountable",
+      "d": 1,
+      "q": "My mentor gave me a useful piece of ___ before my job interview.",
+      "o": [
+        "advice",
+        "advices",
+        "advise"
+      ],
+      "a": 0,
+      "e": "“Advice” is uncountable, so to talk about one item we say “a piece of advice”. “Advise” is the verb."
+    },
+    {
+      "c": "sva",
+      "p": "and-compound",
+      "d": 1,
+      "q": "My brother and my cousin ___ in Cebu.",
+      "o": [
+        "lives",
+        "live"
+      ],
+      "a": 1,
+      "e": "Two subjects joined by “and” make a plural subject (they), so the verb is plural: my brother and my cousin live."
+    },
+    {
+      "c": "adverb",
+      "p": "so-vs-such",
+      "d": 2,
+      "q": "It was ___ a long flight that I slept for most of it.",
+      "o": [
+        "such",
+        "so",
+        "very"
+      ],
+      "a": 0,
+      "e": "Use “such (a/an) + adjective + noun” (such a long flight) and “so + adjective” alone (The flight was so long)."
+    },
+    {
+      "c": "prep",
+      "p": "since-for-during",
+      "d": 2,
+      "q": "Our office has been closed ___ Monday because of the storm.",
+      "o": [
+        "for",
+        "during",
+        "since"
+      ],
+      "a": 2,
+      "e": "Use “since” with a starting point in time (since Monday, since 2020) and “for” with a length of time (for three days). “During” means within a period, not from a start point."
+    },
+    {
+      "c": "phrasal",
+      "p": "separable-noun",
+      "d": 2,
+      "q": "Please take your shoes ___ before you come inside.",
+      "o": [
+        "off",
+        "of",
+        "down"
+      ],
+      "a": 0,
+      "e": "“Take off” means remove clothing. With a noun object, the noun can go before or after the particle: take your shoes off / take off your shoes. “Of” is a preposition, not a particle."
+    },
+    {
+      "c": "voice",
+      "p": "simple-past-passive",
+      "d": 2,
+      "q": "This hotel ___ by a Japanese company in 2015.",
+      "o": [
+        "has built",
+        "built",
+        "was built"
+      ],
+      "a": 2,
+      "e": "The hotel didn’t do the building; a company did. The past passive is was/were + past participle: was built."
+    },
+    {
+      "c": "adj",
+      "p": "less-least",
+      "d": 2,
+      "q": "This is the ___ expensive restaurant in the neighborhood, so let's eat here.",
+      "o": [
+        "least",
+        "less",
+        "fewest"
+      ],
+      "a": 0,
+      "e": "With “the” and a group (in the neighborhood), use the superlative “the least”. “Less” compares two things, and “fewest” is for countable nouns."
+    },
+    {
+      "c": "sva",
+      "p": "fraction-percent",
+      "d": 3,
+      "q": "Sixty percent of the budget ___ already been spent.",
+      "o": [
+        "has",
+        "have"
+      ],
+      "a": 0,
+      "e": "With percent, half, most or some + of, the noun after “of” decides the verb. “Budget” is singular, so use “has”."
+    },
+    {
+      "c": "tense",
+      "p": "first-conditional",
+      "d": 3,
+      "q": "If it ___ tomorrow, we will cancel the picnic.",
+      "o": [
+        "will rain",
+        "rains",
+        "rained",
+        "would rain"
+      ],
+      "a": 1,
+      "e": "For a real possibility in the future, use if + present simple, then will + verb. Don’t use “will” in the if-clause: If it rains, we will cancel."
+    },
+    {
+      "c": "structure",
+      "p": "coordinator-vs-subordinator",
+      "d": 3,
+      "q": "What type of sentence is this?\nThe restaurant was fully booked, so we celebrated at home instead.",
+      "o": [
+        "Simple",
+        "Compound",
+        "Complex",
+        "Compound-complex"
+      ],
+      "a": 1,
+      "e": "“So” is a coordinating conjunction joining two independent clauses (“The restaurant was fully booked” and “we celebrated at home”). With “because” instead, it would be complex."
+    },
+    {
+      "c": "pos",
+      "p": "noun-verb-same",
+      "d": 3,
+      "q": "Could you *water* the plants while I'm away?",
+      "o": [
+        "Noun",
+        "Verb",
+        "Adjective",
+        "Adverb"
+      ],
+      "a": 1,
+      "e": "Here “water” is the action you ask someone to do, so it is a verb. In “a glass of water”, it would be a noun."
+    },
+    {
+      "c": "conj",
+      "p": "while-whereas",
+      "d": 3,
+      "q": "My husband loves spicy food, ___ I can't eat it at all.",
+      "o": [
+        "because",
+        "so",
+        "whereas",
+        "unless"
+      ],
+      "a": 2,
+      "e": "“Whereas” (or “while”) shows a contrast between two facts. “Because” and “so” show cause and result, and “unless” sets a condition, which make no sense here."
+    },
+    {
+      "c": "structure",
+      "p": "dependent-clause-first",
+      "d": 4,
+      "q": "Which sentence is a complex sentence?",
+      "o": [
+        "After the long meeting, we went out for dinner and talked about the project.",
+        "The meeting ended late; however, we still went out for dinner.",
+        "When the meeting finally ended, we went out for dinner.",
+        "The meeting ended late, but we still went out for dinner, and everyone enjoyed it."
+      ],
+      "a": 2,
+      "e": "“When the meeting finally ended” is a dependent clause (it has a subject and verb but can’t stand alone), followed by one independent clause. “After the long meeting” is only a phrase, and “however” is a transition, not a subordinator."
+    },
+    {
+      "c": "modifier",
+      "p": "dangling-infinitive",
+      "d": 4,
+      "q": "Which sentence has a dangling modifier?",
+      "o": [
+        "To finish the report by Friday, Ana worked late every night.",
+        "To finish the report by Friday, late nights were necessary.",
+        "Ana worked late every night to finish the report by Friday.",
+        "To finish the report by Friday, the team stayed late every night."
+      ],
+      "a": 1,
+      "e": "An opening to-phrase must describe the subject that follows. In the second sentence, the subject is “late nights”, but late nights can’t finish a report; a person does."
+    },
+    {
+      "c": "parallel",
+      "p": "correlative-parallel",
+      "d": 4,
+      "q": "Which sentence is correct?",
+      "o": [
+        "Our new manager speaks not only Tagalog but also Japanese.",
+        "Our new manager not only speaks Tagalog but also Japanese.",
+        "Not only our new manager speaks Tagalog but also Japanese.",
+        "Our new manager not only speaks Tagalog but also she speaks Japanese."
+      ],
+      "a": 0,
+      "e": "The words after “not only” and “but also” must be the same kind: here two nouns (Tagalog / Japanese). “Not only speaks Tagalog but also Japanese” pairs a verb phrase with a noun."
+    },
+    {
+      "c": "punct",
+      "p": "comma-subject-verb",
+      "d": 4,
+      "q": "Which sentence is punctuated correctly?",
+      "o": [
+        "Everyone who attended the training, received a certificate.",
+        "The people who signed up late will receive their certificates next week.",
+        "Anyone who missed the session, can watch the recording online."
+      ],
+      "a": 1,
+      "e": "Don’t put a single comma between a subject and its verb, even when the subject is long. “Everyone who attended the training” and “Anyone who missed the session” are whole subjects, so no comma before the verb."
+    },
+    {
+      "c": "correct",
+      "p": "double-negative",
+      "d": 4,
+      "q": "Which sentence is correct?",
+      "o": [
+        "There wasn't hardly any food left by the time we arrived.",
+        "There was hardly no food left by the time we arrived.",
+        "There was hardly any food left by the time we arrived."
+      ],
+      "a": 2,
+      "e": "“Hardly” is already negative, so don’t add “not” or “no”. Use “hardly any”, not “wasn’t hardly” or “hardly no”."
+    }
+  ]
+}
