@@ -1,0 +1,273 @@
+{
+  "date": "2026-12-26",
+  "questions": [
+    {
+      "c": "sva",
+      "p": "irregular-plural",
+      "d": 1,
+      "q": "Two women from the finance team ___ joining us for lunch today.",
+      "o": [
+        "is",
+        "are"
+      ],
+      "a": 1,
+      "e": "“Women” is the irregular plural of “woman”, so it takes a plural verb: two women are."
+    },
+    {
+      "c": "tense",
+      "p": "irregular-participle",
+      "d": 1,
+      "q": "She has already ___ three emails to the client this morning.",
+      "o": [
+        "wrote",
+        "written",
+        "writed"
+      ],
+      "a": 1,
+      "e": "After “has” or “have”, use the past participle. “Write” is irregular: write – wrote – written."
+    },
+    {
+      "c": "adj",
+      "p": "more-most-long",
+      "d": 1,
+      "q": "This hotel is ___ than the one we stayed in last year.",
+      "o": [
+        "more comfortable",
+        "comfortabler",
+        "most comfortable"
+      ],
+      "a": 0,
+      "e": "Long adjectives (usually three syllables or more) form the comparative with “more”, not -er: more comfortable than. “Most” is for superlatives."
+    },
+    {
+      "c": "prep",
+      "p": "arrive-in-at",
+      "d": 1,
+      "q": "Our flight is scheduled to arrive ___ Singapore at 6 a.m.",
+      "o": [
+        "at",
+        "to",
+        "in"
+      ],
+      "a": 2,
+      "e": "Use “arrive in” with cities and countries and “arrive at” with specific places like airports or offices. Never say “arrive to”."
+    },
+    {
+      "c": "pos",
+      "p": "adverb-ly",
+      "d": 1,
+      "q": "The new manager answered every question *patiently*.",
+      "o": [
+        "Adjective",
+        "Adverb",
+        "Noun",
+        "Verb"
+      ],
+      "a": 1,
+      "e": "“Patiently” describes how the manager answered, so it modifies the verb. Words that describe how an action is done are adverbs, and many end in -ly."
+    },
+    {
+      "c": "article",
+      "p": "few-little",
+      "d": 2,
+      "q": "There is still ___ cake left from the office party if you'd like some.",
+      "o": [
+        "a few",
+        "a little",
+        "few"
+      ],
+      "a": 1,
+      "e": "“Cake” as a food is uncountable here, so use “little”, not “few”. “A little” means some (enough to share); “few” and “a few” go with plural countable nouns."
+    },
+    {
+      "c": "pronoun",
+      "p": "myself-misuse",
+      "d": 2,
+      "q": "The director asked Maria and ___ to present the sales results on Friday.",
+      "o": [
+        "myself",
+        "me",
+        "I"
+      ],
+      "a": 1,
+      "e": "“Asked” needs an object, so use “me” (asked me). Remove “Maria and” to check: “asked me”, not “asked myself” or “asked I”."
+    },
+    {
+      "c": "adverb",
+      "p": "adjective-vs-adverb",
+      "d": 2,
+      "q": "She handled the angry customer very ___.",
+      "o": [
+        "calm",
+        "calmly",
+        "calmness"
+      ],
+      "a": 1,
+      "e": "The word describes how she handled the customer, so it modifies a verb and must be an adverb: calmly. “Calm” is an adjective and “calmness” is a noun."
+    },
+    {
+      "c": "phrasal",
+      "p": "three-word",
+      "d": 2,
+      "q": "We've run ___ printer paper, so I ordered more this morning.",
+      "o": [
+        "out",
+        "out of",
+        "off"
+      ],
+      "a": 1,
+      "e": "“Run out of” is a three-word phrasal verb meaning to have none left. Before the thing you no longer have, you need all three parts: run out of paper."
+    },
+    {
+      "c": "structure",
+      "p": "fragment",
+      "d": 2,
+      "q": "Which sentence is a fragment?",
+      "o": [
+        "Call me back.",
+        "When the client calls back about the invoice.",
+        "The client called back, and we discussed the invoice.",
+        "I will send the invoice after lunch."
+      ],
+      "a": 1,
+      "e": "“When the client calls back about the invoice” is a dependent clause with no main clause, so it can't stand alone. “Call me back” is a complete command; its subject “you” is understood."
+    },
+    {
+      "c": "tense",
+      "p": "future-continuous",
+      "d": 3,
+      "q": "Please don't phone me at nine tonight; I ___ my daughter to bed then.",
+      "o": [
+        "will have put",
+        "have been putting",
+        "will be putting",
+        "put"
+      ],
+      "a": 2,
+      "e": "Use the future continuous (will be + -ing) for an action that will be in progress at a specific time in the future. “Will have put” means the action will already be finished."
+    },
+    {
+      "c": "noun",
+      "p": "abstract-vs-concrete",
+      "d": 3,
+      "q": "___ is something every employee deserves, whatever their position.",
+      "o": [
+        "A respect",
+        "The respect",
+        "Respect"
+      ],
+      "a": 2,
+      "e": "Abstract nouns like respect, honesty and freedom take no article when we talk about them in general. Use “the” only for a specific kind (the respect she earned)."
+    },
+    {
+      "c": "conj",
+      "p": "although-but",
+      "d": 3,
+      "q": "Which sentence is correct?",
+      "o": [
+        "Although the restaurant was busy, but the food came quickly.",
+        "Although the restaurant was busy, the food came quickly.",
+        "Because the restaurant was busy, so the food came slowly.",
+        "Although the restaurant was busy, however, the food came quickly."
+      ],
+      "a": 1,
+      "e": "“Although” already links the two ideas, so don't add “but” or “however”. The same goes for “because” and “so”: use one connector, not both."
+    },
+    {
+      "c": "voice",
+      "p": "active-to-passive",
+      "d": 3,
+      "q": "What is the passive version of this sentence?\nThe chef is preparing the dessert.",
+      "o": [
+        "The dessert is prepared by the chef.",
+        "The dessert is being prepared by the chef.",
+        "The dessert has been prepared by the chef.",
+        "The dessert was being prepared by the chef."
+      ],
+      "a": 1,
+      "e": "Keep the same tense when you change to the passive. The present continuous “is preparing” becomes “is being prepared”."
+    },
+    {
+      "c": "punct",
+      "p": "indirect-question",
+      "d": 3,
+      "q": "Which sentence is punctuated correctly?",
+      "o": [
+        "I wonder if the client has signed the contract yet?",
+        "Could you tell me where the meeting room is.",
+        "My boss asked me when I could start.",
+        "She wanted to know, when the train would leave."
+      ],
+      "a": 2,
+      "e": "An indirect question reports a question inside a statement, so it ends with a period and needs no comma. “I wonder if…” is a statement, but “Could you tell me…” is itself a direct question, so it needs a question mark."
+    },
+    {
+      "c": "sva",
+      "p": "none-of",
+      "d": 4,
+      "q": "None of the advice my colleagues gave me before the interview ___ useful in the end.",
+      "o": [
+        "were",
+        "was",
+        "have been"
+      ],
+      "a": 1,
+      "e": "With “none of”, the verb follows the noun after “of”. “Advice” is uncountable, so the verb is singular, even though “colleagues” is plural."
+    },
+    {
+      "c": "structure",
+      "p": "find-subject",
+      "d": 4,
+      "q": "What is the subject of this sentence?\nOn the top shelf of the cabinet in the break room sits a box of old company files.",
+      "o": [
+        "the top shelf",
+        "the cabinet",
+        "the break room",
+        "a box of old company files"
+      ],
+      "a": 3,
+      "e": "This sentence is inverted: the verb “sits” comes before its subject. Ask what sits on the shelf: a box of old company files. The opening words are prepositional phrases."
+    },
+    {
+      "c": "modifier",
+      "p": "dangling-participle",
+      "d": 4,
+      "q": "Which sentence has a dangling modifier?",
+      "o": [
+        "Having finished the report, Lena took a well-deserved coffee break.",
+        "After Lena finished the report, the coffee break felt well deserved.",
+        "Having finished the report, the coffee break felt well deserved.",
+        "Lena, having finished the report, took a coffee break."
+      ],
+      "a": 2,
+      "e": "An opening -ing phrase must describe the subject right after it. In the third sentence the subject is “the coffee break”, but the coffee break didn't finish the report."
+    },
+    {
+      "c": "parallel",
+      "p": "clause-parallel",
+      "d": 4,
+      "q": "The survey showed that customers liked the new design and ___.",
+      "o": [
+        "wanting more color options",
+        "that they wanted more color options",
+        "to want more color options"
+      ],
+      "a": 1,
+      "e": "Two things the survey showed should have the same form. The first is a “that” clause, so the second should be one too: that they wanted more color options."
+    },
+    {
+      "c": "correct",
+      "p": "economic-economical",
+      "d": 4,
+      "q": "Which sentence is correct?",
+      "o": [
+        "My grandmother was very economic with money and never wasted anything.",
+        "The government announced new economical policies to fight inflation.",
+        "Taking the train to work is more economical than driving.",
+        "The country's economical growth slowed last quarter."
+      ],
+      "a": 2,
+      "e": "“Economical” means saving money or not wasteful (an economical car). “Economic” relates to the economy (economic policies, economic growth)."
+    }
+  ]
+}
