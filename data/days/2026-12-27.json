@@ -1,0 +1,269 @@
+{
+  "date": "2026-12-27",
+  "questions": [
+    {
+      "c": "sva",
+      "p": "plural-only",
+      "d": 1,
+      "q": "The scissors in the top drawer ___ very sharp, so be careful.",
+      "o": [
+        "is",
+        "are"
+      ],
+      "a": 1,
+      "e": "“Scissors” is always plural (like jeans and glasses), so it takes a plural verb: the scissors are."
+    },
+    {
+      "c": "voice",
+      "p": "born",
+      "d": 1,
+      "q": "Both of my nephews ___ during the typhoon season, so their birthdays are in August.",
+      "o": [
+        "were born",
+        "born",
+        "have born"
+      ],
+      "a": 0,
+      "e": "“Be born” is always passive in English. For births in the past, use “was born” or “were born”."
+    },
+    {
+      "c": "pronoun",
+      "p": "one-ones",
+      "d": 1,
+      "q": "The bananas at this stall are too green. Let's buy the yellow ___ over there.",
+      "o": [
+        "one",
+        "ones",
+        "them"
+      ],
+      "a": 1,
+      "e": "Use “ones” to replace a plural countable noun you already mentioned (bananas), and “one” for a singular noun. “Them” can't follow an adjective."
+    },
+    {
+      "c": "prep",
+      "p": "place-in-on-at",
+      "d": 1,
+      "q": "I'll meet you ___ the bus stop near the mall.",
+      "o": [
+        "in",
+        "on",
+        "at"
+      ],
+      "a": 2,
+      "e": "Use “at” for a specific point or location where something happens, like a bus stop, the door or the entrance."
+    },
+    {
+      "c": "tense",
+      "p": "past-continuous",
+      "d": 1,
+      "q": "At eight o'clock last night, I ___ dinner with my family, so I didn't hear your call.",
+      "o": [
+        "am having",
+        "was having",
+        "have had"
+      ],
+      "a": 1,
+      "e": "Use the past continuous (was/were + -ing) for an action in progress at a specific time in the past."
+    },
+    {
+      "c": "pos",
+      "p": "gerund-noun",
+      "d": 2,
+      "q": "My boss says that *negotiating* with suppliers takes most of her week.",
+      "o": [
+        "Verb",
+        "Adjective",
+        "Noun",
+        "Adverb"
+      ],
+      "a": 2,
+      "e": "An -ing word can work as a noun (a gerund). Here “negotiating with suppliers” is the subject of “takes”, so “negotiating” is a noun."
+    },
+    {
+      "c": "adj",
+      "p": "multiple-as-as",
+      "d": 2,
+      "q": "The hotel's new swimming pool is ___ the one at our resort last year.",
+      "o": [
+        "three times as long as",
+        "three times as longer as",
+        "three times as long than"
+      ],
+      "a": 0,
+      "e": "To say how many times bigger something is, use twice / three times + as + base adjective + as. Don't use a comparative or “than” in this pattern."
+    },
+    {
+      "c": "article",
+      "p": "fewer-less",
+      "d": 2,
+      "q": "This new printer uses ___ ink than our old one.",
+      "o": [
+        "fewer",
+        "less"
+      ],
+      "a": 1,
+      "e": "“Ink” is uncountable, so use “less”. Use “fewer” with plural countable nouns, like fewer pages."
+    },
+    {
+      "c": "noun",
+      "p": "countable-meaning-change",
+      "d": 2,
+      "q": "She has ten years of ___ in hotel management, so we hired her as front desk supervisor.",
+      "o": [
+        "experiences",
+        "an experience",
+        "experience"
+      ],
+      "a": 2,
+      "e": "“Experience” meaning skill and knowledge from work is uncountable: no “a” and no -s. Countable “an experience” means a single event that happened to you."
+    },
+    {
+      "c": "sva",
+      "p": "one-of",
+      "d": 2,
+      "q": "One of my coworkers ___ to the office every morning.",
+      "o": [
+        "cycles",
+        "cycle"
+      ],
+      "a": 0,
+      "e": "The subject is “one”, not “coworkers”, so the verb is singular: one of my coworkers cycles."
+    },
+    {
+      "c": "conj",
+      "p": "although-vs-despite",
+      "d": 3,
+      "q": "___ having worked there for ten years, he had never met the CEO.",
+      "o": [
+        "Although",
+        "Despite",
+        "Even though"
+      ],
+      "a": 1,
+      "e": "“Despite” is followed by a noun or an -ing form (despite having worked). “Although” and “even though” must be followed by a full clause (although he had worked)."
+    },
+    {
+      "c": "tense",
+      "p": "passive",
+      "d": 3,
+      "q": "The documents you requested ___ to your email yesterday afternoon.",
+      "o": [
+        "have been sent",
+        "were sent",
+        "sent",
+        "were send"
+      ],
+      "a": 1,
+      "e": "The documents didn't do the sending, so use the passive. “Yesterday afternoon” is a finished past time, so use the past simple passive (were sent), not the present perfect."
+    },
+    {
+      "c": "adverb",
+      "p": "already-yet-still",
+      "d": 3,
+      "q": "We haven't decided where to go for the holidays ___.",
+      "o": [
+        "already",
+        "still",
+        "yet"
+      ],
+      "a": 2,
+      "e": "“Yet” goes at the end of negative sentences and questions to mean “up to now”. “Already” is for positive sentences, and “still” comes before “haven't” (we still haven't decided)."
+    },
+    {
+      "c": "structure",
+      "p": "direct-indirect-object",
+      "d": 3,
+      "q": "What is the direct object of this sentence?\nMy sister bought our parents a new rice cooker for their anniversary.",
+      "o": [
+        "My sister",
+        "our parents",
+        "a new rice cooker",
+        "their anniversary"
+      ],
+      "a": 2,
+      "e": "The direct object is the thing that receives the action: what did she buy? A new rice cooker. “Our parents” is the indirect object: the people she bought it for."
+    },
+    {
+      "c": "phrasal",
+      "p": "work-office",
+      "d": 3,
+      "q": "Could you ___ for Maria at the front desk while she's at lunch?",
+      "o": [
+        "fill out",
+        "fill in",
+        "fill up"
+      ],
+      "a": 1,
+      "e": "“Fill in for someone” means to do their job temporarily. “Fill out” is for forms, and “fill up” means to make something full."
+    },
+    {
+      "c": "structure",
+      "p": "long-simple-sentence",
+      "d": 4,
+      "q": "What type of sentence is this?\nWith its cheap rent, friendly neighbors and short walk to the train station, the apartment on Mabini Street seemed perfect for our growing family.",
+      "o": [
+        "Simple",
+        "Compound",
+        "Complex",
+        "Compound-complex"
+      ],
+      "a": 0,
+      "e": "There is only one subject and finite verb: “the apartment … seemed”. The opening “with …” part and “for our growing family” are phrases, not clauses, so the sentence is simple."
+    },
+    {
+      "c": "parallel",
+      "p": "comparison-parallel",
+      "d": 4,
+      "q": "The battery life of this phone is much longer than ___.",
+      "o": [
+        "my old phone",
+        "those of my old phone",
+        "that of my old phone"
+      ],
+      "a": 2,
+      "e": "Compare like with like: battery life with battery life. “That of my old phone” means “the battery life of my old phone”. Use “that” for a singular noun and “those” for a plural one."
+    },
+    {
+      "c": "modifier",
+      "p": "fix-dangling",
+      "d": 4,
+      "q": "What is the best revision of this sentence?\nAfter reviewing the budget, several errors were found in the sales figures.",
+      "o": [
+        "After reviewing the budget, several errors in the sales figures were found.",
+        "After reviewing the budget, there were several errors found in the sales figures.",
+        "After reviewing the budget, the accountant found several errors in the sales figures.",
+        "Several errors were found in the sales figures after reviewing the budget."
+      ],
+      "a": 2,
+      "e": "An opening -ing phrase must describe the subject that follows it. Errors can't review a budget, so the subject must be the person who did it: the accountant."
+    },
+    {
+      "c": "punct",
+      "p": "semicolon-list",
+      "d": 4,
+      "q": "Which sentence is punctuated correctly?",
+      "o": [
+        "The conference has speakers from Cebu, Philippines, Jakarta, Indonesia, and Hanoi, Vietnam.",
+        "The conference has speakers from Cebu, Philippines; Jakarta, Indonesia; and Hanoi, Vietnam.",
+        "The conference has speakers from: Cebu, Philippines; Jakarta, Indonesia; and Hanoi, Vietnam.",
+        "The conference has speakers from Cebu; Philippines, Jakarta; Indonesia, and Hanoi; Vietnam."
+      ],
+      "a": 1,
+      "e": "When list items already contain commas (city, country), separate the items with semicolons so the reader can see where each one ends. Don't put a colon after a preposition like “from”."
+    },
+    {
+      "c": "correct",
+      "p": "embedded-question",
+      "d": 4,
+      "q": "Which sentence is correct?",
+      "o": [
+        "Can you tell me where is the nearest pharmacy?",
+        "I don't know what time does the meeting start.",
+        "She asked me where did I put the keys.",
+        "Do you know when the package will arrive?"
+      ],
+      "a": 3,
+      "e": "A question inside another sentence (an indirect question) uses statement word order: subject before verb, with no “do/does/did”. So: when the package will arrive, where the nearest pharmacy is."
+    }
+  ]
+}
