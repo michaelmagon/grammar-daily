@@ -1,0 +1,269 @@
+{
+  "date": "2026-12-28",
+  "questions": [
+    {
+      "c": "adj",
+      "p": "something-adjective",
+      "d": 1,
+      "q": "Let's try ___ for lunch today instead of noodles again.",
+      "o": [
+        "different something",
+        "something different",
+        "a something different"
+      ],
+      "a": 1,
+      "e": "With something, anything, nothing and someone, the adjective comes after the word: something different, nothing new, someone famous."
+    },
+    {
+      "c": "article",
+      "p": "some-any",
+      "d": 1,
+      "q": "We don't have ___ eggs left, so I'll buy a dozen on my way home.",
+      "o": [
+        "some",
+        "any"
+      ],
+      "a": 1,
+      "e": "Use “any” in negative sentences and most questions. Use “some” in positive sentences: we have some eggs."
+    },
+    {
+      "c": "tense",
+      "p": "future-will-going-to",
+      "d": 1,
+      "q": "Look at those dark clouds! It ___ rain any minute now.",
+      "o": [
+        "goes to",
+        "going to",
+        "is going to"
+      ],
+      "a": 2,
+      "e": "Use “be going to” for a prediction based on something you can see now. Don't leave out “is”, and never say “goes to” for the future."
+    },
+    {
+      "c": "pronoun",
+      "p": "possessive-pronoun",
+      "d": 1,
+      "q": "This umbrella isn't mine. Is it ___?",
+      "o": [
+        "your",
+        "yours",
+        "you're"
+      ],
+      "a": 1,
+      "e": "A possessive pronoun (mine, yours, his, hers, ours, theirs) stands alone without a noun. “Your” needs a noun after it (your umbrella), and “you're” means “you are”."
+    },
+    {
+      "c": "phrasal",
+      "p": "break",
+      "d": 1,
+      "q": "Firefighters reached the warehouse ten minutes after the fire ___.",
+      "o": [
+        "broke down",
+        "broke out",
+        "broke up"
+      ],
+      "a": 1,
+      "e": "“Break out” means something bad, like a fire, a war or a disease, starts suddenly. “Break down” is for machines that stop working, and “break up” is for ending a relationship."
+    },
+    {
+      "c": "sva",
+      "p": "s-ending-singular",
+      "d": 2,
+      "q": "Physics ___ harder than I expected this semester.",
+      "o": [
+        "are",
+        "is"
+      ],
+      "a": 1,
+      "e": "Names of subjects and fields that end in -s, like physics, economics and mathematics, are singular, so they take a singular verb."
+    },
+    {
+      "c": "prep",
+      "p": "between-among",
+      "d": 2,
+      "q": "On her first day, she already felt at home ___ her new coworkers.",
+      "o": [
+        "between",
+        "among"
+      ],
+      "a": 1,
+      "e": "Use “among” when someone is part of a group or crowd. Use “between” for two separate people or things, like between the bank and the post office."
+    },
+    {
+      "c": "pos",
+      "p": "prep-vs-conj",
+      "d": 2,
+      "q": "We haven't eaten anything *since* breakfast.",
+      "o": [
+        "Preposition",
+        "Conjunction",
+        "Adverb",
+        "Verb"
+      ],
+      "a": 0,
+      "e": "“Since” is followed only by a noun here (breakfast), so it is a preposition. When it is followed by a clause with a subject and verb (since we woke up), it is a conjunction."
+    },
+    {
+      "c": "adverb",
+      "p": "comparative-adverb",
+      "d": 2,
+      "q": "Our new intern checks the invoices ___ than anyone else on the team.",
+      "o": [
+        "more careful",
+        "more carefully",
+        "carefullier"
+      ],
+      "a": 1,
+      "e": "The word describes how she checks (a verb), so use an adverb. Adverbs ending in -ly form the comparative with “more”: more carefully."
+    },
+    {
+      "c": "voice",
+      "p": "by-agent",
+      "d": 2,
+      "q": "The opening speech at the trade fair ___ the mayor herself.",
+      "o": [
+        "was given from",
+        "was given by",
+        "gave by"
+      ],
+      "a": 1,
+      "e": "In a passive sentence, use “by” to name the person who did the action. “Gave by” is missing “was”, which every passive needs."
+    },
+    {
+      "c": "sva",
+      "p": "relative-clause",
+      "d": 3,
+      "q": "The woman who manages our two branches in Makati ___ coming to tomorrow's meeting.",
+      "o": [
+        "are",
+        "is"
+      ],
+      "a": 1,
+      "e": "The subject is “the woman”. The clause “who manages our two branches” sits between the subject and verb but doesn't change it, so the verb is singular."
+    },
+    {
+      "c": "noun",
+      "p": "collective-noun",
+      "d": 3,
+      "q": "The police ___ still investigating the robbery at the jewelry shop.",
+      "o": [
+        "is",
+        "are"
+      ],
+      "a": 1,
+      "e": "“Police” is always plural in English, even though it has no -s: the police are, the police have."
+    },
+    {
+      "c": "tense",
+      "p": "past-perfect-continuous",
+      "d": 3,
+      "q": "By the time the bus finally arrived, we ___ in the rain for forty minutes.",
+      "o": [
+        "were waiting",
+        "had been waiting",
+        "have been waiting",
+        "waited"
+      ],
+      "a": 1,
+      "e": "Use the past perfect continuous (had been + -ing) for an action that continued up to a moment in the past. “By the time” plus a length of time (for forty minutes) is a strong signal."
+    },
+    {
+      "c": "conj",
+      "p": "as-long-as",
+      "d": 3,
+      "q": "___ the weather stays clear, the ferry will leave on schedule.",
+      "o": [
+        "As long as",
+        "As far as",
+        "So far as",
+        "As much as"
+      ],
+      "a": 0,
+      "e": "“As long as” means “only if” and introduces a condition. “As far as” is about extent or distance (as far as I know), not conditions."
+    },
+    {
+      "c": "structure",
+      "p": "independent-vs-dependent",
+      "d": 3,
+      "q": "Which part of this sentence can stand alone as a sentence?\nWhen the shipment arrives, we will check every box before we sign the receipt.",
+      "o": [
+        "When the shipment arrives",
+        "we will check every box",
+        "before we sign the receipt",
+        "When the shipment"
+      ],
+      "a": 1,
+      "e": "An independent clause has a subject and verb and doesn't start with a subordinator. “When” and “before” make their clauses dependent, so only “we will check every box” can stand alone."
+    },
+    {
+      "c": "structure",
+      "p": "relative-clause",
+      "d": 4,
+      "q": "Which sentence is a complex sentence?",
+      "o": [
+        "The chef trained in Lyon and later opened a small bistro near our office.",
+        "After years of training in Lyon, the chef opened a small bistro near our office.",
+        "The chef who trained in Lyon opened a small bistro near our office.",
+        "The chef trained in Lyon; later, she opened a small bistro near our office."
+      ],
+      "a": 2,
+      "e": "“Who trained in Lyon” has its own subject (who) and verb (trained), so it is a dependent clause, which makes the sentence complex. The others are simple (two verbs, or a phrase) or compound (semicolon)."
+    },
+    {
+      "c": "modifier",
+      "p": "limiting-modifier",
+      "d": 4,
+      "q": "Which sentence means that nobody except Carlos passed the exam?",
+      "o": [
+        "Carlos only passed the certification exam.",
+        "Only Carlos passed the certification exam.",
+        "Carlos passed only the certification exam.",
+        "Carlos passed the only certification exam."
+      ],
+      "a": 1,
+      "e": "“Only” limits the word right after it. “Only Carlos” means no other person passed. “Passed only the exam” means he passed that exam and nothing else."
+    },
+    {
+      "c": "parallel",
+      "p": "list-adjectives",
+      "d": 4,
+      "q": "Our ideal candidate is detail-oriented, comfortable with deadlines, and ___.",
+      "o": [
+        "can work independently",
+        "able to work independently",
+        "has the ability to work independently",
+        "who works independently"
+      ],
+      "a": 1,
+      "e": "Every item after “is” should be an adjective phrase: detail-oriented, comfortable with deadlines, able to work independently. Switching to a verb or a clause breaks the pattern."
+    },
+    {
+      "c": "punct",
+      "p": "no-comma-compound-predicate",
+      "d": 4,
+      "q": "Which sentence is punctuated correctly?",
+      "o": [
+        "Lena finished the quarterly report, and emailed it to the director before lunch.",
+        "My cousin moved to Cebu last year, and opened a small bakery near the port.",
+        "The driver loaded the boxes and left the warehouse before noon.",
+        "We booked our flights, and reserved a hotel near the beach in Boracay."
+      ],
+      "a": 2,
+      "e": "When one subject does two actions (the driver loaded … and left), “and” joins two verbs, not two clauses, so no comma goes before it. Use a comma before “and” only when a new subject follows."
+    },
+    {
+      "c": "correct",
+      "p": "ensure-insure-assure",
+      "d": 4,
+      "q": "Which sentence is correct?",
+      "o": [
+        "I can insure you that the package will arrive on Monday.",
+        "We need to assure that every guest receives a welcome kit.",
+        "The manager ensured the team that nobody would lose their job.",
+        "Please ensure that all the windows are locked before you leave."
+      ],
+      "a": 3,
+      "e": "“Ensure” means to make sure something happens. “Assure” means to tell a person something to remove their doubt, so it needs a person: assure you, assure the team. “Insure” is for insurance."
+    }
+  ]
+}
