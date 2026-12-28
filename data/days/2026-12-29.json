@@ -1,0 +1,283 @@
+{
+  "date": "2026-12-29",
+  "questions": [
+    {
+      "c": "sva",
+      "p": "third-person-s",
+      "d": 1,
+      "q": "My manager ___ coffee at all; she only drinks green tea.",
+      "o": [
+        "don't drink",
+        "doesn't drink",
+        "doesn't drinks",
+        "not drinks"
+      ],
+      "a": 1,
+      "e": "With he, she or it in the present simple, use “doesn't” + the base verb: she doesn't drink. Don't add -s to the main verb after “doesn't”."
+    },
+    {
+      "c": "tense",
+      "p": "past-simple",
+      "d": 1,
+      "q": "My sister ___ to Cebu for a conference last month.",
+      "o": [
+        "has flown",
+        "flies",
+        "flew",
+        "has fly"
+      ],
+      "a": 2,
+      "e": "“Last month” is a finished time, so use the past simple: flew. The present perfect (has flown) can't be used with a finished time expression."
+    },
+    {
+      "c": "phrasal",
+      "p": "call",
+      "d": 1,
+      "q": "Sorry, I'm driving right now. Can I ___ in twenty minutes?",
+      "o": [
+        "call you off",
+        "call back you",
+        "call you for",
+        "call you back"
+      ],
+      "a": 3,
+      "e": "“Call back” means to return someone's phone call. When the object is a pronoun, it goes in the middle: call you back, not call back you."
+    },
+    {
+      "c": "article",
+      "p": "the-specific",
+      "d": 1,
+      "q": "It's cold in here. Could you close ___ window behind you?",
+      "o": [
+        "a",
+        "the",
+        "an"
+      ],
+      "a": 1,
+      "e": "Use “the” when both people know exactly which one you mean. Here it is the window right behind the listener."
+    },
+    {
+      "c": "adverb",
+      "p": "enough-too",
+      "d": 1,
+      "q": "We don't have ___ for everyone, so some people will have to stand.",
+      "o": [
+        "chairs enough",
+        "too chairs",
+        "enough chairs"
+      ],
+      "a": 2,
+      "e": "“Enough” goes before a noun (enough chairs) but after an adjective (big enough). “Too” is used with adjectives, not nouns."
+    },
+    {
+      "c": "sva",
+      "p": "question-inversion",
+      "d": 2,
+      "q": "___ your parents still live in Davao?",
+      "o": [
+        "Does",
+        "Do",
+        "Are",
+        "Is"
+      ],
+      "a": 1,
+      "e": "In a present simple question, the helping verb agrees with the subject. “Your parents” is plural, so use “Do”. “Are” would need “living”."
+    },
+    {
+      "c": "pos",
+      "p": "abstract-noun",
+      "d": 2,
+      "q": "The *development* of the new app took almost a year.",
+      "o": [
+        "Verb",
+        "Noun",
+        "Adjective",
+        "Adverb"
+      ],
+      "a": 1,
+      "e": "The suffix -ment turns the verb “develop” into a noun. Here “development” is the subject of the sentence, after “the”."
+    },
+    {
+      "c": "pronoun",
+      "p": "relative-where-when",
+      "d": 2,
+      "q": "I still remember the day ___ I got my first paycheck.",
+      "o": [
+        "which",
+        "where",
+        "when",
+        "who"
+      ],
+      "a": 2,
+      "e": "Use “when” after a time word like day, year or moment. “Which” would need a preposition (the day on which), and “where” is for places."
+    },
+    {
+      "c": "conj",
+      "p": "because-vs-because-of",
+      "d": 2,
+      "q": "Our flight was delayed ___ the airline had to replace a crew member.",
+      "o": [
+        "because of",
+        "due",
+        "because",
+        "despite"
+      ],
+      "a": 2,
+      "e": "“Because” is followed by a full clause with a subject and verb (the airline had to…). “Because of” and “despite” are followed by a noun phrase."
+    },
+    {
+      "c": "structure",
+      "p": "semicolon-join",
+      "d": 2,
+      "q": "Which sentence is a compound sentence?",
+      "o": [
+        "Because the hotel was fully booked, we stayed with my cousin.",
+        "We stayed with my cousin during the busy holiday season.",
+        "The hotel was fully booked; we stayed with my cousin instead.",
+        "My cousin, who lives near the beach, let us stay with her."
+      ],
+      "a": 2,
+      "e": "A semicolon can join two independent clauses, making a compound sentence. The others are complex (because…, who…) or simple (one clause)."
+    },
+    {
+      "c": "tense",
+      "p": "present-perfect-since-for",
+      "d": 3,
+      "q": "My business partner and I ___ each other since our first year of college.",
+      "o": [
+        "know",
+        "have known",
+        "knew",
+        "are knowing"
+      ],
+      "a": 1,
+      "e": "With “since” + a starting point, use the present perfect for a situation that began in the past and is still true: have known. “Know” is a state verb, so it isn't used in the continuous."
+    },
+    {
+      "c": "noun",
+      "p": "compound-noun-plural",
+      "d": 3,
+      "q": "Two ___ stopped to help the driver after the accident.",
+      "o": [
+        "passerbys",
+        "passer-bys",
+        "passersby",
+        "passersbys"
+      ],
+      "a": 2,
+      "e": "In compound nouns, the -s goes on the main noun, not at the end: passersby (one passerby, two passersby), like sisters-in-law."
+    },
+    {
+      "c": "prep",
+      "p": "by-until",
+      "d": 3,
+      "q": "Please send me your expense report ___ Friday so I can approve it before the weekend.",
+      "o": [
+        "until",
+        "till",
+        "since",
+        "by"
+      ],
+      "a": 3,
+      "e": "Use “by” for a deadline: the action happens at or before that time. “Until” and “till” are for something that continues up to a time."
+    },
+    {
+      "c": "voice",
+      "p": "causative-passive",
+      "d": 3,
+      "q": "My laptop screen cracked, so I'm ___ at the mall this afternoon.",
+      "o": [
+        "getting fixed it",
+        "get it fixed",
+        "getting it fixed",
+        "having fixed it"
+      ],
+      "a": 2,
+      "e": "To say someone else does a job for you, use get/have + object + past participle: getting it fixed. The object comes before the past participle."
+    },
+    {
+      "c": "adj",
+      "p": "superlative-of-in",
+      "d": 3,
+      "q": "Paolo is the tallest ___ the three brothers.",
+      "o": [
+        "in",
+        "than",
+        "from",
+        "of"
+      ],
+      "a": 3,
+      "e": "After a superlative, use “of” with a number or group of people or things (of the three brothers) and “in” with a place or organization (in the family, in the city)."
+    },
+    {
+      "c": "parallel",
+      "p": "list-gerunds",
+      "d": 4,
+      "q": "My doctor recommended walking every day, drinking more water, and ___.",
+      "o": [
+        "that I sleep at least seven hours",
+        "sleeping at least seven hours",
+        "to sleep at least seven hours",
+        "I should sleep at least seven hours"
+      ],
+      "a": 1,
+      "e": "Items in a list should have the same form. The first two items are -ing forms (walking, drinking), so the third must be too: sleeping."
+    },
+    {
+      "c": "structure",
+      "p": "noun-clause",
+      "d": 4,
+      "q": "What type of sentence is this?\nNobody on the finance team knows whether the merger will be approved this year.",
+      "o": [
+        "Simple",
+        "Compound",
+        "Complex",
+        "Compound-complex"
+      ],
+      "a": 2,
+      "e": "“Whether the merger will be approved” is a dependent noun clause with its own subject and verb, used as the object of “knows”. One independent clause + one dependent clause = complex."
+    },
+    {
+      "c": "modifier",
+      "p": "misplaced-clause",
+      "d": 4,
+      "q": "Which sentence has a misplaced modifier?",
+      "o": [
+        "I returned the blender that kept leaking to the store.",
+        "The blender that I bought last week kept leaking.",
+        "I returned the blender to the store that kept leaking.",
+        "The store where I bought the blender gave me a refund."
+      ],
+      "a": 2,
+      "e": "A that/who clause should sit right after the noun it describes. In “the store that kept leaking”, the clause seems to describe the store instead of the blender."
+    },
+    {
+      "c": "punct",
+      "p": "quotation-punctuation",
+      "d": 4,
+      "q": "Which sentence is punctuated correctly?",
+      "o": [
+        "My manager said, \"Let's meet at noon\".",
+        "The sign on the door said \"Closed\", so we went next door.",
+        "Our client called the proposal \"ambitious,\" but she signed it anyway.",
+        "We labeled the box \"fragile\", and the movers were careful."
+      ],
+      "a": 2,
+      "e": "In American English, commas and periods always go inside the closing quotation marks: “ambitious,” and “noon.” This is true even when the quote is a single word."
+    },
+    {
+      "c": "correct",
+      "p": "everyday-every-day",
+      "d": 4,
+      "q": "Which sentence is correct?",
+      "o": [
+        "I check my work email everyday, even on vacation.",
+        "Everyday, the train is full by seven in the morning.",
+        "These shoes are fine for everyday use, but not for hiking.",
+        "Every day problems at the office can be stressful."
+      ],
+      "a": 2,
+      "e": "“Everyday” (one word) is an adjective meaning ordinary: everyday use. “Every day” (two words) means each day: I check it every day."
+    }
+  ]
+}
