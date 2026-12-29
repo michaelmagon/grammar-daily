@@ -1,0 +1,281 @@
+{
+  "date": "2026-12-30",
+  "questions": [
+    {
+      "c": "tense",
+      "p": "present-continuous",
+      "d": 1,
+      "q": "Please keep your voice down. The baby ___ in the next room right now.",
+      "o": [
+        "sleeps",
+        "is sleeping",
+        "sleep",
+        "sleeping"
+      ],
+      "a": 1,
+      "e": "Use the present continuous (am/is/are + -ing) for something happening at this moment. “Right now” is a strong signal: the baby is sleeping."
+    },
+    {
+      "c": "noun",
+      "p": "irregular-plural",
+      "d": 1,
+      "q": "The dentist said two of my front ___ need fillings.",
+      "o": [
+        "tooths",
+        "teeths",
+        "teeth",
+        "tooth"
+      ],
+      "a": 2,
+      "e": "“Tooth” has an irregular plural: teeth. Don't add -s to it, and don't add -s to “teeth” either."
+    },
+    {
+      "c": "pronoun",
+      "p": "possessive-vs-contraction",
+      "d": 1,
+      "q": "Does anyone know ___ car is blocking the gate?",
+      "o": [
+        "who's",
+        "whose",
+        "who"
+      ],
+      "a": 1,
+      "e": "“Whose” is the possessive: it asks who the car belongs to. “Who's” is short for “who is” or “who has”."
+    },
+    {
+      "c": "article",
+      "p": "the-superlative",
+      "d": 1,
+      "q": "Honestly, this is ___ best adobo I have ever tasted.",
+      "o": [
+        "a",
+        "the",
+        "an"
+      ],
+      "a": 1,
+      "e": "Superlatives like “best”, “biggest” and “most expensive” take “the”, because there is only one thing at the top."
+    },
+    {
+      "c": "prep",
+      "p": "movement",
+      "d": 1,
+      "q": "We drove ___ the tunnel and came out on the other side of the mountain.",
+      "o": [
+        "on",
+        "through",
+        "at",
+        "into"
+      ],
+      "a": 1,
+      "e": "Use “through” for movement from one end of an enclosed space to the other, like a tunnel, a forest or a crowd."
+    },
+    {
+      "c": "sva",
+      "p": "uncountable",
+      "d": 2,
+      "q": "The advice you gave me ___ really helpful during my first week at the new job.",
+      "o": [
+        "were",
+        "was",
+        "have been"
+      ],
+      "a": 1,
+      "e": "“Advice” is uncountable, so it is always singular and takes a singular verb: the advice was. Words like information, news and furniture work the same way."
+    },
+    {
+      "c": "pos",
+      "p": "adjective-participle",
+      "d": 2,
+      "q": "Someone left a *broken* printer in the storage room.",
+      "o": [
+        "Noun",
+        "Verb",
+        "Adjective",
+        "Adverb"
+      ],
+      "a": 2,
+      "e": "“Broken” looks like a verb form, but here it describes the noun “printer”, so it works as an adjective. Past participles (-ed/-en) and -ing words often act as adjectives."
+    },
+    {
+      "c": "adverb",
+      "p": "flat-adverbs",
+      "d": 2,
+      "q": "She worked ___ all weekend to finish the proposal before Monday.",
+      "o": [
+        "hardly",
+        "hard",
+        "hardy"
+      ],
+      "a": 1,
+      "e": "“Hard” is both an adjective and an adverb: she worked hard. “Hardly” has a different meaning (almost not), and “hardy” is an adjective meaning strong or tough."
+    },
+    {
+      "c": "phrasal",
+      "p": "come",
+      "d": 2,
+      "q": "If you ___ any typos while reading the report, please let me know.",
+      "o": [
+        "come up with",
+        "come down with",
+        "come across",
+        "come over"
+      ],
+      "a": 2,
+      "e": "“Come across” means to find something by chance. “Come up with” is to think of an idea, and “come down with” is to start to get an illness."
+    },
+    {
+      "c": "structure",
+      "p": "simple-sentence",
+      "d": 2,
+      "q": "What type of sentence is this?\nMy cousin and her husband sold their house and moved to Davao last spring.",
+      "o": [
+        "Simple",
+        "Compound",
+        "Complex",
+        "Compound-complex"
+      ],
+      "a": 0,
+      "e": "This is one independent clause. It has two subjects (my cousin and her husband) sharing two verbs (sold and moved), but there is only one clause, so it is simple."
+    },
+    {
+      "c": "tense",
+      "p": "present-perfect-experience",
+      "d": 3,
+      "q": "My sister ___ three marathons so far, and she wants to run a fourth next year.",
+      "o": [
+        "ran",
+        "has ran",
+        "has run",
+        "had run"
+      ],
+      "a": 2,
+      "e": "“So far” connects the past to now, so use the present perfect: has + past participle. The past participle of “run” is “run”, not “ran”."
+    },
+    {
+      "c": "adj",
+      "p": "the-more-the-more",
+      "d": 3,
+      "q": "The more you practice speaking, ___ you will feel in meetings.",
+      "o": [
+        "more confident",
+        "the most confident",
+        "the more confident",
+        "the confidenter"
+      ],
+      "a": 2,
+      "e": "This pattern needs “the” + comparative in both halves: the more you practice, the more confident you will feel. Long adjectives like “confident” use “more”, not -er."
+    },
+    {
+      "c": "voice",
+      "p": "continuous-passive",
+      "d": 3,
+      "q": "You can't use Meeting Room B this morning because it ___.",
+      "o": [
+        "is painting",
+        "is being painted",
+        "is been painted",
+        "being painted"
+      ],
+      "a": 1,
+      "e": "The room receives the action, and the action is in progress now, so use the present continuous passive: is being + past participle."
+    },
+    {
+      "c": "conj",
+      "p": "even-though-vs-even-if",
+      "d": 3,
+      "q": "___ the supplier raises its prices next year, we plan to renew the contract.",
+      "o": [
+        "Even though",
+        "Even if",
+        "Despite",
+        "Even"
+      ],
+      "a": 1,
+      "e": "Use “even if” for a possible situation (we don't know whether prices will rise). “Even though” is for a fact that is already true, and “despite” must be followed by a noun, not a clause."
+    },
+    {
+      "c": "parallel",
+      "p": "list-after-colon",
+      "d": 3,
+      "q": "The job requires three things: strong writing skills, attention to detail, and ___.",
+      "o": [
+        "to meet deadlines",
+        "you have to meet deadlines",
+        "the ability to meet deadlines",
+        "meet deadlines"
+      ],
+      "a": 2,
+      "e": "The first two items are noun phrases (skills, attention), so the third must be a noun phrase too: the ability to meet deadlines."
+    },
+    {
+      "c": "sva",
+      "p": "unit-as-one",
+      "d": 4,
+      "q": "Macaroni and cheese ___ my daughter's favorite dinner, so I make it every Friday.",
+      "o": [
+        "are",
+        "is",
+        "were",
+        "have been"
+      ],
+      "a": 1,
+      "e": "“Macaroni and cheese” is one dish, not two separate things, so it takes a singular verb: is. The same goes for “bread and butter” or “fish and chips” as a single meal."
+    },
+    {
+      "c": "structure",
+      "p": "run-on",
+      "d": 4,
+      "q": "Which sentence is a run-on sentence?",
+      "o": [
+        "The flight was delayed; however, we still made it to the wedding on time.",
+        "Although the flight was delayed, we still made it to the wedding on time.",
+        "The flight was delayed, however, we still made it to the wedding on time.",
+        "The flight was delayed, but we still made it to the wedding on time."
+      ],
+      "a": 2,
+      "e": "“However” is a transition, not a conjunction, so a comma can't join two clauses with it; that is a comma splice, a kind of run-on. Use a semicolon or a period before “however”."
+    },
+    {
+      "c": "modifier",
+      "p": "misplaced-phrase",
+      "d": 4,
+      "q": "Which sentence is correct?",
+      "o": [
+        "My neighbor sold a bicycle to a student with a flat tire.",
+        "With a flat tire, my neighbor sold a bicycle to a student.",
+        "My neighbor with a flat tire sold a bicycle to a student.",
+        "My neighbor sold a bicycle with a flat tire to a student."
+      ],
+      "a": 3,
+      "e": "A prepositional phrase should sit next to the noun it describes. The bicycle has the flat tire, so “with a flat tire” must follow “bicycle”, not “student” or “my neighbor”."
+    },
+    {
+      "c": "punct",
+      "p": "semicolon-independent",
+      "d": 4,
+      "q": "Which sentence is punctuated correctly?",
+      "o": [
+        "Although the office was closed for the typhoon; everyone worked from home.",
+        "The office was closed for the typhoon, everyone worked from home.",
+        "The office was closed for the typhoon; everyone worked from home.",
+        "Everyone worked from home; because the office was closed for the typhoon."
+      ],
+      "a": 2,
+      "e": "A semicolon joins two related independent clauses that could each stand alone. It can't come before or after a dependent clause (although…, because…), and a comma alone can't join two independent clauses."
+    },
+    {
+      "c": "correct",
+      "p": "inversion",
+      "d": 4,
+      "q": "Which sentence is correct?",
+      "o": [
+        "No sooner we had sat down than the fire alarm went off.",
+        "No sooner had we sat down that the fire alarm went off.",
+        "No sooner had we sat down than the fire alarm went off.",
+        "Hardly we had sat down when the fire alarm went off."
+      ],
+      "a": 2,
+      "e": "After “no sooner” or “hardly” at the start of a sentence, invert the subject and auxiliary: had we sat down. “No sooner” pairs with “than”, and “hardly” pairs with “when”."
+    }
+  ]
+}
