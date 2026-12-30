@@ -1,0 +1,275 @@
+{
+  "date": "2026-12-31",
+  "questions": [
+    {
+      "c": "tense",
+      "p": "present-simple",
+      "d": 1,
+      "q": "My uncle ___ to the market every Sunday to buy fresh fish.",
+      "o": [
+        "go",
+        "goes",
+        "going",
+        "is go"
+      ],
+      "a": 1,
+      "e": "Use the present simple for habits. With he/she/it, the verb adds -s or -es: my uncle goes."
+    },
+    {
+      "c": "noun",
+      "p": "noun-as-modifier",
+      "d": 1,
+      "q": "We took a ___ trip to Baguio last month.",
+      "o": [
+        "three-day",
+        "three-days"
+      ],
+      "a": 0,
+      "e": "When a number + noun is used like an adjective before another noun, the noun stays singular and is joined with a hyphen: a three-day trip, a five-minute walk."
+    },
+    {
+      "c": "pronoun",
+      "p": "we-us-noun",
+      "d": 1,
+      "q": "The manager ordered pizza for ___ new hires on our first day.",
+      "o": [
+        "us",
+        "we"
+      ],
+      "a": 0,
+      "e": "Remove the noun to test it: “pizza for us”, not “pizza for we”. After a preposition, use the object form: for us new hires."
+    },
+    {
+      "c": "adj",
+      "p": "y-to-i",
+      "d": 1,
+      "q": "December is the ___ month of the year for online shopping.",
+      "o": [
+        "busyest",
+        "busier",
+        "busiest",
+        "most busiest"
+      ],
+      "a": 2,
+      "e": "For adjectives ending in consonant + y, change y to i before adding -est: busy → busiest. Never combine “most” with -est."
+    },
+    {
+      "c": "article",
+      "p": "the-unique",
+      "d": 1,
+      "q": "___ sun was so strong at the beach that we stayed under an umbrella all afternoon.",
+      "o": [
+        "A",
+        "The",
+        "An"
+      ],
+      "a": 1,
+      "e": "Use “the” for things there is only one of, like the sun, the moon and the internet."
+    },
+    {
+      "c": "sva",
+      "p": "indefinite-pronoun",
+      "d": 2,
+      "q": "Nobody in my family ___ how to drive.",
+      "o": [
+        "know",
+        "knows"
+      ],
+      "a": 1,
+      "e": "Indefinite pronouns like nobody, everyone and someone are singular, even when a plural-sounding phrase like “in my family” follows them."
+    },
+    {
+      "c": "adverb",
+      "p": "frequency-position",
+      "d": 2,
+      "q": "I ___ my phone on silent during meetings.",
+      "o": [
+        "always put",
+        "put always",
+        "am always put"
+      ],
+      "a": 0,
+      "e": "Adverbs of frequency (always, usually, never) go before the main verb: I always put. They go after “be”: I am always late."
+    },
+    {
+      "c": "pos",
+      "p": "adverb-degree",
+      "d": 2,
+      "q": "The new manager speaks *extremely* fast.",
+      "o": [
+        "Adjective",
+        "Adverb",
+        "Verb",
+        "Noun"
+      ],
+      "a": 1,
+      "e": "“Extremely” tells us how fast she speaks. It modifies another adverb (“fast”), so it is an adverb of degree."
+    },
+    {
+      "c": "prep",
+      "p": "noun-preposition",
+      "d": 2,
+      "q": "What was the reason ___ the delay this morning?",
+      "o": [
+        "of",
+        "to",
+        "for",
+        "about"
+      ],
+      "a": 2,
+      "e": "The noun “reason” is followed by “for”: the reason for the delay. “Reason of” is a common learner mistake."
+    },
+    {
+      "c": "phrasal",
+      "p": "formal-equivalent",
+      "d": 2,
+      "q": "The police are going to ___ the cause of the fire. (= investigate)",
+      "o": [
+        "look after",
+        "look up to",
+        "look out",
+        "look into"
+      ],
+      "a": 3,
+      "e": "“Look into” means investigate or examine. “Look after” = take care of, “look up to” = admire, “look out” = be careful."
+    },
+    {
+      "c": "sva",
+      "p": "nearer-subject",
+      "d": 3,
+      "q": "Not only the CEO but also the board members ___ worried about this year's losses.",
+      "o": [
+        "has been",
+        "is",
+        "are"
+      ],
+      "a": 2,
+      "e": "With “not only … but also”, the verb agrees with the nearer subject. “Board members” is plural, so use “are”."
+    },
+    {
+      "c": "tense",
+      "p": "schedule-present",
+      "d": 3,
+      "q": "According to the itinerary, our flight to Seoul ___ at 6:40 tomorrow morning, so we need to leave the hotel by four.",
+      "o": [
+        "departs",
+        "depart",
+        "departed",
+        "is depart"
+      ],
+      "a": 0,
+      "e": "The present simple is used for timetables and schedules, even for future events: the flight departs tomorrow. “Flight” is singular, so add -s."
+    },
+    {
+      "c": "conj",
+      "p": "coordinating-meaning",
+      "d": 3,
+      "q": "I was exhausted after the night shift, ___ I couldn't fall asleep.",
+      "o": [
+        "so",
+        "yet",
+        "or",
+        "nor"
+      ],
+      "a": 1,
+      "e": "“Yet” joins two ideas that contrast: you would expect an exhausted person to sleep, but they couldn't. “So” shows a result, which doesn't fit here."
+    },
+    {
+      "c": "voice",
+      "p": "future-passive",
+      "d": 3,
+      "q": "What is the passive version of this sentence?\nThe city will close the main bridge next weekend.",
+      "o": [
+        "The main bridge will closed by the city next weekend.",
+        "The main bridge would be closed by the city next weekend.",
+        "The main bridge will be closed by the city next weekend.",
+        "The main bridge will be closing by the city next weekend."
+      ],
+      "a": 2,
+      "e": "The future passive is will be + past participle: will be closed. Keep the same tense as the active sentence (will, not would)."
+    },
+    {
+      "c": "structure",
+      "p": "subject-complement",
+      "d": 3,
+      "q": "What is the subject complement in this sentence?\nBy the end of the year, my cousin had become the youngest branch manager in the company.",
+      "o": [
+        "my cousin",
+        "the youngest branch manager in the company",
+        "had become",
+        "the end of the year"
+      ],
+      "a": 1,
+      "e": "“Become” is a linking verb. The phrase after it renames the subject (my cousin = the youngest branch manager), so it is the subject complement."
+    },
+    {
+      "c": "structure",
+      "p": "complex-sentence",
+      "d": 4,
+      "q": "Which sentence is a complex sentence?",
+      "o": [
+        "The client called this morning and asked for a refund.",
+        "The client called this morning; however, she didn't ask for a refund.",
+        "The client who called this morning wants a refund.",
+        "The client called this morning, and she said that she wanted a refund."
+      ],
+      "a": 2,
+      "e": "“Who called this morning” is a dependent clause inside one independent clause, so the sentence is complex. The first is simple (one subject, two verbs), the second is compound, and the last is compound-complex."
+    },
+    {
+      "c": "parallel",
+      "p": "than-as-parallel",
+      "d": 4,
+      "q": "Most of my coworkers would rather work late than ___ on a Saturday.",
+      "o": [
+        "coming in",
+        "come in",
+        "to come in",
+        "came in"
+      ],
+      "a": 1,
+      "e": "“Would rather” takes the base form on both sides of “than”: would rather work late than come in. Using “to come in” or “coming in” breaks the parallel structure."
+    },
+    {
+      "c": "modifier",
+      "p": "split-infinitive-clarity",
+      "d": 4,
+      "q": "Which sentence is correct?",
+      "o": [
+        "The landlord promised to quickly and without any extra charge repair the leaking pipe.",
+        "The landlord promised to repair the leaking pipe quickly and without any extra charge.",
+        "The landlord promised to repair quickly and without any extra charge the leaking pipe."
+      ],
+      "a": 1,
+      "e": "A long modifier squeezed between “to” and the verb, or between the verb and its object, makes the sentence hard to follow. Put the verb and object together first, then add the modifiers."
+    },
+    {
+      "c": "punct",
+      "p": "semicolon-transition",
+      "d": 4,
+      "q": "Which sentence is punctuated correctly?",
+      "o": [
+        "The shipment arrived late, however, the customer didn't complain.",
+        "The printer is broken, therefore, we sent the files by email.",
+        "Prices went up last quarter however; sales stayed the same.",
+        "Our flight was delayed; therefore, we missed the connection in Doha."
+      ],
+      "a": 3,
+      "e": "When a transition like “however” or “therefore” joins two independent clauses, put a semicolon before it and a comma after it. A comma alone before it creates a comma splice."
+    },
+    {
+      "c": "correct",
+      "p": "false-structure",
+      "d": 4,
+      "q": "Which sentence is correct?",
+      "o": [
+        "My manager explained me the new process in detail.",
+        "My manager explained me about the new process in detail.",
+        "My manager explained for me the new process in detail.",
+        "My manager explained the new process to me in detail."
+      ],
+      "a": 3,
+      "e": "“Explain” can't take a person directly as its object. Say “explain something to someone”: explained the new process to me."
+    }
+  ]
+}
