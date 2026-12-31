@@ -1,0 +1,271 @@
+{
+  "date": "2027-01-01",
+  "questions": [
+    {
+      "c": "pos",
+      "p": "adverb-frequency",
+      "d": 1,
+      "q": "My sister *rarely* drinks coffee after lunch.",
+      "o": [
+        "Adjective",
+        "Adverb",
+        "Verb",
+        "Pronoun"
+      ],
+      "a": 1,
+      "e": "“Rarely” tells us how often she drinks coffee. Words that show frequency (always, often, rarely, never) are adverbs."
+    },
+    {
+      "c": "adj",
+      "p": "adjective-no-plural",
+      "d": 1,
+      "q": "We tried three ___ restaurants during our trip to Cebu.",
+      "o": [
+        "differents",
+        "different"
+      ],
+      "a": 1,
+      "e": "In English, adjectives never take a plural -s, even before a plural noun: different restaurants, not differents restaurants."
+    },
+    {
+      "c": "article",
+      "p": "zero-fixed-expressions",
+      "d": 1,
+      "q": "My father takes the train to ___ every morning.",
+      "o": [
+        "the work",
+        "work",
+        "a work"
+      ],
+      "a": 1,
+      "e": "Some fixed expressions take no article: go to work, be at work, go to bed. Say “to work”, not “to the work”."
+    },
+    {
+      "c": "sva",
+      "p": "amount",
+      "d": 1,
+      "q": "Twenty dollars ___ too much to pay for a sandwich.",
+      "o": [
+        "is",
+        "are"
+      ],
+      "a": 0,
+      "e": "An amount of money seen as one total takes a singular verb: twenty dollars is too much."
+    },
+    {
+      "c": "punct",
+      "p": "apostrophe-not-plural",
+      "d": 1,
+      "q": "Which sentence is punctuated correctly?",
+      "o": [
+        "The vegetable's at this market are always fresh.",
+        "My parents met in the 1980's.",
+        "The two hotels near the airport are full."
+      ],
+      "a": 2,
+      "e": "Ordinary plurals and decades take no apostrophe: vegetables, the 1980s, hotels. Apostrophes show possession, not plurals."
+    },
+    {
+      "c": "sva",
+      "p": "of-phrase",
+      "d": 2,
+      "q": "The box of old family photos ___ in the hall closet.",
+      "o": [
+        "are",
+        "is"
+      ],
+      "a": 1,
+      "e": "The subject is “box”, not “photos”. A phrase starting with “of” doesn't change the subject, so use the singular verb “is”."
+    },
+    {
+      "c": "prep",
+      "p": "preposition-plus-ing",
+      "d": 2,
+      "q": "Thank you for ___ me with the move last weekend.",
+      "o": [
+        "help",
+        "to help",
+        "helping"
+      ],
+      "a": 2,
+      "e": "After a preposition like “for”, use the -ing form of the verb: thank you for helping."
+    },
+    {
+      "c": "phrasal",
+      "p": "get",
+      "d": 2,
+      "q": "Mia and her new roommate ___ well; they almost never argue.",
+      "o": [
+        "get over",
+        "get along",
+        "get by",
+        "get through"
+      ],
+      "a": 1,
+      "e": "“Get along (with someone)” means to have a friendly relationship. “Get over” = recover from, “get by” = manage with little, “get through” = finish or survive something difficult."
+    },
+    {
+      "c": "noun",
+      "p": "latin-greek-plural",
+      "d": 2,
+      "q": "The hiring committee uses three main ___ to choose a candidate.",
+      "o": [
+        "criterias",
+        "criterion",
+        "criteria"
+      ],
+      "a": 2,
+      "e": "“Criterion” is singular and “criteria” is its plural. “Criterias” is not a word."
+    },
+    {
+      "c": "tense",
+      "p": "used-to",
+      "d": 2,
+      "q": "I ___ take the jeepney to work, but now I drive.",
+      "o": [
+        "used to",
+        "use to",
+        "am used to"
+      ],
+      "a": 0,
+      "e": "“Used to + base verb” describes a past habit that has stopped. “Am used to” means “am accustomed to” and is followed by -ing."
+    },
+    {
+      "c": "structure",
+      "p": "transitive-intransitive",
+      "d": 3,
+      "q": "Which sentence is correct?",
+      "o": [
+        "The guests arrived the hotel late at night.",
+        "The guests reached at the hotel late at night.",
+        "The guests arrived at the hotel late at night."
+      ],
+      "a": 2,
+      "e": "“Arrive” is intransitive, so it needs a preposition before a place: arrive at the hotel. “Reach” is transitive and takes the place directly: reach the hotel."
+    },
+    {
+      "c": "pronoun",
+      "p": "who-whom",
+      "d": 3,
+      "q": "The candidate to ___ we offered the job has finally accepted.",
+      "o": [
+        "who",
+        "whom",
+        "whose"
+      ],
+      "a": 1,
+      "e": "Directly after a preposition like “to”, always use the object form “whom”: to whom we offered the job."
+    },
+    {
+      "c": "adverb",
+      "p": "focus-adverb-position",
+      "d": 3,
+      "q": "Which sentence means that nobody except Ana finished the report?",
+      "o": [
+        "Ana only finished the report on Friday.",
+        "Ana finished only the report on Friday.",
+        "Only Ana finished the report on Friday."
+      ],
+      "a": 2,
+      "e": "“Only” affects the word right after it. “Only Ana” means no one else did it; “only the report” means she finished nothing else."
+    },
+    {
+      "c": "conj",
+      "p": "correlative-pairs",
+      "d": 3,
+      "q": "You can ___ pay by card or transfer the money to our bank account.",
+      "o": [
+        "neither",
+        "either",
+        "both",
+        "whether"
+      ],
+      "a": 1,
+      "e": "“Either” pairs with “or” to give a choice between two things. “Neither” goes with “nor”, and “both” goes with “and”."
+    },
+    {
+      "c": "voice",
+      "p": "identify-passive",
+      "d": 3,
+      "q": "Which sentence is in the passive voice?",
+      "o": [
+        "The chef was testing the new menu when we arrived.",
+        "The restaurant has been busy since the new menu launched.",
+        "The new menu was being tested when we arrived.",
+        "The new menu has gotten great reviews online."
+      ],
+      "a": 2,
+      "e": "The passive uses a form of “be” + past participle, with the receiver of the action as subject: the menu was being tested. “Was testing” is active, and “has been busy” is “be” + an adjective."
+    },
+    {
+      "c": "tense",
+      "p": "subjunctive",
+      "d": 4,
+      "q": "The landlord insists that every tenant ___ the hallway clear of bicycles.",
+      "o": [
+        "keeps",
+        "keep",
+        "kept",
+        "will keep"
+      ],
+      "a": 1,
+      "e": "After verbs like insist, recommend and suggest + that, American English uses the base form (the subjunctive) for every subject: that every tenant keep."
+    },
+    {
+      "c": "structure",
+      "p": "compound-complex-sentence",
+      "d": 4,
+      "q": "Which sentence is a compound-complex sentence?",
+      "o": [
+        "After the storm passed, the workers cleared the road and reopened the market.",
+        "The storm passed, and the workers cleared the road before noon.",
+        "The storm passed overnight; however, the road stayed closed until the afternoon.",
+        "The road stayed closed, but the market opened because the vendors refused to wait."
+      ],
+      "a": 3,
+      "e": "The last sentence has two independent clauses (the road stayed closed / the market opened) plus a dependent clause (because the vendors refused to wait). The first is complex, and the other two are compound."
+    },
+    {
+      "c": "modifier",
+      "p": "squinting-modifier",
+      "d": 4,
+      "q": "Which sentence has a squinting modifier?",
+      "o": [
+        "Calling clients frequently helps build trust.",
+        "Frequent calls to clients help build trust.",
+        "Calling clients helps build trust over time.",
+        "When you call clients frequently, you build trust."
+      ],
+      "a": 0,
+      "e": "In the first sentence, “frequently” sits between “calling clients” and “helps”, so it could describe either: calling often, or often helping. Move it so it clearly belongs to one verb."
+    },
+    {
+      "c": "parallel",
+      "p": "list-infinitives",
+      "d": 4,
+      "q": "Our goals this year are to cut costs, to hire two engineers, and ___ into the Vietnamese market.",
+      "o": [
+        "expanding",
+        "to expand",
+        "the expansion",
+        "expanded"
+      ],
+      "a": 1,
+      "e": "When “to” is repeated before each item in a list, every item needs it: to cut, to hire, and to expand."
+    },
+    {
+      "c": "correct",
+      "p": "its-its",
+      "d": 4,
+      "q": "Which sentence is correct?",
+      "o": [
+        "The cat hurt it's paw, so we're taking it to the vet.",
+        "It's been raining all week, and the garden loves it.",
+        "The team lost its' final game of the season.",
+        "Its too late to change the reservation now."
+      ],
+      "a": 1,
+      "e": "“It's” means “it is” or “it has”: it's been raining. “Its” (no apostrophe) is possessive: its paw. “Its'” is never correct."
+    }
+  ]
+}
