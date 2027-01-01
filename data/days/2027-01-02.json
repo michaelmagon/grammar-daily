@@ -1,0 +1,275 @@
+{
+  "date": "2027-01-02",
+  "questions": [
+    {
+      "c": "pos",
+      "p": "interjection",
+      "d": 1,
+      "q": "*Hooray*, our flight to Bohol is finally confirmed.",
+      "o": [
+        "Interjection",
+        "Adjective",
+        "Pronoun",
+        "Adverb"
+      ],
+      "a": 0,
+      "e": "“Hooray” expresses a sudden feeling (joy) and isn’t grammatically connected to the rest of the sentence, so it is an interjection."
+    },
+    {
+      "c": "noun",
+      "p": "plural-only-noun",
+      "d": 1,
+      "q": "My new ___ are too long, so I need to have them shortened.",
+      "o": [
+        "pant",
+        "pants"
+      ],
+      "a": 1,
+      "e": "“Pants” is always plural in English, like scissors and glasses. There is no singular “a pant.”"
+    },
+    {
+      "c": "adverb",
+      "p": "good-vs-well",
+      "d": 1,
+      "q": "The new accounting software runs ___ even on our older laptops.",
+      "o": [
+        "good",
+        "well"
+      ],
+      "a": 1,
+      "e": "The word describes how the software runs (a verb), so we need the adverb “well.” “Good” is an adjective and describes nouns."
+    },
+    {
+      "c": "sva",
+      "p": "gerund-subject",
+      "d": 1,
+      "q": "Cooking at home ___ us a lot of money every month.",
+      "o": [
+        "saves",
+        "save"
+      ],
+      "a": 0,
+      "e": "An -ing phrase used as the subject (“cooking at home”) counts as one activity, so it takes a singular verb: saves."
+    },
+    {
+      "c": "phrasal",
+      "p": "look",
+      "d": 1,
+      "q": "Can you ___ the kids while I go to the bank? (= take care of them)",
+      "o": [
+        "look after",
+        "look into",
+        "look up",
+        "look over"
+      ],
+      "a": 0,
+      "e": "“Look after” means take care of someone. “Look into” means investigate, “look up” means search for information, and “look over” means check quickly."
+    },
+    {
+      "c": "article",
+      "p": "zero-general",
+      "d": 2,
+      "q": "In general, ___ children need about ten hours of sleep a night.",
+      "o": [
+        "the",
+        "a",
+        "— (no article)"
+      ],
+      "a": 2,
+      "e": "When we talk about a plural noun in general (all children), we use no article. “The children” would mean specific children."
+    },
+    {
+      "c": "prep",
+      "p": "verb-preposition",
+      "d": 2,
+      "q": "Our manager insisted ___ checking every invoice twice.",
+      "o": [
+        "in",
+        "on",
+        "for",
+        "to"
+      ],
+      "a": 1,
+      "e": "The verb “insist” is followed by “on”: insist on doing something."
+    },
+    {
+      "c": "pronoun",
+      "p": "reflexive",
+      "d": 2,
+      "q": "I cut ___ while I was slicing onions for dinner.",
+      "o": [
+        "me",
+        "myself",
+        "mine"
+      ],
+      "a": 1,
+      "e": "When the subject and the object are the same person, use a reflexive pronoun: I cut myself."
+    },
+    {
+      "c": "adj",
+      "p": "adjective-order",
+      "d": 2,
+      "q": "My grandmother gave me a ___ table for my new apartment.",
+      "o": [
+        "beautiful old wooden",
+        "old beautiful wooden",
+        "wooden beautiful old",
+        "beautiful wooden old"
+      ],
+      "a": 0,
+      "e": "Adjectives usually go in this order: opinion (beautiful), then age (old), then material (wooden)."
+    },
+    {
+      "c": "voice",
+      "p": "modal-passive",
+      "d": 2,
+      "q": "The meeting room ___ before the clients arrive at ten.",
+      "o": [
+        "should clean",
+        "should be cleaned",
+        "should been cleaned",
+        "should cleaned"
+      ],
+      "a": 1,
+      "e": "The room doesn’t do the cleaning, so we need the passive. After a modal, the passive is modal + be + past participle: should be cleaned."
+    },
+    {
+      "c": "punct",
+      "p": "apostrophe-plural",
+      "d": 3,
+      "q": "Which sentence is punctuated correctly?",
+      "o": [
+        "The mens' department is on the second floor.",
+        "All of the employees' parking spaces are behind the building.",
+        "The two airline's counters are next to each other.",
+        "Both managers's offices face the street."
+      ],
+      "a": 1,
+      "e": "For a plural noun ending in -s, add only an apostrophe: employees’. Irregular plurals take ’s (men’s), and “airlines’” and “managers’” need the apostrophe after the s."
+    },
+    {
+      "c": "tense",
+      "p": "third-conditional",
+      "d": 3,
+      "q": "If I ___ my umbrella this morning, I wouldn't have gotten soaked on the way to work.",
+      "o": [
+        "had brought",
+        "brought",
+        "would have brought",
+        "have brought"
+      ],
+      "a": 0,
+      "e": "For an imagined past situation, use the third conditional: If + had + past participle, would have + past participle."
+    },
+    {
+      "c": "structure",
+      "p": "compound-sentence",
+      "d": 3,
+      "q": "What type of sentence is this?\nThe printer ran out of ink, so I sent the file to the copy shop near our office.",
+      "o": [
+        "Simple",
+        "Compound",
+        "Complex",
+        "Compound-complex"
+      ],
+      "a": 1,
+      "e": "There are two independent clauses (“The printer ran out of ink” and “I sent the file…”) joined by “so,” and no dependent clause. That makes it compound."
+    },
+    {
+      "c": "conj",
+      "p": "however-not-conjunction",
+      "d": 3,
+      "q": "Which sentence is correct?",
+      "o": [
+        "The restaurant was busy, however, the food arrived quickly.",
+        "The café was crowded; however, our coffee came right away.",
+        "The bakery was full however, we still found a table.",
+        "The diner was packed, however the service was fast."
+      ],
+      "a": 1,
+      "e": "“However” is not a conjunction, so it can’t join two clauses with a comma. Use a semicolon before it and a comma after it."
+    },
+    {
+      "c": "sva",
+      "p": "each-every-compound",
+      "d": 3,
+      "q": "Each hotel room and suite on this floor ___ a view of the bay.",
+      "o": [
+        "have",
+        "has"
+      ],
+      "a": 1,
+      "e": "When “each” or “every” comes before nouns joined by “and,” the subject is treated as singular: each room and suite has."
+    },
+    {
+      "c": "parallel",
+      "p": "list-verbs-tense",
+      "d": 4,
+      "q": "Yesterday the new intern set up her laptop, met the team, and ___ her first client report.",
+      "o": [
+        "written",
+        "wrote",
+        "writes",
+        "has written"
+      ],
+      "a": 1,
+      "e": "Verbs in a series should be in the same tense. “Set up” and “met” are simple past, so the third verb is “wrote,” not the past participle “written.”"
+    },
+    {
+      "c": "tense",
+      "p": "wish",
+      "d": 4,
+      "q": "I wish I ___ to the conference last month; everyone says the talks were excellent.",
+      "o": [
+        "went",
+        "had gone",
+        "would go",
+        "have gone"
+      ],
+      "a": 1,
+      "e": "To express regret about something in the past, use wish + past perfect: I wish I had gone. “Went” (simple past) after “wish” talks about the present, not a past event."
+    },
+    {
+      "c": "structure",
+      "p": "compound-subject-or-verb",
+      "d": 4,
+      "q": "What type of sentence is this?\nTired from the long flight, my parents and my younger brother skipped dinner and went straight to bed at the hotel.",
+      "o": [
+        "Simple",
+        "Compound",
+        "Complex",
+        "Compound-complex"
+      ],
+      "a": 0,
+      "e": "There is only one clause: one subject (“my parents and my younger brother”) with two verbs (skipped, went). “Tired from the long flight” is a phrase, not a dependent clause, so the sentence is simple."
+    },
+    {
+      "c": "modifier",
+      "p": "dangling-after-preposition",
+      "d": 4,
+      "q": "Which sentence has a dangling modifier?",
+      "o": [
+        "After finishing our presentation, we answered several questions from the client.",
+        "Before leaving the office, Carla turned off all the lights.",
+        "After finishing our presentation, the client asked us several questions.",
+        "By planning the trip early, we saved almost a third on airfare."
+      ],
+      "a": 2,
+      "e": "The phrase “after finishing our presentation” must describe the subject that follows. In the third sentence the subject is “the client,” but we finished the presentation, so the modifier dangles."
+    },
+    {
+      "c": "correct",
+      "p": "lay-lie",
+      "d": 4,
+      "q": "Which sentence is correct?",
+      "o": [
+        "I'm going to lay down for an hour before dinner.",
+        "She laid on the sofa all afternoon because of a headache.",
+        "He lay his keys on the counter and left.",
+        "After lunch, my grandfather lay down for a short nap."
+      ],
+      "a": 3,
+      "e": "“Lie” (to rest) has the past tense “lay”: he lay down. “Lay” (to put something down) needs an object and has the past tense “laid”: he laid his keys."
+    }
+  ]
+}
